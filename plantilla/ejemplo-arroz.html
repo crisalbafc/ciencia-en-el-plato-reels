@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8EC5F0"/><stop offset="1" stop-color="#D8ECFA"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="potBody" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6E7885"/><stop offset=".18" stop-color="#C9D1DA"/><stop offset=".32" stop-color="#F2F5F8"/><stop offset=".5" stop-color="#B7C0CA"/><stop offset=".8" stop-color="#8A94A0"/><stop offset="1" stop-color="#5D6672"/></linearGradient>
+  <linearGradient id="potRim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C8692"/><stop offset=".35" stop-color="#EEF2F6"/><stop offset="1" stop-color="#6A7480"/></linearGradient>
+  <radialGradient id="riceG" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#F3EFE4"/><stop offset="1" stop-color="#D9D2C0"/></radialGradient>
+  <linearGradient id="lidG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9EEF3"/><stop offset=".5" stop-color="#AEB8C3"/><stop offset="1" stop-color="#727C88"/></linearGradient>
+  <linearGradient id="bacG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B6F08A"/><stop offset=".55" stop-color="#6CCB4E"/><stop offset="1" stop-color="#3E9A3A"/></linearGradient>
+  <radialGradient id="sporeG" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#E4FFC9"/><stop offset=".6" stop-color="#8FD86A"/><stop offset="1" stop-color="#4A9E3C"/></radialGradient>
+  <radialGradient id="toxG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#B05CFF" stop-opacity=".55"/><stop offset="1" stop-color="#B05CFF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <radialGradient id="phoneGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#BFE3FF" stop-opacity=".75"/><stop offset="1" stop-color="#BFE3FF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fridgeG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DDE3EA"/><stop offset=".3" stop-color="#FAFCFE"/><stop offset="1" stop-color="#C6CED8"/></linearGradient>
+  <linearGradient id="fridgeIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF6FF"/><stop offset="1" stop-color="#C7E1F5"/></linearGradient>
+  <linearGradient id="bowlG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D9604A"/><stop offset=".3" stop-color="#F39A7E"/><stop offset="1" stop-color="#C24E3A"/></linearGradient>
+  <linearGradient id="tupG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4FAFF" stop-opacity=".95"/><stop offset="1" stop-color="#CFE3F3" stop-opacity=".95"/></linearGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <radialGradient id="lensG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/><stop offset=".6" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="blur8" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <clipPath id="lensClip"><circle cx="540" cy="930" r="330"/></clipPath>
+  <g id="bac">
+    <rect x="-38" y="-15" width="76" height="30" rx="15" fill="url(#bacG)" stroke="#23402A" stroke-width="3.5"/>
+    <rect x="-28" y="-10" width="34" height="7" rx="3.5" fill="#E8FFD6" opacity=".8"/>
+    <circle cx="10" cy="-1" r="3.6" fill="#1E2B22"/><circle cx="22" cy="-1" r="3.6" fill="#1E2B22"/>
+    <path d="M12 6 Q16 10 20 6" stroke="#1E2B22" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M-38 0 q-10 -6 -16 2 M-38 6 q-12 2 -14 10" stroke="#3E9A3A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="spore">
+    <g stroke="#3E7F33" stroke-width="5" stroke-linecap="round">
+      <line x1="0" y1="-26" x2="0" y2="-40"/><line x1="0" y1="26" x2="0" y2="40"/><line x1="-26" y1="0" x2="-40" y2="0"/><line x1="26" y1="0" x2="40" y2="0"/>
+      <line x1="18" y1="18" x2="28" y2="28"/><line x1="-18" y1="18" x2="-28" y2="28"/><line x1="18" y1="-18" x2="28" y2="-28"/><line x1="-18" y1="-18" x2="-28" y2="-28"/>
+    </g>
+    <circle r="27" fill="url(#sporeG)" stroke="#23402A" stroke-width="4"/>
+    <ellipse cx="-8" cy="-10" rx="9" ry="6" fill="#FFFFFF" opacity=".6"/>
+    <path d="M-10 6 q4 -5 8 0 M4 6 q4 -5 8 0" stroke="#1E2B22" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="grain"><ellipse rx="26" ry="11" fill="#FFFFFF" stroke="#CFC6B0" stroke-width="3"/><ellipse cx="-6" cy="-3" rx="12" ry="3" fill="#FFFFFF" opacity=".9"/></g>
+  <g id="tup">
+    <rect x="-110" y="-26" width="220" height="62" rx="14" fill="url(#tupG)" stroke="#2D3A46" stroke-width="5"/>
+    <rect x="-96" y="-10" width="192" height="34" rx="8" fill="#FBF7EC"/>
+    <g fill="#E8E0CC"><ellipse cx="-60" cy="6" rx="10" ry="4"/><ellipse cx="-20" cy="10" rx="10" ry="4"/><ellipse cx="25" cy="4" rx="10" ry="4"/><ellipse cx="62" cy="10" rx="10" ry="4"/></g>
+    <rect x="-118" y="-40" width="236" height="20" rx="9" fill="#3A86FF" stroke="#2D3A46" stroke-width="5"/>
+  </g>
+</defs>
+
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <g filter="url(#drop)">
+    <rect x="70" y="230" width="400" height="400" rx="18" fill="#FFFFFF"/>
+    <rect x="88" y="248" width="364" height="364" rx="10" fill="url(#sky)"/>
+    <circle id="sunDisc" cx="380" cy="330" r="46" fill="#FFD36B"/>
+    <path d="M88 560 Q180 500 270 548 T452 530 V612 H88Z" fill="#9CC79A" opacity=".9"/>
+    <rect id="nightTint" x="88" y="248" width="364" height="364" rx="10" fill="#1B2550" opacity="0"/>
+    <rect x="266" y="248" width="10" height="364" fill="#FFFFFF"/><rect x="88" y="424" width="364" height="10" fill="#FFFFFF"/>
+    <rect x="52" y="630" width="436" height="22" rx="8" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(790 360)" filter="url(#drop)">
+    <circle r="132" fill="#2D3A46"/><circle r="116" fill="#FFFDF8"/><g id="ticks"></g>
+    <rect id="hHour" x="-6" y="-62" width="12" height="70" rx="6" fill="#2D3A46"/>
+    <rect id="hMin" x="-4" y="-96" width="8" height="104" rx="4" fill="#E2483D"/>
+    <circle r="11" fill="#2D3A46"/>
+  </g>
+  <text class="mono" id="hoursLbl" x="790" y="540" text-anchor="middle" font-size="30" fill="#2D3A46" letter-spacing="3"></text>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#tiles)"/>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#wall)" opacity=".25"/>
+
+  <!-- person (scenes 0 and 2) -->
+  <g id="person" transform="translate(860 905)">
+    <ellipse cx="-20" cy="40" rx="150" ry="110" fill="url(#phoneGlow)" id="glow"/>
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-60 140 Q0 175 60 140" stroke="#2A4E9F" stroke-width="6" fill="none"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="-76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <g id="eyesClosed">
+        <path d="M-38 22 q12 8 24 0" stroke="#22160F" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M14 22 q12 8 24 0" stroke="#22160F" stroke-width="6" fill="none" stroke-linecap="round"/>
+      </g>
+      <g id="eyesOpen" opacity="0">
+        <circle cx="-26" cy="20" r="9" fill="#22160F"/><circle cx="26" cy="20" r="9" fill="#22160F"/>
+        <circle cx="-23" cy="17" r="3" fill="#FFFFFF"/><circle cx="29" cy="17" r="3" fill="#FFFFFF"/>
+        <path d="M-40 -2 q12 -8 24 -2 M16 -4 q12 -6 24 2" stroke="#22160F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      </g>
+      <ellipse cx="-30" cy="46" rx="13" ry="7" fill="#F08E86" opacity=".5"/><ellipse cx="36" cy="46" rx="13" ry="7" fill="#F08E86" opacity=".5"/>
+      <path id="mouth" d="M-4 58 q8 6 16 0" stroke="#7A4A33" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="phoneArm">
+      <path d="M70 160 Q120 200 40 230 Q-10 245 -30 190" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+      <g transform="translate(-48 150) rotate(-14)">
+        <rect x="-32" y="-56" width="64" height="112" rx="12" fill="#1C232B"/><rect x="-26" y="-48" width="52" height="94" rx="7" fill="#9AD2FF"/>
+        <rect x="-18" y="-38" width="36" height="8" rx="4" fill="#FFFFFF" opacity=".8"/><rect x="-18" y="-24" width="24" height="8" rx="4" fill="#FFFFFF" opacity=".6"/>
+      </g>
+      <circle cx="-36" cy="196" r="20" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- scene 0: plate of leftover rice -->
+  <g id="g0">
+    <ellipse cx="430" cy="1185" rx="240" ry="22" fill="#000" opacity=".25" filter="url(#soft)"/>
+    <g id="steam0" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" fill="none" opacity=".85"></g>
+    <path d="M200 1040 Q200 1180 430 1180 Q660 1180 660 1040Z" fill="url(#bowlG)" stroke="#2D1A14" stroke-width="6"/>
+    <path d="M240 1080 Q300 1150 430 1150" stroke="#FFFFFF" stroke-width="10" fill="none" opacity=".35" stroke-linecap="round"/>
+    <ellipse cx="430" cy="1040" rx="232" ry="40" fill="#E0B49A" stroke="#2D1A14" stroke-width="6"/>
+    <path d="M230 1040 Q260 960 330 965 Q380 920 440 940 Q510 915 560 960 Q620 960 630 1040 Q430 1070 230 1040Z" fill="url(#riceG)" stroke="#CFC6B0" stroke-width="4"/>
+    <g id="grains0"></g>
+    <g id="bubble" opacity="0">
+      <rect x="-80" y="-80" width="160" height="140" rx="40" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+      <path d="M-20 56 L-46 96 L10 58Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+      <rect x="-24" y="50" width="40" height="12" fill="#FFFFFF"/>
+      <text x="0" y="30" text-anchor="middle" font-family="Inter" font-weight="900" font-size="110" fill="#E2483D">?</text>
+    </g>
+  </g>
+
+  <!-- scene 2: pot -->
+  <g id="g2">
+    <ellipse cx="430" cy="1190" rx="260" ry="26" fill="#000" opacity=".28" filter="url(#soft)"/>
+    <g transform="translate(430 1000)">
+      <rect x="-262" y="-40" width="60" height="30" rx="14" fill="#4D5660" stroke="#262C33" stroke-width="5"/>
+      <rect x="202" y="-40" width="60" height="30" rx="14" fill="#4D5660" stroke="#262C33" stroke-width="5"/>
+      <path d="M-215 -70 V140 Q-215 185 -170 185 H170 Q215 185 215 140 V-70Z" fill="url(#potBody)" stroke="#262C33" stroke-width="6"/>
+      <rect x="-150" y="-30" width="22" height="170" rx="11" fill="#FFFFFF" opacity=".45"/>
+      <ellipse cx="0" cy="-70" rx="218" ry="44" fill="url(#potRim)" stroke="#262C33" stroke-width="6"/>
+      <ellipse cx="0" cy="-66" rx="196" ry="34" fill="url(#riceG)"/>
+      <g id="grains2"></g>
+      <ellipse id="toxHaze" cx="0" cy="-90" rx="260" ry="120" fill="url(#toxG)" opacity="0"/>
+    </g>
+    <g transform="translate(700 1080) rotate(18)" filter="url(#drop)">
+      <ellipse cx="0" cy="0" rx="40" ry="150" fill="url(#lidG)" stroke="#262C33" stroke-width="6"/>
+      <rect x="-30" y="-24" width="26" height="48" rx="10" fill="#3A424B" stroke="#262C33" stroke-width="4"/>
+    </g>
+    <g id="bacteria"></g>
+  </g>
+
+  <!-- counter + cabinets -->
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <rect x="470" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/><rect x="596" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/>
+
+  <!-- scene 3: open fridge in front -->
+  <g id="g3">
+    <ellipse cx="760" cy="1650" rx="300" ry="30" fill="#000" opacity=".35" filter="url(#soft)"/>
+    <rect x="500" y="640" width="520" height="1010" rx="34" fill="url(#fridgeG)" stroke="#2D3A46" stroke-width="7" filter="url(#drop)"/>
+    <rect x="530" y="680" width="460" height="930" rx="20" fill="url(#fridgeIn)" stroke="#2D3A46" stroke-width="5"/>
+    <rect x="530" y="680" width="460" height="930" rx="20" fill="#FFFFFF" opacity=".15"/>
+    <g stroke="#9DB8CF" stroke-width="8"><line x1="540" y1="900" x2="980" y2="900"/><line x1="540" y1="1130" x2="980" y2="1130"/><line x1="540" y1="1360" x2="980" y2="1360"/></g>
+    <ellipse cx="760" cy="700" rx="160" ry="40" fill="#FFFFFF" opacity=".6" filter="url(#blur8)"/>
+    <!-- door swung open to the left -->
+    <path d="M500 640 L330 700 L330 1600 L500 1650Z" fill="#E9EEF3" stroke="#2D3A46" stroke-width="7"/>
+    <g stroke="#9DB8CF" stroke-width="7"><line x1="345" y1="920" x2="490" y2="890"/><line x1="345" y1="1200" x2="490" y2="1180"/></g>
+    <rect x="360" y="980" width="16" height="140" rx="8" fill="#9AA6B2"/>
+    <g id="tups"></g>
+    <g id="frost" opacity=".9"></g>
+  </g>
+
+  <!-- scene 2 / 3 tags (in world) -->
+  <g id="tagTox" opacity="0">
+    <rect x="-130" y="-36" width="260" height="72" rx="36" fill="#FFFFFF" stroke="#8E3CE0" stroke-width="5" filter="url(#drop)"/>
+    <circle cx="-92" cy="0" r="12" fill="#8E3CE0"/>
+    <text class="mono" x="14" y="12" text-anchor="middle" font-size="34" fill="#8E3CE0" letter-spacing="4">TOXINA</text>
+  </g>
+</g>
+
+<rect width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- overlay scenes -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="#0E1620" opacity=".72"/>
+  <g clip-path="url(#lensClip)">
+    <rect x="200" y="590" width="680" height="680" fill="#D9C9A6"/>
+    <g id="bigGrains"></g>
+    <g id="spores"></g>
+  </g>
+  <circle cx="540" cy="930" r="330" fill="url(#lensG)"/>
+  <circle cx="540" cy="930" r="330" fill="none" stroke="#2D3A46" stroke-width="26"/>
+  <circle cx="540" cy="930" r="344" fill="none" stroke="#5D6B78" stroke-width="6"/>
+  <rect x="770" y="1170" width="60" height="260" rx="30" fill="#2D3A46" transform="rotate(-40 800 1300)"/>
+  <g id="thermo" opacity="0">
+    <rect x="-22" y="-150" width="44" height="240" rx="22" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6"/>
+    <rect id="thermoFill" x="-10" y="-20" width="20" height="100" rx="10" fill="#E2483D"/>
+    <circle cx="0" cy="100" r="38" fill="#E2483D" stroke="#2D3A46" stroke-width="6"/>
+    <text class="mono" x="60" y="-110" font-size="40" fill="#FFFFFF">100°C</text>
+  </g>
+  <g id="tagBac" opacity="0">
+    <rect x="-230" y="-36" width="460" height="72" rx="36" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="12" text-anchor="middle" font-size="34" fill="#1F7A6F" letter-spacing="3">BACILLUS CEREUS</text>
+  </g>
+  <g id="tagSurv" opacity="0">
+    <rect x="-290" y="-36" width="580" height="72" rx="36" fill="#FFFFFF" stroke="#E2483D" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="11" text-anchor="middle" font-size="30" fill="#E2483D" letter-spacing="2">SOBREVIVEN A LA COCCIÓN</text>
+  </g>
+</g>
+
+<g id="tagHeat" opacity="0">
+  <rect x="-290" y="-36" width="580" height="72" rx="36" fill="#FFFFFF" stroke="#E2483D" stroke-width="5" filter="url(#drop)"/>
+  <text class="mono" x="24" y="11" text-anchor="middle" font-size="29" fill="#E2483D" letter-spacing="1">EL CALOR NO LA DESTRUYE</text>
+  <g transform="translate(-245 0)"><path d="M0 -24 C14 -8 18 4 10 18 C4 26 -4 26 -10 18 C-18 6 -12 -6 0 -24Z" fill="#FF8A2B"/><line x1="-20" y1="-20" x2="20" y2="20" stroke="#E2483D" stroke-width="6" stroke-linecap="round"/></g>
+</g>
+<g id="tagNight" opacity="0">
+  <rect x="-270" y="-36" width="540" height="72" rx="36" fill="#1B2550" stroke="#FFC23D" stroke-width="5" filter="url(#drop)"/>
+  <path d="M-220 -14 a18 18 0 1 0 16 26 a14 14 0 1 1 -16 -26Z" fill="#FFC23D"/>
+  <text class="mono" x="20" y="11" text-anchor="middle" font-size="30" fill="#FFFFFF" letter-spacing="2">EL PROBLEMA FUE ANOCHE</text>
+</g>
+<g id="tagHour" opacity="0">
+  <rect x="-220" y="-36" width="440" height="72" rx="36" fill="#FFFFFF" stroke="#3A86FF" stroke-width="5" filter="url(#drop)"/>
+  <text class="mono" x="0" y="11" text-anchor="middle" font-size="30" fill="#1F5FCC" letter-spacing="2">EN MENOS DE 1 HORA</text>
+</g>
+<g id="tagShallow" opacity="0">
+  <rect x="-170" y="-36" width="340" height="72" rx="36" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="5" filter="url(#drop)"/>
+  <text class="mono" x="0" y="11" text-anchor="middle" font-size="30" fill="#1F7A6F" letter-spacing="2">POCO HONDOS</text>
+</g>
+<g id="tagStack" opacity="0">
+  <rect x="-160" y="-36" width="320" height="72" rx="36" fill="#FFFFFF" stroke="#E2483D" stroke-width="5" filter="url(#drop)"/>
+  <text class="mono" x="0" y="11" text-anchor="middle" font-size="30" fill="#E2483D" letter-spacing="2">SIN APILAR</text>
+</g>
+
+<!-- scene 4: rules -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="#0E1620" opacity=".72"/>
+  <text x="540" y="470" text-anchor="middle" font-family="Inter" font-weight="900" font-size="88" fill="#FFFFFF">LAS 3 <tspan fill="#FFC23D">REGLAS</tspan></text>
+  <g id="cards"></g>
+</g>
+
+<!-- scene 5: CTA -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620" opacity=".78"/>
+  <g id="ctaBowl" transform="translate(540 820)">
+    <path d="M-230 0 Q-230 150 0 150 Q230 150 230 0Z" fill="url(#bowlG)" stroke="#2D1A14" stroke-width="7"/>
+    <ellipse cx="0" cy="0" rx="232" ry="42" fill="#E0B49A" stroke="#2D1A14" stroke-width="7"/>
+    <path d="M-200 0 Q-170 -90 -100 -85 Q-50 -130 10 -110 Q80 -135 130 -90 Q190 -90 200 0 Q0 30 -200 0Z" fill="url(#riceG)" stroke="#CFC6B0" stroke-width="4"/>
+  </g>
+  <text x="540" y="1110" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="#FFFFFF">CIENCIA EN EL <tspan fill="#E2483D">PLATO</tspan></text>
+  <g id="ctaPill" transform="translate(540 1260)">
+    <rect x="-330" y="-56" width="660" height="112" rx="56" fill="#FFC23D" stroke="#2D3A46" stroke-width="6"/>
+    <text x="0" y="20" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="#1B232B">COMENTA "ARROZ"</text>
+  </g>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CIENCIA EN EL <tspan fill="#E2483D">PLATO</tspan></text>
+<g transform="translate(930 101)"><rect x="-90" y="-26" width="180" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="8">ARROZ</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0">Fuentes: AESAN (2026) · Food Standards Agency</text>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function pop(id, t, t0, x, y, d = .4) { const p = eb((t - t0) / d); $(id).setAttribute("opacity", clamp((t - t0) / .15)); $(id).setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p)})`); }
+
+// statics
+for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6, r0 = i % 3 ? 96 : 84;
+  mk("line", { x1: Math.cos(a) * r0, y1: Math.sin(a) * r0, x2: Math.cos(a) * 106, y2: Math.sin(a) * 106, stroke: "#2D3A46", "stroke-width": i % 3 ? 5 : 9, "stroke-linecap": "round" }, $("ticks")); }
+for (let i = 0; i < 170; i++) { const a = rnd() * Math.PI * 2, r = Math.sqrt(rnd()); const x = Math.cos(a) * 180 * r, y = -66 + Math.sin(a) * 28 * r, ang = rnd() * 180;
+  mk("ellipse", { cx: x, cy: y, rx: 9, ry: 4, transform: `rotate(${ang} ${x} ${y})`, fill: "#FFFFFF", stroke: "#D8D0BC", "stroke-width": 1.5 }, $("grains2")); }
+for (let i = 0; i < 90; i++) { const x = 250 + rnd() * 360, y = 960 + rnd() * 80; if (Math.abs(x - 430) / 200 + Math.abs(y - 1005) / 60 > 1.6) continue; const ang = rnd() * 180;
+  mk("ellipse", { cx: x, cy: y, rx: 10, ry: 4.5, transform: `rotate(${ang} ${x} ${y})`, fill: "#FFFFFF", stroke: "#D8D0BC", "stroke-width": 1.5 }, $("grains0")); }
+for (let i = 0; i < 26; i++) { const x = 230 + rnd() * 620, y = 620 + rnd() * 620, a = rnd() * 180; mk("use", { href: "#grain", transform: `translate(${x} ${y}) rotate(${a}) scale(${2.2 + rnd()})` }, $("bigGrains")); }
+const SP = []; for (let i = 0; i < 9; i++) SP.push({ x: 330 + rnd() * 420, y: 740 + rnd() * 380, ph: rnd() * 6, el: mk("use", { href: "#spore" }, $("spores")) });
+const B = []; for (let i = 0; i < 20; i++) B.push({ x: 430 + (rnd() - .5) * 520, y: 760 + rnd() * 300, rot: (rnd() - .5) * 70, ph: rnd() * 6, sc: .85 + rnd() * .4, el: mk("use", { href: "#bac" }, $("bacteria")) });
+const TU = []; for (let i = 0; i < 3; i++) TU.push(mk("use", { href: "#tup" }, $("tups")));
+const steamPaths = []; for (let i = 0; i < 3; i++) steamPaths.push(mk("path", {}, $("steam0")));
+const CARDS = [["24 H", "Cómetelo en un día"], ["74°C", "Recalienta hasta que humee"], ["×1", "Solo una vez"]].map((c, i) => {
+  const g = mk("g", { opacity: 0 }, $("cards"));
+  mk("rect", { x: -470, y: -95, width: 940, height: 190, rx: 36, fill: "#FFFFFF", filter: "url(#drop)" }, g);
+  mk("rect", { x: -440, y: -65, width: 190, height: 130, rx: 24, fill: ["#3A86FF", "#E2483D", "#2A9D8F"][i] }, g);
+  const t1 = mk("text", { x: -345, y: 22, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 58, fill: "#FFFFFF" }, g); t1.textContent = c[0];
+  const t2 = mk("text", { x: -215, y: 15, "font-family": "Inter", "font-weight": 900, "font-size": 42, fill: "#1B232B" }, g); t2.textContent = c[1];
+  return g; });
+
+// captions
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); ts.textContent = (j ? " " : "") + (w[0] === "ARROZ" ? "ARROZ" : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1560 + (1 - p) * 24})`);
+}
+
+function setClock(hrs, label) {
+  $("hMin").setAttribute("transform", `rotate(${hrs * 360})`); $("hHour").setAttribute("transform", `rotate(${hrs * 30 + 60})`);
+  $("hoursLbl").textContent = label || "";
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+window.render = function (t) {
+  const s = sceneAt(t), lt = t - L[s].start, D = L[s].dur;
+  ["g0", "g1", "g2", "g3", "g4", "g5"].forEach((id, i) => show(id, i === s));
+  show("person", s === 0 || s === 2);
+  ["tagTox", "tagHeat", "tagNight", "tagHour", "tagShallow", "tagStack"].forEach(id => $(id).setAttribute("opacity", 0));
+  $("srcTxt").setAttribute("opacity", s === 4 ? 1 : 0);
+  $("brandTxt").setAttribute("fill", s === 1 || s >= 4 ? "#FFFFFF" : "#2D3A46");
+  // defaults
+  $("nightTint").setAttribute("opacity", 0); $("sunDisc").setAttribute("cy", 330);
+  setClock(1.5, ""); $("eyesOpen").setAttribute("opacity", 0); $("eyesClosed").setAttribute("opacity", 1); show("phoneArm", true);
+  $("head").setAttribute("transform", `rotate(${Math.sin(t * 1.6) * 3} 0 10)`);
+  $("glow").setAttribute("opacity", (.6 + .4 * Math.sin(t * 7)).toFixed(2));
+  let zoom = 1 + .05 * clamp(lt / D);
+
+  if (s === 0) {
+    $("eyesOpen").setAttribute("opacity", 1); $("eyesClosed").setAttribute("opacity", 0); show("phoneArm", false);
+    steamPaths.forEach((p, i) => { const x0 = 350 + i * 80; let d = `M${x0} 960`; for (let k = 1; k < 10; k++) d += ` L${x0 + Math.sin(k * .7 + t * 4 + i) * 14} ${960 - k * 26}`; p.setAttribute("d", d); });
+    const bp = eb((t - W(0, 1)) / .4); $("bubble").setAttribute("opacity", clamp((t - W(0, 1)) / .15)); $("bubble").setAttribute("transform", `translate(690 720) scale(${Math.max(.01, bp)})`);
+    if (t >= W(0, 10)) { $("nightTint").setAttribute("opacity", .6 * eo((t - W(0, 10)) / .5)); $("sunDisc").setAttribute("cy", 330 + 260 * eo((t - W(0, 10)) / .5)); pop("tagNight", t, W(0, 13), 540, 1330); }
+  }
+  if (s === 1) {
+    zoom = 1;
+    SP.forEach((sp, i) => { const born = W(1, 4) + i * .09, p = eb((t - born) / .35);
+      sp.el.setAttribute("opacity", clamp((t - born) / .15));
+      sp.el.setAttribute("transform", `translate(${sp.x + Math.sin(t * 1.5 + sp.ph) * 10} ${sp.y + Math.cos(t * 1.8 + sp.ph) * 8}) rotate(${t * 30 + sp.ph * 40}) scale(${Math.max(.01, p) * 1.3})`); });
+    pop("tagBac", t, W(1, 8), 540, 520);
+    const th = W(1, 13); $("thermo").setAttribute("opacity", clamp((t - th + .3) / .2)); $("thermo").setAttribute("transform", `translate(150 860)`);
+    const f = eo((t - th + .3) / .8); $("thermoFill").setAttribute("y", -20 - 110 * f); $("thermoFill").setAttribute("height", 100 + 110 * f);
+    pop("tagSurv", t, th, 540, 1350);
+  }
+  if (s === 2) {
+    const tw = W(2, 9), tm = W(2, 11);
+    const hrs = Math.pow(clamp((t - L[2].start) / (tw - L[2].start + .3)), 1.1) * 6 + Math.max(0, t - tw - .3) * .35;
+    setClock(hrs, `+${Math.floor(hrs)} H`);
+    const dusk = clamp(hrs / 6); $("nightTint").setAttribute("opacity", (dusk * .55).toFixed(3)); $("sunDisc").setAttribute("cy", 330 + dusk * 260);
+    let n = t < tw ? 0 : (t < tm ? 3 : Math.min(B.length, Math.floor(3 * Math.pow(2, (t - tm) * 2.2))));
+    B.forEach((b, i) => { if (i >= n) { b.el.setAttribute("opacity", 0); return; }
+      const born = i < 3 ? tw + i * .12 : tm + Math.log2((i + 1) / 3) / 2.2, p = eb((t - born) / .35);
+      const fx = b.x + Math.sin(t * 1.3 + b.ph) * 14, fy = b.y + Math.cos(t * 1.7 + b.ph) * 10, q = eo((t - born) / .5);
+      b.el.setAttribute("opacity", Math.min(1, p * 2).toFixed(2));
+      b.el.setAttribute("transform", `translate(${(430 + (fx - 430) * q).toFixed(1)} ${(935 + (fy - 935) * q).toFixed(1)}) rotate(${b.rot + Math.sin(t * 2 + b.ph) * 8}) scale(${(b.sc * Math.max(.01, p)).toFixed(3)})`); });
+    const tt = W(2, 15); $("toxHaze").setAttribute("opacity", (eo((t - tt + .2) / .8) * (.85 + .15 * Math.sin(t * 5))).toFixed(2));
+    pop("tagTox", t, tt, 430, 690); pop("tagHeat", t, W(2, 18), 540, 1330);
+  }
+  if (s === 3) {
+    $("nightTint").setAttribute("opacity", .55); $("sunDisc").setAttribute("cy", 590);
+    const h = clamp((t - L[3].start) / 2.2); setClock(h, h < 1 ? `${Math.round(h * 60)} MIN` : "1 H");
+    pop("tagHour", t, W(3, 8), 790, 610);
+    TU.forEach((u, i) => { const t0 = W(3, 11) + i * .25, p = eo((t - t0) / .5);
+      const tx = 760, ty = 840 + i * 230, sx = 200 + i * 60, sy = 1450;
+      u.setAttribute("opacity", clamp((t - t0) / .1)); u.setAttribute("transform", `translate(${sx + (tx - sx) * p} ${sy + (ty - sy) * p - Math.sin(p * Math.PI) * 120})`); });
+    pop("tagShallow", t, W(3, 12), 300, 1250); pop("tagStack", t, W(3, 15), 300, 1350);
+  }
+  if (s === 4) {
+    zoom = 1; CARDS.forEach((g, i) => { const t0 = W(4, [0, 4, 9][i]), p = eo((t - t0) / .4);
+      g.setAttribute("opacity", clamp((t - t0) / .2)); g.setAttribute("transform", `translate(${540 + (1 - p) * 700} ${760 + i * 250})`); });
+  }
+  if (s === 5) {
+    zoom = 1; const b = 1 + .03 * Math.sin(t * 4); $("ctaBowl").setAttribute("transform", `translate(540 820) scale(${b})`);
+    const p = eb((t - W(5, 6)) / .4), pul = t > W(5, 7) ? 1 + .05 * Math.sin((t - W(5, 7)) * 9) : 1;
+    $("ctaPill").setAttribute("opacity", clamp((t - W(5, 6)) / .15)); $("ctaPill").setAttribute("transform", `translate(540 1260) scale(${Math.max(.01, p) * pul})`);
+  }
+  $("world").setAttribute("transform", `translate(540 960) scale(${zoom}) translate(-540 -960)`);
+  $("flash").setAttribute("opacity", (s > 0 && lt < .12 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  caption(t);
+};
+</script>
+</body></html>
