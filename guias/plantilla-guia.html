@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Head;src:url(file:///usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:Ser;font-style:italic;src:url(file:///usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-Italic.ttf)}
+@font-face{font-family:Ser;font-style:italic;font-weight:600;src:url(file:///usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-SemiBoldItalic.ttf)}
+@font-face{font-family:Inter;font-weight:400;src:url(file:///usr/share/fonts/opentype/inter/Inter-Regular.otf)}
+@font-face{font-family:Inter;font-weight:600;src:url(file:///usr/share/fonts/opentype/inter/Inter-SemiBold.otf)}
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:Inter;color:#1E2A26;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:#FFFDF8;padding:34mm 20mm 26mm}
+.page:last-child{page-break-after:auto}
+.dark{background:#10201A;color:#F4EFE6}
+.glow{position:absolute;border-radius:50%;filter:blur(30px);pointer-events:none}
+.hdr,.ftr{position:absolute;left:20mm;right:20mm;display:flex;justify-content:space-between;font-size:7.2pt;letter-spacing:.32em;text-transform:uppercase;color:#9AA39E}
+.hdr{top:12mm}.ftr{bottom:11mm}
+.dark .hdr,.dark .ftr{color:#7E8C85}
+.label{font-size:7.6pt;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:#D9432F;margin:0 0 5mm}
+.dark .label{color:#FFC23D}
+h1,h2{font-family:Head;font-weight:400;letter-spacing:-.02em;margin:0}
+h1{font-size:50pt;line-height:1.02}
+h2{font-size:27pt;line-height:1.08;margin-bottom:6mm}
+em{font-family:Ser;font-style:italic;font-weight:600;letter-spacing:0;font-size:1.06em}
+.lead{font-size:13pt;line-height:1.55;color:#1E2A26;margin:0 0 7mm}
+.dark .lead{color:#C9D3CD}
+p{font-size:10.5pt;line-height:1.62;color:#4C5A54;margin:0 0 4mm}
+.dark p{color:#AEBBB4}
+b,strong{color:#1E2A26;font-weight:700}
+.dark b{color:#FFFFFF}
+.bignum{font-family:Head;font-size:96pt;line-height:1;color:#22362E;margin-bottom:6mm}
+.rows{border-top:1px solid #E7E1D3;margin-top:4mm}
+.row{display:flex;gap:9mm;padding:4.6mm 0;border-bottom:1px solid #E7E1D3}
+.row .n{font-family:Head;color:#D9432F;font-size:12pt;min-width:9mm}
+.row h4{margin:0 0 1.5mm;font-size:11.5pt;color:#1E2A26}
+.row p{margin:0;font-size:10pt}
+table{width:100%;border-collapse:collapse;font-size:9.8pt;margin:3mm 0 6mm}
+th{text-align:left;font-size:7.4pt;letter-spacing:.22em;text-transform:uppercase;color:#7C8882;font-weight:700;padding:3mm 3mm;border-bottom:2px solid #1E2A26}
+td{padding:3.4mm 3mm;border-bottom:1px solid #E7E1D3;vertical-align:top;line-height:1.45;color:#3E4B45}
+td:first-child{font-weight:700;color:#1E2A26}
+td.hl{color:#D9432F;font-weight:700}
+.callout{background:#FFF4D6;border-radius:3mm;padding:5mm 6mm;font-size:10pt;line-height:1.6;color:#4C5A54;margin-top:4mm}
+.callout b{color:#B06A00}
+.callout.green{background:#E6F4EE}.callout.green b{color:#1F7A6F}
+.stat{display:flex;align-items:center;gap:8mm;background:#10201A;color:#fff;border-radius:4mm;padding:7mm 8mm;margin:2mm 0 7mm}
+.stat .v{font-family:Head;font-size:44pt;color:#FFC23D;line-height:1}
+.stat p{color:#C9D3CD;margin:0;font-size:10.5pt}
+.stat b{color:#fff}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{position:relative;padding:3.4mm 0 3.4mm 9mm;border-bottom:1px solid #E7E1D3;font-size:10.5pt;line-height:1.55;color:#4C5A54}
+ul.clean li:before{content:"";position:absolute;left:0;top:5.6mm;width:4mm;height:4mm;border-radius:50%;background:#FFC23D;box-shadow:0 0 0 1.6px #1E2A26 inset}
+.myth td:first-child{font-family:Ser;font-style:italic;font-weight:600;font-size:12pt;width:42%}
+.src li{font-size:9.6pt;padding:2.4mm 0;border-bottom:1px solid #E7E1D3;list-style:none}
+.src{padding:0;margin:0 0 8mm}
+.src a{color:#1E2A26;text-decoration:none;border-bottom:1px solid #FFC23D}
+.author{display:flex;align-items:center;gap:5mm;margin-top:14mm}
+.author img{width:17mm;height:17mm;border-radius:50%;box-shadow:0 0 0 1.5px rgba(255,255,255,.25)}
+.author .nm{font-weight:700;font-size:10.5pt;color:#fff}
+.author .rl{font-size:8.6pt;color:#8FA098}
+.cta{margin-top:10mm;background:#FFC23D;color:#10201A;border-radius:4mm;padding:8mm;display:flex;align-items:center;gap:7mm}
+.cta img{width:24mm;height:24mm;border-radius:50%}
+.cta .t{font-family:Head;font-size:17pt;line-height:1.15}
+.cta .s{font-size:10pt;margin-top:2mm;color:#3B2A00}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="page dark">
+  <div class="glow" style="width:150mm;height:150mm;right:-50mm;top:-40mm;background:radial-gradient(circle,#FFC23D55,#FFC23D00 70%)"></div>
+  <div class="glow" style="width:120mm;height:120mm;left:-50mm;bottom:-50mm;background:radial-gradient(circle,#2A9D8F55,#2A9D8F00 70%)"></div>
+  <div class="hdr"><span style="color:#F4EFE6;font-weight:700">Cuchara de Ciencia</span><span>Guarda las sobras sin riesgos</span><span>Pág 01 / 08</span></div>
+  <div style="position:absolute;right:20mm;top:42mm;width:62mm;height:62mm;border-radius:50%;overflow:hidden;box-shadow:0 10mm 25mm rgba(0,0,0,.4)"><img src="file:///home/claude/avatar/cuchara-de-ciencia-perfil.png" style="width:100%;height:100%"></div>
+  <div style="position:absolute;left:20mm;right:20mm;top:118mm">
+    <div class="label">Guía gratuita · Por Cuchara de Ciencia</div>
+    <h1>Guarda las<br><em>sobras</em> sin<br>riesgos</h1>
+    <p class="lead" style="margin-top:9mm;max-width:130mm"><b>6 reglas, una tabla de tiempos y 5 mitos desmontados</b>, para que el táper de ayer no te amargue el día de hoy. Todo basado en fuentes oficiales.</p>
+    <div class="author"><img src="file:///home/claude/avatar/cuchara-de-ciencia-perfil.png"><div><div class="nm">Cuchara de Ciencia</div><div class="rl">@cucharadeciencia · Ciencia de la comida en 1 minuto</div></div></div>
+  </div>
+  <div class="ftr"><span>Cuchara de Ciencia</span><span>Divulgación basada en estudios</span><span>@cucharadeciencia</span></div>
+</section>
+
+<!-- 2 DIVIDER -->
+<section class="page dark">
+  <div class="glow" style="width:120mm;height:120mm;left:-50mm;bottom:-50mm;background:radial-gradient(circle,#FFC23D33,#FFC23D00 70%)"></div>
+  <div class="hdr"><span>Cuchara de Ciencia</span><span>Guarda las sobras sin riesgos</span><span>Pág 02 / 08</span></div>
+  <div style="position:absolute;left:20mm;right:20mm;top:95mm">
+    <div class="bignum">01</div>
+    <div class="label">Por qué importa</div>
+    <h2 style="font-size:34pt;color:#fff">Lo que pasa en la <em>encimera</em>.</h2>
+    <p class="lead" style="max-width:140mm">Las sobras son seguras si se enfrían rápido, se guardan frías y se comen pronto. Casi todos los problemas vienen de dejarlas horas fuera de la nevera.</p>
+    <p style="max-width:140mm">Algunas bacterias, como <b>Bacillus cereus</b> (la del arroz), forman esporas que sobreviven a la cocción. Si la comida se queda templada, se despiertan, se multiplican y pueden fabricar <b>toxinas que el calor no destruye</b>. Por eso recalentar mucho no arregla una sobra mal guardada.</p>
+    <p style="max-width:140mm">Y ojo: las bacterias que causan intoxicaciones <b>no suelen cambiar el olor, el sabor ni el aspecto</b> de la comida. Olerla no sirve.</p>
+  </div>
+  <div class="ftr"><span>Cuchara de Ciencia</span><span>Sección 01</span><span>@cucharadeciencia</span></div>
+</section>
+
+<!-- 3 RULES -->
+<section class="page">
+  <div class="hdr"><span>Cuchara de Ciencia</span><span>Guarda las sobras sin riesgos</span><span>Pág 03 / 08</span></div>
+  <div class="label">02 · Guardar</div>
+  <h2>Las 6 <em>reglas</em> de oro.</h2>
+  <p class="lead">Si solo te quedas con una página de esta guía, que sea esta.</p>
+  <div class="rows">
+    <div class="row"><div class="n">01</div><div><h4>A la nevera en 1-2 horas como máximo</h4><p>No esperes a que se enfríe del todo en la encimera: en cuanto deje de quemar, dentro. El arroz, mejor en menos de 1 hora.</p></div></div>
+    <div class="row"><div class="n">02</div><div><h4>En recipientes pequeños y poco hondos</h4><p>Una olla grande tarda horas en enfriarse por dentro. Repártela en táperes bajos y se enfría mucho antes.</p></div></div>
+    <div class="row"><div class="n">03</div><div><h4>Sin apilar los táperes</h4><p>Hasta que estén fríos, déjalos separados para que el aire frío circule alrededor.</p></div></div>
+    <div class="row"><div class="n">04</div><div><h4>La nevera, entre 0 y 5 °C</h4><p>Si tu nevera no tiene termómetro, uno barato te dice si está enfriando de verdad.</p></div></div>
+    <div class="row"><div class="n">05</div><div><h4>Siempre tapadas</h4><p>Y separadas de los alimentos crudos, como la carne o el pescado sin cocinar.</p></div></div>
+    <div class="row"><div class="n">06</div><div><h4>Con la fecha apuntada</h4><p>Un trozo de cinta de carrocero con el día en el táper evita el «¿y esto de cuándo es?».</p></div></div>
+  </div>
+  <div class="ftr"><span>Cuchara de Ciencia</span><span>Sección 02</span><span>@cucharadeciencia</span></div>
+</section>
+
+<!-- 4 TABLE -->
+<section class="page">
+  <div class="hdr"><span>Cuchara de Ciencia</span><span>Guarda las sobras sin riesgos</span><span>Pág 04 / 08</span></div>
+  <div class="label">03 · Plazos</div>
+  <h2>Cuánto <em>aguanta</em> cada sobra.</h2>
+  <p class="lead">Regla general: las sobras se comen en <b>2 días</b> y el arroz en <b>24 horas</b>. Si no te las vas a comer a tiempo, congélalas el mismo día, no al tercero.</p>
+  <table>
+    <tr><th>Sobra</th><th>Nevera (0-5 °C)</th><th>Congelador (-18 °C)</th></tr>
+    <tr><td>Arroz cocido</td><td class="hl">24 horas</td><td>Hasta 3 meses (congélalo en cuanto se enfríe)</td></tr>
+    <tr><td>Pasta cocida</td><td>1-2 días</td><td>2-3 meses</td></tr>
+    <tr><td>Guisos, legumbres y carne cocinada</td><td>2 días</td><td>Hasta 3 meses</td></tr>
+    <tr><td>Pescado y marisco cocinado</td><td>1-2 días</td><td>2-3 meses</td></tr>
+    <tr><td>Sopas y cremas</td><td>2 días</td><td>2-3 meses</td></tr>
+    <tr><td>Tortilla, mahonesa y platos con huevo</td><td>1-2 días</td><td>No conviene congelarlos</td></tr>
+  </table>
+  <div class="callout"><b>¿Por qué 2 días si he leído 3 o 4?</b> Usamos el criterio más prudente, el de las agencias británicas (FSA y Food Standards Scotland). La agencia de EE. UU. (USDA) da hasta 3-4 días para la mayoría de sobras. En el congelador la comida es segura mucho tiempo: los plazos de la tabla son para que no pierda sabor ni textura.</div>
+  <div class="ftr"><span>Cuchara de Ciencia</span><span>Sección 03</span><span>@cucharadeciencia</span></div>
+</section>
+
+<!-- 5 REHEAT -->
+<section class="page">
+  <div class="hdr"><span>Cuchara de Ciencia</span><span>Guarda las sobras sin riesgos</span><span>Pág 05 / 08</span></div>
+  <div class="label">04 · Recalentar</div>
+  <h2>Cómo <em>recalentar</em> bien.</h2>
+  <p class="lead">Recalienta hasta que la comida humee por dentro, no solo por fuera.</p>
+  <div class="stat"><div class="v">74°C</div><p><b>La temperatura mínima que fija la AESAN</b>, mantenida al menos 15 segundos. Sin termómetro, la señal es vapor saliendo del centro del plato.</p></div>
+  <ul class="clean">
+    <li><b>Calienta solo la ración que vas a comer</b>, no el táper entero cada vez.</li>
+    <li><b>En el microondas, remueve a mitad</b> y deja reposar un minuto: calienta por zonas y deja puntos fríos.</li>
+    <li><b>Sopas, cremas y salsas</b>, que lleguen a hervir.</li>
+    <li><b>Solo una vez.</b> Lo que sobra de una sobra recalentada, se tira.</li>
+  </ul>
+  <div class="ftr"><span>Cuchara de Ciencia</span><span>Sección 04</span><span>@cucharadeciencia</span></div>
+</section>
+
+<!-- 6 FREEZE -->
+<section class="page">
+  <div class="hdr"><span>Cuchara de Ciencia</span><span>Guarda las sobras sin riesgos</span><span>Pág 06 / 08</span></div>
+  <div class="label">05 · Congelar</div>
+  <h2>Congelar y <em>descongelar</em>.</h2>
+  <p class="lead">Congela las sobras el mismo día, en cuanto estén frías, y descongélalas siempre en la nevera.</p>
+  <ul class="clean">
+    <li><b>Congela en raciones</b> y con la fecha puesta: así solo sacas lo que vas a comer.</li>
+    <li><b>Descongela en la nevera</b>, no en la encimera. Si tienes prisa, usa el programa de descongelar del microondas y cómetelo enseguida.</li>
+    <li><b>Lo descongelado, en 24 horas</b> y bien recalentado.</li>
+    <li><b>Evita volver a congelar</b> lo que ya descongelaste y recalentaste: así nunca lo recalentarás dos veces.</li>
+  </ul>
+  <div class="callout green"><b>Truco de batch cooking.</b> Si cocinas para varios días, separa en el momento lo que vas a comer en las próximas 48 horas y congela el resto. Es la forma más fácil de cumplir los plazos sin tirar comida.</div>
+  <div class="ftr"><span>Cuchara de Ciencia</span><span>Sección 05</span><span>@cucharadeciencia</span></div>
+</section>
+
+<!-- 7 MYTHS -->
+<section class="page">
+  <div class="hdr"><span>Cuchara de Ciencia</span><span>Guarda las sobras sin riesgos</span><span>Pág 07 / 08</span></div>
+  <div class="label">06 · Mitos</div>
+  <h2>Mitos que conviene <em>olvidar</em>.</h2>
+  <table class="myth">
+    <tr><th>Lo que se dice</th><th>Lo que dice la ciencia</th></tr>
+    <tr><td>«Hay que dejar que se enfríe fuera antes de meterlo en la nevera»</td><td>Es justo al revés: el rato en la encimera es cuando las bacterias crecen. A la nevera en 1-2 horas, mejor en táperes pequeños.</td></tr>
+    <tr><td>«Si huele bien, está bien»</td><td>Las bacterias que causan intoxicaciones no suelen cambiar el olor ni el sabor. Guíate por los días, no por la nariz.</td></tr>
+    <tr><td>«Si lo caliento mucho, mato todo»</td><td>El calor mata muchas bacterias, pero no destruye algunas toxinas, como la del arroz. Una sobra mal guardada no se arregla recalentando.</td></tr>
+    <tr><td>«El arroz recalentado es peligroso siempre»</td><td>Es seguro si se enfrió rápido, se guardó en la nevera, se come en 24 horas y se recalienta una sola vez.</td></tr>
+    <tr><td>«Meter comida caliente estropea la nevera»</td><td>Las neveras actuales lo soportan. Para no subir la temperatura del resto, usa raciones pequeñas y no la llenes de golpe.</td></tr>
+  </table>
+  <div class="ftr"><span>Cuchara de Ciencia</span><span>Sección 06</span><span>@cucharadeciencia</span></div>
+</section>
+
+<!-- 8 SOURCES + CTA -->
+<section class="page">
+  <div class="hdr"><span>Cuchara de Ciencia</span><span>Guarda las sobras sin riesgos</span><span>Pág 08 / 08</span></div>
+  <div class="label">Fuentes</div>
+  <h2>De dónde sale <em>todo</em> esto.</h2>
+  <ul class="src">
+    <li><a href="https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/subdetalle/Bacillus_cereus.htm">AESAN — Intoxicación y toxiinfección por Bacillus cereus</a></li>
+    <li><a href="https://www.food.gov.uk/safety-hygiene/student-guide-to-food-safety-and-hygiene">Food Standards Agency (Reino Unido) — Guía de seguridad alimentaria</a></li>
+    <li><a href="https://www.foodstandards.gov.scot/consumers/food-safety/at-home/cooking-food">Food Standards Scotland — Cocinar y guardar sobras</a></li>
+    <li><a href="https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice">Food Standards Scotland — El arroz</a></li>
+    <li><a href="https://www.fsis.usda.gov/es/node/5767">USDA — Las sobras de comida e inocuidad alimentaria</a></li>
+    <li><a href="https://www.ocu.org/alimentacion/alimentos/informe/conservacion-alimentos">OCU — ¿Cuánto dura cada alimento en la nevera?</a></li>
+  </ul>
+  <p style="font-size:9pt">Divulgación basada en fuentes oficiales, no consejo médico. Si perteneces a un grupo de riesgo (embarazo, personas mayores, niños pequeños o defensas bajas), consulta a tu médico.</p>
+  <div class="cta"><img src="file:///home/claude/avatar/cuchara-de-ciencia-perfil.png"><div><div class="t">Una cucharada de ciencia cada día.</div><div class="s">Mitos, cocina y supermercado, explicados con estudios en 1 minuto. Síguenos en Instagram: <b>@cucharadeciencia</b></div></div></div>
+  <div class="ftr"><span>Cuchara de Ciencia</span><span>Gracias por leer</span><span>@cucharadeciencia</span></div>
+</section>
+</body></html>
