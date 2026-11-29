@@ -31,5 +31,5 @@ def run(mode, arg):
         b.close()
 
 if __name__ == "__main__":
-    if sys.argv[1] == "stills": run("stills", [float(x) for x in sys.argv[2:]])
+    if sys.argv[1] == "stills": run("stills", [float(x) for x in sys.argv[2:] if not x.endswith(".html")])
     else: run("video", sys.argv[2])
