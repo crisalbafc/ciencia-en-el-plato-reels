@@ -1,9 +1,9 @@
-# Cómo se hace un reel de "Ciencia en el Plato"
+# Cómo se hace un reel de "Cuchara de Ciencia"
 
 Estilo: ilustración vectorial a pantalla completa (SVG), cocina con luz y degradados,
 personaje fijo (chico de camiseta azul), etiquetas en fuente mono con borde de color,
 subtítulos tipo karaoke abajo (caja oscura, palabra actual en amarillo #FFC23D),
-marca "CIENCIA EN EL PLATO" arriba a la izquierda y pastilla del tema arriba a la derecha.
+marca "CUCHARA DE CIENCIA" arriba a la izquierda y pastilla del tema arriba a la derecha.
 Formato 1080x1920, 30 fps, duración objetivo 50-60 s, un cambio de plano cada 4-8 s.
 
 ## Pasos
@@ -19,3 +19,8 @@ Formato 1080x1920, 30 fps, duración objetivo 50-60 s, un cambio de plano cada 4
 7. Subir el mp4 a `reels/` de este repo, y pasar a vidIQ con `vidiq_video_upload`
    (url raw.githubusercontent.com), luego `vidiq_compose` con la voz (`voiceover.audioUrl` = mcpJobId)
    y `captions.style: "none"`.
+
+## Marca
+- Nombre de la cuenta: **Cuchara de Ciencia** (Instagram @cucharadeciencia).
+- En el vídeo: "CUCHARA DE CIENCIA" (CIENCIA en rojo #E2483D) arriba a la izquierda y en la escena final.
+- Cierre de voz: "Sígueme para más cucharadas de ciencia" o "Sígueme para comer con ciencia".
