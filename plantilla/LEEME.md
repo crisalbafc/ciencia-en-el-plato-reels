@@ -36,3 +36,22 @@ Por eso todos los reels empiezan así:
 - **Primera frase de la voz de menos de 2 s** y el dato sorprendente antes del segundo 5. Nada de introducciones.
 - Durante todo el vídeo, algo cambia cada 3-4 s (zoom, objeto que entra, etiqueta), no solo al cambiar de escena.
 - El cierre ("Sígueme…") corto: ahí se va todo el mundo.
+
+## Cada reel, un vídeo único con un gancho muy bueno
+Cristóbal quiere que ningún reel parezca "otro más de la serie". El gancho es lo que más se trabaja.
+
+### Cómo se elige el gancho (obligatorio)
+1. Escribe **5 ganchos distintos** (frase de voz + 2 líneas de pantalla), cada uno con una fórmula diferente:
+   - **Error que cometes:** "Estás guardando mal el arroz" / "Lo haces mal desde siempre".
+   - **Consecuencia inesperada:** "Hervir el brócoli le roba vitaminas".
+   - **Dato que choca:** "Un litro de gazpacho = la sal de todo el día".
+   - **Mito que todos creen:** "El café NO te deshidrata".
+   - **Pregunta que pica:** "¿Por qué tu hamburguesa sale dura?".
+   - **Comparación A vs B:** "Fresco vs congelado: gana el que no crees".
+2. Puntúa cada uno de 1 a 5 en: ¿para el dedo en 1 segundo?, ¿me afecta a mí?, ¿crea una pregunta que solo se responde viendo el vídeo?, ¿es 100 % cierto según la fuente? Elige el de más puntos. **Nunca** un gancho que exagere lo que dice el estudio.
+3. Mira `reels/ganchos.md` (los ganchos ya usados) y **no repitas fórmula ni estructura** de los 3 reels anteriores. Apunta el elegido al final de ese archivo con la fecha y la fórmula.
+
+### El arranque tiene que ser único
+- En el fotograma 0, además del texto del gancho, se ve **el protagonista del tema en acción** (la sartén echando humo, el brócoli hundiéndose en el agua, el táper con bacterias brillando…), dibujado para ese reel. Nunca la cocina vacía.
+- Varía la pantalla de gancho entre reels: color de la caja (rojo #E2483D, amarillo #FFC23D con texto oscuro, verde #2A9D8F, azul #3A86FF), posición (arriba, centro, en diagonal) y entrada (temblor, zoom desde lejos, golpe con destello, tachado de un mito). No uses la misma combinación que el reel anterior.
+- Cada reel tiene al menos **una escena o recurso visual que no haya salido antes** (un gráfico nuevo, un corte del interior de un alimento, una cuenta atrás, un antes/después…).
