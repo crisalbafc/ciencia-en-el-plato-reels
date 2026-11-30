@@ -3,3 +3,6 @@
 - 2026-11-30-arroz-recalentado.txt · publicado 30/11 9:00 · https://www.instagram.com/reel/DgW7WEqIEsw/
 - 2026-11-30-0024-embutido.txt · publicado 30/11 14:00 · https://www.instagram.com/reel/DgXdu3fTPjO/
 - 2026-11-30-0025-descongelar-carne.txt · publicado 30/11 20:00 · https://www.instagram.com/reel/DgYG2wNBPpK/
+- 2026-11-30-0923-sal-hamburguesa.txt · programado 1/12 9:00
+- 2026-11-30-1327-brocoli-vapor.txt · programado 1/12 14:00
+- 2026-11-30-1745-huevo-duro-pelar.txt · programado 1/12 20:00
