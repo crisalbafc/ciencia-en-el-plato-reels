@@ -263,6 +263,16 @@ svg{display:block}
 <text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
 <g transform="translate(930 101)"><rect x="-90" y="-26" width="180" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="8">ARROZ</text></g>
 <text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0">Fuentes: AESAN (2026) · Food Standards Agency</text>
+<!-- GANCHO: visible desde el fotograma 0 (es la portada). Cambia HOOK en el script. -->
+<g id="hook">
+  <rect id="hookBg" x="0" y="0" width="1080" height="1920" fill="#0B1116" opacity=".55"/>
+  <g id="hookBox">
+    <rect id="hookRect" x="-470" y="-190" width="940" height="380" rx="44" fill="#E2483D" stroke="#11161C" stroke-width="10"/>
+    <text id="hookL1" x="0" y="-40" text-anchor="middle" font-family="Inter" font-weight="900" font-size="92" fill="#FFFFFF"></text>
+    <text id="hookL2" x="0" y="80" text-anchor="middle" font-family="Inter" font-weight="900" font-size="92" fill="#FFC23D"></text>
+    <g transform="translate(0 -250)"><circle r="62" fill="#FFC23D" stroke="#11161C" stroke-width="8"/><text x="0" y="30" text-anchor="middle" font-family="Inter" font-weight="900" font-size="90" fill="#11161C">!</text></g>
+  </g>
+</g>
 <g id="cap"></g>
 </svg>
 
@@ -320,7 +330,23 @@ function setClock(hrs, label) {
 }
 function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
 
+// GANCHO (pantalla de los primeros segundos y portada): dos líneas cortas, en mayúsculas.
+const HOOK = window.__HOOK || ["EL ARROZ DE AYER", "PUEDE INTOXICARTE"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  $("hookL1").textContent = HOOK[0]; $("hookL2").textContent = HOOK[1] || "";
+  const fit = (id) => { const e = $(id); e.removeAttribute("textLength"); const w = e.getBBox().width; if (w > 860) { e.setAttribute("textLength", 860); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  fit("hookL1"); fit("hookL2");
+  if (t >= HOOK_END + .25) { show("hook", false); return; }
+  show("hook", true);
+  const out = clamp((t - HOOK_END) / .25);           // sale en 0,25 s
+  const pulse = 1 + .035 * Math.sin(t * 9);            // late sin parar
+  const shake = t < .5 ? Math.sin(t * 60) * 8 * (1 - t / .5) : 0;
+  $("hookBox").setAttribute("transform", `translate(${540 + shake} 880) rotate(${-3 + Math.sin(t * 3)}) scale(${pulse * (1 - out * .6)})`);
+  $("hookBox").setAttribute("opacity", 1 - out); $("hookBg").setAttribute("opacity", (.55 * (1 - out)).toFixed(2));
+}
 window.render = function (t) {
+  hook(t);
   const s = sceneAt(t), lt = t - L[s].start, D = L[s].dur;
   ["g0", "g1", "g2", "g3", "g4", "g5"].forEach((id, i) => show(id, i === s));
   show("person", s === 0 || s === 2);

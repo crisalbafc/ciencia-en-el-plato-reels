@@ -10,6 +10,8 @@ def run(mode, arg):
         b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--allow-file-access-from-files"])
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
         pg.add_init_script(f"window.__TIM = {json.dumps(TIM)};")
+        hp = os.path.join(HERE, "hook.json")   # ["LÍNEA 1", "LÍNEA 2"] del gancho
+        if os.path.exists(hp): pg.add_init_script(f"window.__HOOK = {json.dumps(json.load(open(hp)), ensure_ascii=False)};")
         pg.goto("file://" + os.path.join(HERE, sys.argv[-1] if sys.argv[-1].endswith(".html") else "reel.html"))
         pg.evaluate("document.fonts.ready")
         pg.wait_for_timeout(300)
