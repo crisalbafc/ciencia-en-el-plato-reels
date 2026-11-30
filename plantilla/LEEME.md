@@ -28,11 +28,13 @@ Formato 1080x1920, 30 fps, duración objetivo 50-60 s, un cambio de plano cada 4
 ## Los 3 primeros segundos (lo más importante)
 Dato del primer reel: la mitad de la gente se fue en los primeros 5 s, y quien pasó de ahí se quedó casi hasta el final.
 Por eso todos los reels empiezan así:
-- **Pantalla de gancho desde el fotograma 0** (grupo `hook` de la plantilla): dos líneas cortas en MAYÚSCULAS
-  sobre la caja roja, la primera en blanco y la segunda en amarillo, de 2 a 4 palabras cada una
-  (p. ej. "EL ARROZ DE AYER" / "PUEDE INTOXICARTE"). Es también la portada del reel.
-  Se escribe en `hook.json` junto al reel: `["LÍNEA 1", "LÍNEA 2"]`. Se ve hasta ~2,8 s y luego sale.
-- La caja tiembla y late desde el primer fotograma: nunca una escena quieta al empezar.
+- **Portada / titular desde el fotograma 0** (grupo `hook` de la plantilla): banda oscura arriba con la marca,
+  la pastilla del tema y un titular de 1-2 líneas en MAYÚSCULAS, con la palabra clave resaltada en amarillo
+  (estilo de portada de serie, como El Cuerpo Miente). Debajo se ve la escena del tema.
+  El titular es **lo más importante del reel en 2-6 palabras** (p. ej. "EL ARROZ DE AYER" / "PUEDE *INTOXICARTE*").
+  Se escribe en `hook.json`: `["LÍNEA 1", "LÍNEA 2"]`, con `*palabra*` para la palabra resaltada (una o dos por titular).
+  El fotograma 0 es la portada en Instagram: tiene que leerse perfecto. La banda se ve hasta ~2,8 s y luego sube y sale.
+- La escena de debajo ya se mueve desde el primer fotograma: nunca una escena quieta al empezar.
 - **Primera frase de la voz de menos de 2 s** y el dato sorprendente antes del segundo 5. Nada de introducciones.
 - Durante todo el vídeo, algo cambia cada 3-4 s (zoom, objeto que entra, etiqueta), no solo al cambiar de escena.
 - El cierre ("Sígueme…") corto: ahí se va todo el mundo.
@@ -53,5 +55,5 @@ Cristóbal quiere que ningún reel parezca "otro más de la serie". El gancho es
 
 ### El arranque tiene que ser único
 - En el fotograma 0, además del texto del gancho, se ve **el protagonista del tema en acción** (la sartén echando humo, el brócoli hundiéndose en el agua, el táper con bacterias brillando…), dibujado para ese reel. Nunca la cocina vacía.
-- Varía la pantalla de gancho entre reels: color de la caja (rojo #E2483D, amarillo #FFC23D con texto oscuro, verde #2A9D8F, azul #3A86FF), posición (arriba, centro, en diagonal) y entrada (temblor, zoom desde lejos, golpe con destello, tachado de un mito). No uses la misma combinación que el reel anterior.
+- La banda del titular es SIEMPRE igual (es la seña de identidad del perfil: todas las portadas en fila tienen que parecer de la misma serie). Lo que cambia en cada reel es el titular y, sobre todo, la escena de debajo: tiene que contar el tema de un vistazo, como una viñeta (el personaje haciendo algo del tema, con 1-2 etiquetas).
 - Cada reel tiene al menos **una escena o recurso visual que no haya salido antes** (un gráfico nuevo, un corte del interior de un alimento, una cuenta atrás, un antes/después…).
