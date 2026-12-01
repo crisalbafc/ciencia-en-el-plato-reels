@@ -57,3 +57,17 @@ Cristóbal quiere que ningún reel parezca "otro más de la serie". El gancho es
 - En el fotograma 0, además del texto del gancho, se ve **el protagonista del tema en acción** (la sartén echando humo, el brócoli hundiéndose en el agua, el táper con bacterias brillando…), dibujado para ese reel. Nunca la cocina vacía.
 - La banda del titular es SIEMPRE igual (es la seña de identidad del perfil: todas las portadas en fila tienen que parecer de la misma serie). Lo que cambia en cada reel es el titular y, sobre todo, la escena de debajo: tiene que contar el tema de un vistazo, como una viñeta (el personaje haciendo algo del tema, con 1-2 etiquetas).
 - Cada reel tiene al menos **una escena o recurso visual que no haya salido antes** (un gráfico nuevo, un corte del interior de un alimento, una cuenta atrás, un antes/después…).
+
+## Formatos: el estilo se mantiene, la estructura rota
+El estilo NO cambia nunca (banda de portada, colores, personaje, voz de Antonio, marca): es lo que hace reconocible la cuenta.
+Lo que cambia de un reel a otro es el FORMATO (la estructura del vídeo). Elige el que mejor cuente el tema,
+sin repetir el formato de los 2 reels anteriores (mira la columna de formato en `reels/ganchos.md`):
+
+1. **A vs B** — "¿Hervido o al vapor?", "¿Fresco o congelado?". Pantalla partida en dos columnas, se comparan 2-3 datos y gana uno (con un sello o una corona).
+2. **Mito vs realidad** — se enuncia el mito, cae un sello rojo "MITO", y se explica la verdad con el dato del estudio.
+3. **3 errores que cometes con…** — lista rápida con cuenta atrás (3, 2, 1); el peor error al final.
+4. **Qué pasa en tu cuerpo cuando…** — línea de tiempo (a los 10 min, a la hora, al día siguiente…) con el personaje y un reloj o calendario.
+5. **Ranking / tier list** — 4-5 opciones colocadas de peor a mejor en una escalera o tabla S-A-B-C; la sorpresa en el puesto alto.
+6. **¿Qué harías tú?** — se plantea una situación con 2-3 opciones en pantalla ("piénsalo antes de que te lo diga"), se explica y se revela la buena al final. Engancha a verlo entero.
+
+Apunta el formato elegido en `reels/ganchos.md` junto al gancho (campo "formato: …").
