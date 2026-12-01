@@ -10,5 +10,13 @@
 - cristinags._
 - palomacomeyhabla
 
+## 2026-12-01 (5)
+- gominolasdepetroleo (Miguel Ángel Lurueña, tecnólogo de alimentos)
+- beatrizcalidad (Beatriz Robles, seguridad alimentaria)
+- yanicalvo74 (Yanina Calvo, nutricionista)
+- analisisterra (México, análisis de etiquetas y contenido neto)
+- vet_guada (Guadalupe, etiquetado de alimentos; cuenta pequeña)
+
 ## Vistas pero no propuestas aún (revisar antes)
-- nutjavieravaldivieso (Chile), yanicalvo74, garcesphillips, biancabor_
+- dimequecomes (Lucía Martínez; último reel propio 15/11, revisar actividad)
+- Descartadas: nutjavieravaldivieso (publis de suplementos), garcesphillips (remedios "salud natural"), biancabor_ (inactiva desde 4/11), toniiglesiasmetabolico, drwillisofficial (ciencia general, México), juanrevenga (inactivo en IG)
