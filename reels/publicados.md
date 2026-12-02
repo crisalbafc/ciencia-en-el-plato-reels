@@ -8,4 +8,4 @@
 - 2026-11-30-1745-huevo-duro-pelar.txt · publicado 1/12 20:02 · https://www.instagram.com/reel/DgarszhoQ_m/
 - 2026-12-01-1232-comida-caliente-nevera.txt · publicado 2/12 12:30 · https://www.instagram.com/reel/Dgccx62Odsj/
 - 2026-12-01-2017-freidora-aire.txt · publicado 2/12 16:32 · https://www.instagram.com/reel/Dgc4jKwKZI_/
-- 2026-12-02-0927-proteina.txt · programado 2/12 20:30
+- 2026-12-02-0927-proteina.txt · publicado 2/12 20:31 · https://www.instagram.com/reel/DgdT3OeuHc9/
