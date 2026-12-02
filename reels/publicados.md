@@ -6,3 +6,6 @@
 - 2026-11-30-0923-sal-hamburguesa.txt · publicado 1/12 9:01 · https://www.instagram.com/reel/DgZgLS4I2g_/
 - 2026-11-30-1327-brocoli-vapor.txt · publicado 1/12 14:01 · https://www.instagram.com/reel/DgaCeyKB4en/
 - 2026-11-30-1745-huevo-duro-pelar.txt · publicado 1/12 20:02 · https://www.instagram.com/reel/DgarszhoQ_m/
+- 2026-12-01-1232-comida-caliente-nevera.txt · publicado 2/12 12:30
+- 2026-12-01-2017-freidora-aire.txt · programado 2/12 16:30
+- 2026-12-02-0927-proteina.txt · programado 2/12 20:30
