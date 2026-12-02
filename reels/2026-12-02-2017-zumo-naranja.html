@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8EC5F0"/><stop offset="1" stop-color="#D8ECFA"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <filter id="glowF" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <linearGradient id="glassG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#BFE3FF" stop-opacity=".35"/><stop offset=".25" stop-color="#FFFFFF" stop-opacity=".6"/><stop offset="1" stop-color="#9CC9EE" stop-opacity=".3"/></linearGradient>
+  <linearGradient id="fridgeG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D8E0E8"/><stop offset=".3" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C5CFD9"/></linearGradient>
+  <radialGradient id="fridgeIn" cx=".5" cy=".2" r=".9"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#DDF0FF"/><stop offset="1" stop-color="#A9CBE6"/></radialGradient>
+  <!-- nuevo: zumo, naranja, botella, papel de aluminio, oxígeno, vitamina C, batería -->
+  <linearGradient id="juiceG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB627"/><stop offset=".55" stop-color="#FF9408"/><stop offset="1" stop-color="#E96F00"/></linearGradient>
+  <linearGradient id="juiceSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".3" stop-color="#FFF" stop-opacity=".18"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+  <radialGradient id="orangeG" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#FFC24A"/><stop offset=".6" stop-color="#FF8C0A"/><stop offset="1" stop-color="#D45F00"/></radialGradient>
+  <radialGradient id="pulpG" cx=".5" cy=".5" r=".55"><stop offset="0" stop-color="#FFE29A"/><stop offset=".8" stop-color="#FFB13B"/><stop offset="1" stop-color="#F08A00"/></radialGradient>
+  <linearGradient id="foilG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E99A6"/><stop offset=".2" stop-color="#E9EEF3"/><stop offset=".35" stop-color="#B4BEC9"/><stop offset=".55" stop-color="#F7FAFC"/><stop offset=".8" stop-color="#A3AEBA"/><stop offset="1" stop-color="#7C8794"/></linearGradient>
+  <radialGradient id="o2G" cx=".35" cy=".3" r=".7"><stop offset="0" stop-color="#FF8A80"/><stop offset=".7" stop-color="#E2483D"/><stop offset="1" stop-color="#A9271E"/></radialGradient>
+  <radialGradient id="vitG" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#FFF1B0"/><stop offset=".7" stop-color="#FFC23D"/><stop offset="1" stop-color="#E59A10"/></radialGradient>
+  <linearGradient id="batG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1F8A5A"/><stop offset="1" stop-color="#5BE39A"/></linearGradient>
+  <linearGradient id="batY" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E5A21B"/><stop offset="1" stop-color="#FFE27A"/></linearGradient>
+  <clipPath id="glassClip"><path d="M-84 -256 L84 -256 L70 -10 Q68 0 58 0 L-58 0 Q-68 0 -70 -10Z"/></clipPath>
+  <clipPath id="bottleClip"><path d="M-70 -250 Q-70 -300 -34 -320 L-34 -372 L34 -372 L34 -320 Q70 -300 70 -250 L70 -14 Q70 0 56 0 L-56 0 Q-70 0 -70 -14Z"/></clipPath>
+  <g id="jglass">
+    <ellipse cx="0" cy="4" rx="90" ry="12" fill="#000" opacity=".25" filter="url(#soft)"/>
+    <g clip-path="url(#glassClip)">
+      <rect x="-90" y="-212" width="180" height="220" fill="url(#juiceG)"/>
+      <rect x="-90" y="-212" width="180" height="220" fill="url(#juiceSide)"/>
+      <ellipse cx="0" cy="-212" rx="82" ry="10" fill="#FFD27A"/>
+      <g fill="#FFE7A8" opacity=".75"><ellipse cx="-30" cy="-160" rx="6" ry="3"/><ellipse cx="22" cy="-120" rx="5" ry="2.5"/><ellipse cx="-12" cy="-70" rx="6" ry="3"/><ellipse cx="40" cy="-40" rx="4" ry="2"/><ellipse cx="-44" cy="-100" rx="4" ry="2"/><ellipse cx="10" cy="-185" rx="5" ry="2.5"/></g>
+    </g>
+    <path d="M-84 -256 L84 -256 L70 -10 Q68 0 58 0 L-58 0 Q-68 0 -70 -10Z" fill="url(#glassG)" opacity=".35"/><path d="M-84 -256 L84 -256 L70 -10 Q68 0 58 0 L-58 0 Q-68 0 -70 -10Z" fill="none" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M-66 -236 L-56 -24" stroke="#FFFFFF" stroke-width="10" opacity=".55" stroke-linecap="round"/>
+    <g transform="translate(70 -256) rotate(20)">
+      <path d="M-46 0 A46 46 0 0 1 46 0Z" fill="url(#orangeG)" stroke="#B35200" stroke-width="5"/>
+      <path d="M-36 -2 A36 36 0 0 1 36 -2Z" fill="url(#pulpG)"/>
+      <g stroke="#FFF4D6" stroke-width="3"><line x1="0" y1="-2" x2="0" y2="-34"/><line x1="0" y1="-2" x2="-25" y2="-24"/><line x1="0" y1="-2" x2="25" y2="-24"/></g>
+    </g>
+  </g>
+  <g id="orange">
+    <circle r="62" fill="url(#orangeG)" stroke="#B35200" stroke-width="5"/>
+    <g fill="#D66A00" opacity=".35"><circle cx="-20" cy="10" r="3"/><circle cx="14" cy="24" r="3"/><circle cx="26" cy="-6" r="3"/><circle cx="-6" cy="-24" r="3"/><circle cx="-30" cy="-12" r="3"/></g>
+    <ellipse cx="-22" cy="-26" rx="16" ry="9" fill="#FFFFFF" opacity=".35" transform="rotate(-30 -22 -26)"/>
+    <path d="M0 -60 Q20 -90 46 -80 Q30 -58 0 -60Z" fill="#4CAF50" stroke="#2E7D32" stroke-width="4"/>
+  </g>
+  <g id="halfOr">
+    <ellipse cx="0" cy="0" rx="64" ry="28" fill="url(#orangeG)" stroke="#B35200" stroke-width="5"/>
+    <ellipse cx="0" cy="-4" rx="54" ry="20" fill="url(#pulpG)"/>
+    <g stroke="#FFF4D6" stroke-width="3"><line x1="-50" y1="-4" x2="50" y2="-4"/><line x1="-30" y1="-18" x2="30" y2="10"/><line x1="30" y1="-18" x2="-30" y2="10"/></g>
+  </g>
+  <g id="bottle">
+    <ellipse cx="0" cy="4" rx="84" ry="12" fill="#000" opacity=".25" filter="url(#soft)"/>
+    <g clip-path="url(#bottleClip)">
+      <rect x="-80" y="-300" width="160" height="310" fill="url(#juiceG)"/>
+      <rect x="-80" y="-300" width="160" height="310" fill="url(#juiceSide)"/>
+      <g fill="#FFE7A8" opacity=".7"><ellipse cx="-26" cy="-200" rx="6" ry="3"/><ellipse cx="20" cy="-130" rx="5" ry="2.5"/><ellipse cx="-14" cy="-60" rx="6" ry="3"/></g>
+    </g>
+    <path d="M-70 -250 Q-70 -300 -34 -320 L-34 -372 L34 -372 L34 -320 Q70 -300 70 -250 L70 -14 Q70 0 56 0 L-56 0 Q-70 0 -70 -14Z" fill="url(#glassG)" opacity=".35"/><path d="M-70 -250 Q-70 -300 -34 -320 L-34 -372 L34 -372 L34 -320 Q70 -300 70 -250 L70 -14 Q70 0 56 0 L-56 0 Q-70 0 -70 -14Z" fill="none" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M-52 -250 L-52 -30" stroke="#FFFFFF" stroke-width="10" opacity=".55" stroke-linecap="round"/>
+    <rect x="-70" y="-190" width="140" height="70" rx="6" fill="#FFF6E5" stroke="#2D3A46" stroke-width="4"/>
+    <text class="mono" x="0" y="-146" text-anchor="middle" font-size="26" fill="#C77C12" letter-spacing="2">ZUMO</text>
+  </g>
+  <g id="bcapShape"><rect x="-42" y="-30" width="84" height="40" rx="8" fill="#2A9D8F" stroke="#1B5E57" stroke-width="5"/><g stroke="#1B5E57" stroke-width="3"><line x1="-26" y1="-24" x2="-26" y2="4"/><line x1="-10" y1="-24" x2="-10" y2="4"/><line x1="6" y1="-24" x2="6" y2="4"/><line x1="22" y1="-24" x2="22" y2="4"/></g></g>
+  <g id="o2"><circle cx="-17" cy="0" r="24" fill="url(#o2G)" stroke="#7A1A14" stroke-width="4"/><circle cx="17" cy="0" r="24" fill="url(#o2G)" stroke="#7A1A14" stroke-width="4"/><circle cx="-24" cy="-8" r="6" fill="#FFFFFF" opacity=".6"/><circle cx="10" cy="-8" r="6" fill="#FFFFFF" opacity=".6"/></g>
+  <g id="vitc"><circle r="30" fill="url(#vitG)" stroke="#9A6A00" stroke-width="4"/><text y="14" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#7A4A00">C</text></g>
+  <g id="vitDead"><circle r="30" fill="#8A939C" stroke="#4E565E" stroke-width="4"/><text y="14" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#4E565E">C</text></g>
+  <g id="flake" stroke="#BFE6FF" stroke-width="5" stroke-linecap="round"><line x1="0" y1="-20" x2="0" y2="20"/><line x1="-17" y1="-10" x2="17" y2="10"/><line x1="-17" y1="10" x2="17" y2="-10"/><line x1="-6" y1="-15" x2="0" y2="-9"/><line x1="6" y1="-15" x2="0" y2="-9"/></g>
+  <g id="check"><circle r="34" fill="#2A9D8F" stroke="#FFFFFF" stroke-width="5"/><path d="M-15 0 L-4 12 L17 -12" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="juicer">
+    <ellipse cx="0" cy="4" rx="130" ry="14" fill="#000" opacity=".25" filter="url(#soft)"/>
+    <path d="M-120 -60 Q-120 0 -60 0 L60 0 Q120 0 120 -60Z" fill="url(#glassG)" stroke="#2D3A46" stroke-width="6"/>
+    <path d="M-104 -50 Q-100 -10 -60 -10 L60 -10 Q100 -10 104 -50Z" fill="url(#juiceG)" opacity=".9"/>
+    <rect x="-130" y="-72" width="260" height="20" rx="10" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5"/>
+    <path d="M-50 -66 Q-40 -150 0 -160 Q40 -150 50 -66Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5"/>
+    <g stroke="#B8C2CC" stroke-width="4"><line x1="-20" y1="-72" x2="-8" y2="-148"/><line x1="20" y1="-72" x2="8" y2="-148"/><line x1="0" y1="-72" x2="0" y2="-156"/></g>
+    <path d="M120 -50 L160 -60" stroke="#2D3A46" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g id="stamp">
+    <rect x="-250" y="-90" width="500" height="180" rx="22" fill="none" stroke="#E2483D" stroke-width="16"/>
+    <rect x="-226" y="-66" width="452" height="132" rx="12" fill="none" stroke="#E2483D" stroke-width="5"/>
+    <text y="44" text-anchor="middle" font-family="Inter" font-weight="900" font-size="130" fill="#E2483D" letter-spacing="10">MITO</text>
+  </g>
+</defs>
+
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <g filter="url(#drop)">
+    <rect x="70" y="230" width="400" height="400" rx="18" fill="#FFFFFF"/>
+    <rect x="88" y="248" width="364" height="364" rx="10" fill="url(#sky)"/>
+    <circle cx="380" cy="330" r="46" fill="#FFD36B"/>
+    <path d="M88 560 Q180 500 270 548 T452 530 V612 H88Z" fill="#9CC79A" opacity=".9"/>
+    <rect x="266" y="248" width="10" height="364" fill="#FFFFFF"/><rect x="88" y="424" width="364" height="10" fill="#FFFFFF"/>
+    <rect x="52" y="630" width="436" height="22" rx="8" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(790 360)" filter="url(#drop)">
+    <circle r="132" fill="#2D3A46"/><circle r="116" fill="#FFFDF8"/><g id="ticks"></g>
+    <rect id="hHour" x="-6" y="-62" width="12" height="70" rx="6" fill="#2D3A46"/>
+    <rect id="hMin" x="-4" y="-96" width="8" height="104" rx="4" fill="#E2483D"/>
+    <circle r="11" fill="#2D3A46"/>
+  </g>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#tiles)"/>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#wall)" opacity=".25"/>
+
+  <!-- escena 0 / 5: exprimidor con naranjas en la encimera -->
+  <g id="g0">
+    <use href="#juicer" transform="translate(230 1172)"/>
+    <g id="halfSpin"><use href="#halfOr" transform="scale(.8)"/></g>
+    <use id="or0a" href="#orange" transform="translate(430 1112) scale(.95)"/>
+    <use id="or0b" href="#orange" transform="translate(540 1124) scale(.75) rotate(40)"/>
+    <g id="drips0"></g>
+    <use id="bot5" href="#bottle" opacity="0"/>
+    <g id="bcap5"><use href="#bcapShape"/></g>
+  </g>
+
+  <!-- personaje -->
+  <g id="person" transform="translate(800 905)">
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-60 140 Q0 175 60 140" stroke="#2A4E9F" stroke-width="6" fill="none"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <g id="eyes"><circle cx="-26" cy="20" r="9" fill="#22160F"/><circle cx="26" cy="20" r="9" fill="#22160F"/>
+      <circle cx="-23" cy="17" r="3" fill="#FFFFFF"/><circle cx="29" cy="17" r="3" fill="#FFFFFF"/></g>
+      <path id="brows" d="M-40 -2 q12 -8 24 -2 M16 -4 q12 -6 24 2" stroke="#22160F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-30" cy="46" rx="13" ry="7" fill="#F08E86" opacity=".5"/><ellipse cx="36" cy="46" rx="13" ry="7" fill="#F08E86" opacity=".5"/>
+      <path id="mouth" d="M-10 56 q12 12 24 0" stroke="#7A4A33" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="glassArm">
+      <path d="M-70 170 Q-170 190 -190 90" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+      <use href="#jglass" transform="translate(-190 150) scale(.62)"/>
+      <circle cx="-226" cy="84" r="24" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <g id="vits0"></g>
+    </g>
+    <path d="M70 170 Q120 220 100 280" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <rect x="470" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/><rect x="596" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/>
+</g>
+
+<rect width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- escena 1: sello MITO + el estudio, hora a hora -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <circle cx="540" cy="1080" r="380" fill="#FF9408" opacity=".10" filter="url(#soft)"/>
+  <g id="pillEst" opacity="0">
+    <rect x="-380" y="-46" width="760" height="92" rx="46" fill="#1F3A5F" stroke="#7FB2E5" stroke-width="4"/>
+    <text class="mono" x="0" y="12" text-anchor="middle" font-size="30" fill="#FFFFFF" letter-spacing="2">ESTUDIO · ZUMO RECIÉN EXPRIMIDO</text>
+  </g>
+  <use id="glass1" href="#jglass"/>
+  <g id="vits1"></g>
+  <use id="stamp1" href="#stamp" opacity="0"/>
+  <g id="ruler" opacity="0">
+    <line x1="-400" y1="0" x2="400" y2="0" stroke="#5B6B7B" stroke-width="8" stroke-linecap="round"/>
+    <line id="rulerFill" x1="-400" y1="0" x2="-400" y2="0" stroke="#FFC23D" stroke-width="8" stroke-linecap="round"/>
+    <g id="rTicks"></g>
+  </g>
+</g>
+
+<!-- escena 2: reloj + batería de vitamina C -->
+<g id="g2">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <text class="mono" x="540" y="330" text-anchor="middle" font-size="30" fill="#9FB3C8" letter-spacing="3">VITAMINA C DEL ZUMO · VASO ABIERTO</text>
+  <g id="clk2">
+    <circle r="190" fill="#2D3A46"/><circle r="172" fill="#FFFDF8"/><g id="ticks2"></g>
+    <path id="clkArc" d="" fill="#FFC23D" opacity=".35"/>
+    <rect id="c2h" x="-8" y="-92" width="16" height="104" rx="8" fill="#2D3A46"/>
+    <rect id="c2m" x="-5" y="-146" width="10" height="160" rx="5" fill="#E2483D"/>
+    <circle r="14" fill="#2D3A46"/>
+    <text id="c2t" x="0" y="268" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="#FFFFFF">0 MIN</text>
+  </g>
+  <g id="bat2">
+    <rect x="-40" y="-262" width="80" height="34" rx="10" fill="#9FB3C8"/>
+    <rect x="-120" y="-232" width="240" height="440" rx="34" fill="#13202B" stroke="#9FB3C8" stroke-width="10"/>
+    <rect id="batFill" x="-100" y="-212" width="200" height="400" rx="20" fill="url(#batG)"/>
+    <g opacity=".25" stroke="#0E1620" stroke-width="6"><line x1="-100" y1="-112" x2="100" y2="-112"/><line x1="-100" y1="-12" x2="100" y2="-12"/><line x1="-100" y1="88" x2="100" y2="88"/></g>
+    <use href="#vitc" transform="translate(0 -20) scale(1.6)"/>
+    <text class="mono" x="0" y="262" text-anchor="middle" font-size="28" fill="#9FB3C8" letter-spacing="2">VITAMINA C</text>
+    <text id="batPct" x="0" y="-290" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="#FFC23D" opacity="0">50 %</text>
+  </g>
+  <use id="glass2" href="#jglass"/>
+  <g id="o2s2"></g>
+  <g id="tagNada" opacity="0">
+    <rect x="-200" y="-50" width="400" height="100" rx="50" fill="#2A9D8F" stroke="#FFFFFF" stroke-width="5" filter="url(#drop)"/>
+    <text x="0" y="17" text-anchor="middle" font-family="Inter" font-weight="900" font-size="48" fill="#FFFFFF">CASI NADA</text>
+  </g>
+  <g id="tagMitad" opacity="0">
+    <rect x="-280" y="-56" width="560" height="112" rx="56" fill="#FFC23D" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+    <text x="0" y="19" text-anchor="middle" font-family="Inter" font-weight="900" font-size="52" fill="#1B232B">½ EN 6 HORAS</text>
+  </g>
+</g>
+
+<!-- escena 3: el enemigo es el oxígeno; nevera ≈ encimera -->
+<g id="g3">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="g3a">
+    <g id="clk3">
+      <circle r="120" fill="#2D3A46"/><circle r="106" fill="#FFFDF8"/>
+      <rect x="-6" y="-60" width="12" height="70" rx="6" fill="#2D3A46" transform="rotate(60)"/>
+      <rect id="c3m" x="-4" y="-90" width="8" height="100" rx="4" fill="#E2483D"/>
+      <circle r="10" fill="#2D3A46"/>
+    </g>
+    <g id="xClk" opacity="0" stroke="#E2483D" stroke-width="26" stroke-linecap="round"><line x1="-110" y1="-110" x2="110" y2="110"/><line x1="110" y1="-110" x2="-110" y2="110"/></g>
+    <g id="bigO2">
+      <circle r="250" fill="#E2483D" opacity=".12" filter="url(#soft)"/>
+      <use href="#o2" transform="scale(4.2)"/>
+      <g id="o2face">
+        <path d="M-118 -38 L-58 -16 M118 -38 L58 -16" stroke="#3A0A06" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="-74" cy="6" r="14" fill="#3A0A06"/><circle cx="74" cy="6" r="14" fill="#3A0A06"/>
+        <path d="M-40 60 Q0 34 40 60" stroke="#3A0A06" stroke-width="10" fill="none" stroke-linecap="round"/>
+      </g>
+      <text y="190" text-anchor="middle" font-family="Inter" font-weight="900" font-size="72" fill="#FFFFFF">O₂</text>
+    </g>
+    <g id="vits3"></g>
+    <g id="tagEnem" opacity="0">
+      <rect x="-280" y="-50" width="560" height="100" rx="50" fill="#E2483D" stroke="#FFFFFF" stroke-width="5" filter="url(#drop)"/>
+      <text x="0" y="17" text-anchor="middle" font-family="Inter" font-weight="900" font-size="48" fill="#FFFFFF">EL OXÍGENO</text>
+    </g>
+  </g>
+  <g id="g3b">
+    <text class="mono" x="540" y="430" text-anchor="middle" font-size="30" fill="#9FB3C8" letter-spacing="3">4 HORAS · MISMO ZUMO</text>
+    <g id="fr3">
+      <rect x="-150" y="-250" width="300" height="500" rx="26" fill="url(#fridgeG)" stroke="#2D3A46" stroke-width="7"/>
+      <rect x="-128" y="-228" width="256" height="456" rx="14" fill="url(#fridgeIn)" stroke="#9AB3C9" stroke-width="4"/>
+      <line x1="-124" y1="-40" x2="124" y2="-40" stroke="#9AB3C9" stroke-width="8" stroke-linecap="round"/>
+      <use href="#jglass" transform="translate(0 -46) scale(.62)"/>
+      <use href="#jglass" transform="translate(0 216) scale(.62)" opacity="0"/>
+      <g id="fl3"></g>
+      <text x="0" y="330" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="#8FD3FF">4 °C</text>
+    </g>
+    <g id="cnt3">
+      <circle cx="90" cy="-250" r="56" fill="#FFD36B"/>
+      <g id="rays3" stroke="#FFD36B" stroke-width="10" stroke-linecap="round"></g>
+      <rect x="-170" y="0" width="340" height="40" rx="10" fill="url(#counter)"/>
+      <use href="#jglass" transform="translate(0 0) scale(.9)"/>
+      <text x="0" y="130" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="#FFB38F">25 °C</text>
+    </g>
+    <g id="approx" transform="translate(540 960)"><circle r="70" fill="#FFC23D" stroke="#1B232B" stroke-width="6"/><text y="30" text-anchor="middle" font-family="Inter" font-weight="900" font-size="96" fill="#1B232B">≈</text></g>
+    <g id="tagSinDif" opacity="0">
+      <rect x="-330" y="-46" width="660" height="92" rx="46" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="5" filter="url(#drop)"/>
+      <text class="mono" x="0" y="12" text-anchor="middle" font-size="32" fill="#1F7A6F" letter-spacing="2">SIN DIFERENCIA CLARA</text>
+    </g>
+  </g>
+</g>
+
+<!-- escena 4: tapado, frío y a oscuras -> solo un 15 % -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <rect id="coldTint" width="1080" height="1920" fill="#3A86FF" opacity="0"/>
+  <g id="timer4">
+    <circle r="96" fill="#13202B" stroke="#2D3A46" stroke-width="8"/>
+    <circle r="76" fill="none" stroke="#2F4558" stroke-width="18"/>
+    <path id="t4Arc" d="" fill="none" stroke="#FFC23D" stroke-width="18" stroke-linecap="round"/>
+    <text id="t4Txt" x="0" y="20" text-anchor="middle" font-family="Inter" font-weight="900" font-size="56" fill="#FFFFFF">0 H</text>
+  </g>
+  <g id="chips4">
+    <g id="ch1" opacity="0"><rect x="-200" y="-44" width="400" height="88" rx="44" fill="#13202B" stroke="#2A9D8F" stroke-width="5"/><use href="#check" transform="translate(-150 0) scale(.85)"/><text x="30" y="18" text-anchor="middle" font-family="Inter" font-weight="900" font-size="48" fill="#FFFFFF">TAPADO</text></g>
+    <g id="ch2" opacity="0"><rect x="-200" y="-44" width="400" height="88" rx="44" fill="#13202B" stroke="#2A9D8F" stroke-width="5"/><use href="#check" transform="translate(-150 0) scale(.85)"/><text x="30" y="18" text-anchor="middle" font-family="Inter" font-weight="900" font-size="48" fill="#FFFFFF">FRÍO</text></g>
+    <g id="ch3" opacity="0"><rect x="-200" y="-44" width="400" height="88" rx="44" fill="#13202B" stroke="#2A9D8F" stroke-width="5"/><use href="#check" transform="translate(-150 0) scale(.85)"/><text x="30" y="18" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#FFFFFF">A OSCURAS</text></g>
+  </g>
+  <g id="bot4g">
+    <use href="#bottle"/>
+    <g id="foil4"><clipPath id="foilClip"><rect id="foilRect" x="-90" y="0" width="180" height="0"/></clipPath>
+      <g clip-path="url(#foilClip)"><path d="M-76 -250 Q-76 -306 -38 -326 L-38 -372 L38 -372 L38 -326 Q76 -306 76 -250 L76 -10 Q76 4 60 4 L-60 4 Q-76 4 -76 -10Z" fill="url(#foilG)" stroke="#5E6874" stroke-width="5"/>
+      <g stroke="#FFFFFF" stroke-width="4" opacity=".5" fill="none"><path d="M-60 -220 L-20 -190 L-50 -140 L10 -100"/><path d="M40 -240 L20 -170 L56 -120"/><path d="M-56 -60 L0 -40 L-30 -10"/></g></g></g>
+    <g id="bcap4"><use href="#bcapShape"/></g>
+  </g>
+  <g id="fl4"></g>
+  <g id="pctBox" opacity="0">
+    <rect x="-210" y="-100" width="420" height="200" rx="40" fill="#2A9D8F" stroke="#FFFFFF" stroke-width="6" filter="url(#drop)"/>
+    <text class="mono" x="0" y="-48" text-anchor="middle" font-size="26" fill="#0E1620" letter-spacing="2">SOLO PERDIÓ</text>
+    <text id="pctTxt" x="0" y="58" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#0E1620">15 %</text>
+  </g>
+</g>
+
+<!-- escena 6: cierre -->
+<g id="g6">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="ctaIcon"><use href="#jglass" transform="translate(-120 120) scale(1.05)"/><use href="#bottle" transform="translate(130 120) scale(.9)"/><use href="#bcapShape" transform="translate(130 -216) scale(.9)"/></g>
+  <text x="540" y="1110" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="#FFFFFF">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  <g id="ctaPill" transform="translate(540 1260)">
+    <rect x="-330" y="-56" width="660" height="112" rx="56" fill="#FFC23D" stroke="#2D3A46" stroke-width="6"/>
+    <text x="0" y="20" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="#1B232B">COMENTA "MITOS"</text>
+  </g>
+  <text id="ctaSub" class="mono" x="540" y="1380" text-anchor="middle" font-size="30" fill="#FFFFFF" letter-spacing="1" opacity="0">GUÍA GRATIS: <tspan fill="#FFC23D">30 MITOS DESMONTADOS</tspan></text>
+</g>
+
+<!-- etiquetas portada -->
+<g id="bubble0" opacity="0">
+  <path d="M-230 -70 Q-230 -100 -200 -100 L200 -100 Q230 -100 230 -70 L230 50 Q230 80 200 80 L-120 80 L-190 140 L-170 80 L-200 80 Q-230 80 -230 50Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+  <text x="0" y="8" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="#E2483D">¡BÉBETELO YA!</text>
+</g>
+<g id="tagVit0" opacity="0">
+  <rect x="-260" y="-40" width="520" height="80" rx="40" fill="#FFFFFF" stroke="#E9A23B" stroke-width="5" filter="url(#drop)"/>
+  <text class="mono" x="0" y="12" text-anchor="middle" font-size="30" fill="#C77C12" letter-spacing="1">¿SE VAN LAS VITAMINAS?</text>
+</g>
+<g id="tagSin5" opacity="0">
+  <rect x="-190" y="-44" width="380" height="88" rx="44" fill="#2A9D8F" stroke="#FFFFFF" stroke-width="5" filter="url(#drop)"/>
+  <text x="0" y="16" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FFFFFF">SIN PRISA</text>
+</g>
+<g id="tagTap5" opacity="0">
+  <rect x="-230" y="-40" width="460" height="80" rx="40" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="5" filter="url(#drop)"/>
+  <text class="mono" x="0" y="12" text-anchor="middle" font-size="30" fill="#1F7A6F" letter-spacing="2">BOTELLA TAPADA</text>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(930 101)"><rect x="-90" y="-26" width="180" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="6">ZUMO</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0"></text>
+<!-- GANCHO / PORTADA: banda oscura arriba con el titular (estilo portada de la serie). Cambia HOOK en hook.json. -->
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 31; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function pop(id, t, t0, x, y, d = .4, r = 0) { const p = eb((t - t0) / d); $(id).setAttribute("opacity", clamp((t - t0) / .15)); $(id).setAttribute("transform", `translate(${x} ${y}) rotate(${r}) scale(${Math.max(.01, p)})`); }
+function place(id, x, y, s = 1, o = 1, r = 0) { $(id).setAttribute("transform", `translate(${x} ${y}) rotate(${r}) scale(${s})`); $(id).setAttribute("opacity", o); }
+
+// estáticos
+function ticks(gid, R1, R2, R3) { for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6, r0 = i % 3 ? R1 : R2;
+  mk("line", { x1: Math.cos(a) * r0, y1: Math.sin(a) * r0, x2: Math.cos(a) * R3, y2: Math.sin(a) * R3, stroke: "#2D3A46", "stroke-width": i % 3 ? 5 : 9, "stroke-linecap": "round" }, $(gid)); } }
+ticks("ticks", 96, 84, 106); ticks("ticks2", 146, 128, 160);
+for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; mk("line", { x1: Math.cos(a) * 74, y1: Math.sin(a) * 74, x2: Math.cos(a) * 100, y2: Math.sin(a) * 100 }, $("rays3")); }
+// regla de tiempo (escena 1)
+const RT = []; for (let i = 0; i <= 4; i++) { const g = mk("g", { opacity: 0 }, $("rTicks")); const x = -400 + i * 200;
+  mk("circle", { cx: x, cy: 0, r: 18, fill: "#FFC23D", stroke: "#0E1620", "stroke-width": 5 }, g);
+  const tx = mk("text", { x, y: 66, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 40, fill: "#FFFFFF" }, g); tx.textContent = i + " h"; RT.push(g); }
+// vitaminas C
+function vits(gid, n, href = "#vitc") { const a = []; for (let i = 0; i < n; i++) a.push({ el: mk("use", { href }, $(gid)), ph: rnd(), x: (rnd() - .5), s: .6 + rnd() * .4 }); return a; }
+const V0 = vits("vits0", 5), V1 = vits("vits1", 6);
+const V3 = []; for (let i = 0; i < 8; i++) { const g = mk("g", {}, $("vits3")); const a = mk("use", { href: "#vitc" }, g), b = mk("use", { href: "#vitDead", opacity: 0 }, g); V3.push({ g, b, ang: i / 8 * Math.PI * 2 + .3, ph: rnd() }); }
+// oxígeno (escena 2)
+const OX = []; for (let i = 0; i < 6; i++) OX.push({ el: mk("use", { href: "#o2" }, $("o2s2")), ph: rnd(), x: (rnd() - .5) * 360, s: .6 + rnd() * .35 });
+// copos
+function flakes(gid, n, w) { const a = []; for (let i = 0; i < n; i++) a.push({ el: mk("use", { href: "#flake" }, $(gid)), x: (rnd() - .5) * w, ph: rnd(), s: .5 + rnd() * .6 }); return a; }
+const FL3 = flakes("fl3", 5, 220), FL4 = flakes("fl4", 12, 900);
+function flakeAnim(arr, cx, cy, t, fall, o = 1) { arr.forEach((f, i) => { const ph = (t * .35 + f.ph) % 1;
+  f.el.setAttribute("transform", `translate(${(cx + f.x + Math.sin(t * 2 + i) * 12).toFixed(1)} ${(cy - fall / 2 + ph * fall).toFixed(1)}) rotate(${(t * 60 + i * 30) % 360}) scale(${f.s})`);
+  f.el.setAttribute("opacity", (o * Math.sin(ph * Math.PI)).toFixed(2)); }); }
+// gotas del exprimidor
+const DR = []; for (let i = 0; i < 3; i++) DR.push(mk("ellipse", { rx: 7, ry: 11, fill: "#FF9408" }, $("drips0")));
+
+// subtítulos
+const KEEP = new Set(["MITOS"]);
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); const bare = w[0].replace(/[.,:;]$/, ""); ts.textContent = (j ? " " : "") + (KEEP.has(bare) ? w[0] : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1560 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// GANCHO (portada)
+const HOOK = window.__HOOK || ["«BÉBETELO RÁPIDO»", "ES UN *MITO*"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+const S1 = "Fuente: Nakilcioğlu-Taş y Ötleş (2020) An Acad Bras Cienc 92(2)";
+const SRC = ["", S1, S1, S1, S1, "", ""];
+const TAGS = ["bubble0", "tagVit0", "tagSin5", "tagTap5"];
+function arcPath(R, frac) { frac = Math.min(.9999, Math.max(0, frac)); const a = 2 * Math.PI * frac; const ex = Math.sin(a) * R, ey = -Math.cos(a) * R;
+  return `M0 ${-R} A${R} ${R} 0 ${a > Math.PI ? 1 : 0} 1 ${ex.toFixed(1)} ${ey.toFixed(1)}`; }
+window.render = function (t) {
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start, D = L[s].dur;
+  ["g1", "g2", "g3", "g4", "g6"].forEach(id => show(id, id === "g" + s));
+  const inWorld = s === 0 || s === 5;
+  show("world", inWorld); show("person", inWorld); show("g0", inWorld);
+  TAGS.forEach(id => $(id).setAttribute("opacity", 0));
+  const src = SRC[s];
+  $("srcTxt").textContent = src; $("srcTxt").setAttribute("opacity", src ? 1 : 0);
+  $("brandTxt").setAttribute("fill", inWorld ? "#2D3A46" : "#FFFFFF");
+  $("hMin").setAttribute("transform", `rotate(${t * 40})`); $("hHour").setAttribute("transform", `rotate(${100 + t * 3})`);
+  let zoom = 1;
+
+  if (inWorld) {
+    // exprimidor girando y gotas cayendo
+    $("halfSpin").setAttribute("transform", `translate(230 ${1040 + Math.sin(t * 8) * 3}) rotate(${Math.sin(t * 6) * 10})`);
+    DR.forEach((d, i) => { const ph = (t * 1.4 + i / 3) % 1; d.setAttribute("cx", 230 + (i - 1) * 26); d.setAttribute("cy", 1080 + ph * 60); d.setAttribute("opacity", (Math.sin(ph * Math.PI)).toFixed(2)); });
+    $("or0a").setAttribute("transform", `translate(430 ${1112 + Math.sin(t * 3) * 2}) rotate(${Math.sin(t * 2) * 4}) scale(.95)`);
+  }
+  if (s === 0) {
+    // el personaje con su zumo; las "vitaminas" se escapan del vaso (el mito)
+    const look = Math.sin(t * 2.4);
+    $("head").setAttribute("transform", `rotate(${(-6 + look * 4).toFixed(2)} 0 10)`);
+    $("eyes").setAttribute("transform", `translate(${(-8 + look * 3).toFixed(1)} -2)`);
+    $("brows").setAttribute("d", "M-40 -10 q12 -10 24 -4 M16 -8 q12 -10 24 -2");
+    $("mouth").setAttribute("d", "M-12 60 q12 -10 24 0");
+    const bob = Math.sin(t * 3) * 8;
+    $("glassArm").setAttribute("transform", `translate(0 ${bob.toFixed(1)}) rotate(${(Math.sin(t * 2) * 3).toFixed(2)} -70 170)`);
+    V0.forEach((v, i) => { const ph = (t * .55 + v.ph) % 1; const x = -190 + v.x * 120 + Math.sin(t * 3 + i) * 14, y = -20 - ph * 260;
+      v.el.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(v.s * 1.4 * (1 - .3 * ph)).toFixed(2)})`); v.el.setAttribute("opacity", Math.min(1, Math.sin(ph * Math.PI) * 1.6).toFixed(2)); });
+    $("bubble0").setAttribute("opacity", 1); $("bubble0").setAttribute("transform", `translate(330 ${720 + Math.sin(t * 3) * 6}) rotate(-3) scale(${(1 + .03 * Math.sin(t * 7)).toFixed(3)})`);
+    $("tagVit0").setAttribute("opacity", 1);     $("tagVit0").setAttribute("transform", `translate(540 ${1330 + Math.sin(t * 3 + 1) * 6}) rotate(-2) scale(1.25)`);
+    show("bot5", false); show("bcap5", false); $("or0b").setAttribute("opacity", 1); $("or0a").setAttribute("opacity", 1);
+    zoom = 1.02 + .03 * clamp(t / 2.5);
+  }
+  if (s === 1) {
+    // sello MITO + estudio medido hora a hora
+    const gp = eo(lt / .35);
+    place("glass1", 540, 1300 + (1 - gp) * 300, 1.25, 1);
+    V1.forEach((v, i) => { const ph = (t * .5 + v.ph) % 1; const x = 540 + v.x * 200, y = 960 - ph * 240;
+      v.el.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(v.s).toFixed(2)})`); v.el.setAttribute("opacity", (Math.sin(ph * Math.PI) * (1 - clamp((t - W(1, 0) - .15) / .2))).toFixed(2)); });
+    const ts = W(1, 0) + .05, sp = clamp((t - ts) / .22);
+    if (t >= ts) { const sc = 2.4 - 1.4 * eo(sp); place("stamp1", 540, 760, sc, clamp(sp * 2), -10); } else $("stamp1").setAttribute("opacity", 0);
+    zoom = 1; const shake = (t >= ts + .2 && t < ts + .45) ? Math.sin(t * 90) * 10 * (1 - (t - ts - .2) / .25) : 0;
+    $("g1").setAttribute("transform", `translate(${shake.toFixed(1)} 0)`);
+    pop("pillEst", t, W(1, 1), 540, 430);
+    const tr = W(1, 5) - .1;
+    $("ruler").setAttribute("opacity", clamp((t - tr + .3) / .2)); $("ruler").setAttribute("transform", "translate(540 1400) scale(.9)");
+    RT.forEach((g, i) => { const t0 = tr + i * .14; const q = eb((t - t0) / .3); g.setAttribute("opacity", clamp((t - t0) / .1)); const x = -400 + i * 200; g.setAttribute("transform", `translate(${x} 0) scale(${Math.max(.01, q)}) translate(${-x} 0)`); });
+    $("rulerFill").setAttribute("x2", (-400 + 800 * eo((t - tr) / .8)).toFixed(1));
+  } else $("g1").setAttribute("transform", "");
+  if (s === 2) {
+    // reloj que avanza y batería de vitamina C que baja
+    place("clk2", 300, 700 + (1 - eo(lt / .4)) * -400, .95, 1);
+    place("bat2", 800, 760 + (1 - eo(lt / .4)) * 500, .9, 1);
+    const t0 = W(2, 2), t1 = W(2, 7) + .2, tA = W(2, 13), tB = W(2, 19);
+    let m = 15 * eio((t - t0) / (t1 - t0)); if (t > tA) m = 15 + 345 * eio((t - tA) / (tB - tA));
+    $("c2m").setAttribute("transform", `rotate(${m * 6})`); $("c2h").setAttribute("transform", `rotate(${m * .5})`);
+    $("clkArc").setAttribute("d", m > 0.2 ? arcPath(172, Math.min(m, 60) / 60) + " L0 0Z" : "");
+    $("c2t").textContent = m < 59.5 ? Math.round(m) + " MIN" : (m >= 359 ? "6 HORAS" : Math.floor(m / 60) + " H " + String(Math.round(m % 60)).padStart(2, "0"));
+    const lvl = Math.exp(-Math.LN2 * m / 366);
+    const h = 400 * lvl; $("batFill").setAttribute("y", (188 - h).toFixed(1)); $("batFill").setAttribute("height", h.toFixed(1));
+    $("batFill").setAttribute("fill", lvl < .7 ? "url(#batY)" : "url(#batG)");
+    $("batPct").setAttribute("opacity", clamp((t - tB - .1) / .2));
+    // vaso abierto: entra el oxígeno
+    const to = W(2, 8);
+    place("glass2", 540, 1440 + (1 - eo((t - to) / .4)) * 500, 1.0, clamp((t - to) / .1));
+    OX.forEach((o, i) => { const ph = (t * .45 + o.ph) % 1; const x = 540 + o.x * (1 - ph * .8), y = 920 + ph * 240;
+      o.el.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(t * 80 + i * 50) % 360}) scale(${o.s})`); o.el.setAttribute("opacity", (clamp((t - to - .2) / .3) * Math.sin(ph * Math.PI)).toFixed(2)); });
+    pop("tagNada", t, W(2, 6), 300, 1080, .4, -3);
+    if (t > to) $("tagNada").setAttribute("opacity", 1 - clamp((t - to) / .2));
+    pop("tagMitad", t, W(2, 19) - .05, 540, 1080, .4, 3);
+    zoom = 1;
+  }
+  if (s === 3) {
+    const tN = W(3, 9);
+    show("g3a", t < tN); show("g3b", t >= tN);
+    if (t < tN) {
+      // el reloj, inocente; el villano: el oxígeno
+      place("clk3", 260, 620, Math.max(.01, eb(lt / .4)), 1, Math.sin(t * 5) * 3);
+      $("c3m").setAttribute("transform", `rotate(${t * 200})`);
+      const tx = W(3, 5);
+      $("xClk").setAttribute("opacity", clamp((t - tx) / .1)); $("xClk").setAttribute("transform", `translate(260 620) scale(${Math.max(.01, eb((t - tx) / .3))})`);
+      const to = W(3, 8) - .05, op = eb((t - to) / .45);
+      $("bigO2").setAttribute("opacity", clamp((t - to) / .12));
+      $("bigO2").setAttribute("transform", `translate(${540 + Math.sin(t * 3) * 14} ${980 + Math.cos(t * 2.5) * 10}) rotate(${Math.sin(t * 4) * 5}) scale(${(Math.max(.01, op) * .9).toFixed(3)})`);
+      // vitaminas a su alrededor que se apagan al tocarlas
+      V3.forEach((v, i) => { const a = v.ang + t * .9; const r = 340 - 40 * Math.sin(t * 3 + i);
+        v.g.setAttribute("transform", `translate(${(540 + Math.cos(a) * r).toFixed(1)} ${(980 + Math.sin(a) * r * .75).toFixed(1)}) scale(.9)`);
+        v.g.setAttribute("opacity", clamp((t - to) / .3)); v.b.setAttribute("opacity", clamp((t - to - .5 - i * .12) / .15)); });
+      pop("tagEnem", t, W(3, 8) + .1, 700, 640, .4, 3);
+    } else {
+      // nevera (4 °C) ≈ encimera (25 °C)
+      const lb = t - tN;
+      place("fr3", 270, 960 + (1 - eo(lb / .35)) * 600, 1, 1);
+      place("cnt3", 810, 1000 + (1 - eo((lb - .1) / .35)) * 600, 1, 1);
+      flakeAnim(FL3, 0, -100, t, 260);
+      $("rays3").setAttribute("transform", `translate(90 -250) rotate(${t * 30})`);
+      $("approx").setAttribute("transform", `translate(540 960) scale(${(Math.max(.01, eb((t - W(3, 12)) / .4)) * (1 + .05 * Math.sin(t * 6))).toFixed(3)})`);
+      pop("tagSinDif", t, W(3, 13), 540, 1380, .4, -2);
+    }
+  }
+  if (s === 4) {
+    // botella: tapón que enrosca, frío, papel de aluminio; temporizador hasta 4 h
+    place("bot4g", 760, 1300 + (1 - eo(lt / .35)) * 500, 1.15, 1);
+    const tc = W(4, 0), cp = eo((t - tc) / .45);
+    $("bcap4").setAttribute("transform", `translate(0 ${(-400 - (1 - cp) * 140).toFixed(1)}) rotate(${((1 - cp) * 25 * Math.sin(t * 20)).toFixed(1)})`);
+    $("bcap4").setAttribute("opacity", clamp((t - tc + .2) / .2));
+    const tf = W(4, 1);
+    $("coldTint").setAttribute("opacity", (.10 * clamp((t - tf) / .4)).toFixed(3));
+    flakeAnim(FL4, 540, 1000, t, 1200, clamp((t - tf) / .4) * .8);
+    const tk = W(4, 4) - .05, fp = eio((t - tk) / .6);
+    $("foilRect").setAttribute("y", (6 - 384 * fp).toFixed(1)); $("foilRect").setAttribute("height", (384 * fp).toFixed(1));
+    [["ch1", W(4, 0)], ["ch2", W(4, 1)], ["ch3", W(4, 4)]].forEach(([id, t0], i) => pop(id, t, t0, 290, 760 + i * 120, .35, 0));
+    const tt = W(4, 6), tp = clamp((t - tt) / 1.0);
+    place("timer4", 540, 470, Math.max(.01, eb((t - tt + .1) / .35)), clamp((t - tt + .1) / .15));
+    $("t4Arc").setAttribute("d", tp > .005 ? arcPath(76, tp) : "");
+    $("t4Txt").textContent = Math.round(4 * tp) + " H";
+    const tq = W(4, 11);
+    pop("pctBox", t, tq, 290, 1200, .45, -3);
+    $("pctTxt").textContent = Math.round(15 * eo((t - tq) / .9)) + " %";
+  }
+  if (s === 5) {
+    // exprimir sin prisa; botella tapada en la encimera
+    $("head").setAttribute("transform", `rotate(${(Math.sin(t * 1.6) * 3).toFixed(2)} 0 10)`);
+    $("eyes").setAttribute("transform", "translate(-4 0)");
+    $("brows").setAttribute("d", "M-40 -2 q12 -8 24 -2 M16 -4 q12 -6 24 2");
+    $("mouth").setAttribute("d", "M-14 52 q14 18 28 0");
+    $("glassArm").setAttribute("transform", `translate(0 ${(Math.sin(t * 2) * 6).toFixed(1)}) rotate(${(Math.sin(t * 1.5) * 2).toFixed(2)} -70 170)`);
+    V0.forEach(v => v.el.setAttribute("opacity", 0)); $("or0b").setAttribute("opacity", 1 - clamp((t - W(5, 7) + .3) / .2));
+    $("tagSin5").setAttribute("opacity", clamp((t - W(5, 1)) / .15)); $("tagSin5").setAttribute("transform", `translate(270 ${730 + Math.sin(t * 3) * 6}) rotate(-3) scale(${Math.max(.01, eb((t - W(5, 1)) / .4))})`);
+    const tb = W(5, 7) - .1;
+    show("bot5", true); show("bcap5", true);
+    $("bot5").setAttribute("opacity", clamp((t - tb) / .1));
+    $("bot5").setAttribute("transform", `translate(470 ${1172 - (1 - eo((t - tb) / .35)) * 300}) scale(.62)`);
+    const cp = eo((t - tb - .3) / .4);
+    $("bcap5").setAttribute("opacity", clamp((t - tb - .2) / .15));
+    $("bcap5").setAttribute("transform", `translate(470 ${1172 - 372 * .62 - 6 - (1 - cp) * 80}) scale(.62)`);
+    pop("tagTap5", t, W(5, 8), 330, 850, .4, 2); $("or0a").setAttribute("opacity", 1 - clamp((t - W(5, 7) + .3) / .2));
+    zoom = 1.06 - .04 * clamp(lt / D);
+  }
+  if (s === 6) {
+    const b = 1 + .03 * Math.sin(t * 4); $("ctaIcon").setAttribute("transform", `translate(540 ${820}) scale(${(1.05 * b).toFixed(3)})`);
+    const p = eb((t - W(6, 7)) / .4), pul = t > W(6, 8) ? 1 + .05 * Math.sin((t - W(6, 8)) * 9) : 1;
+    $("ctaPill").setAttribute("opacity", clamp((t - W(6, 7)) / .15)); $("ctaPill").setAttribute("transform", `translate(540 1260) scale(${(Math.max(.01, p) * pul).toFixed(3)})`);
+    $("ctaSub").setAttribute("opacity", clamp((t - W(6, 13)) / .3));
+  }
+  $("world").setAttribute("transform", `translate(540 960) scale(${zoom}) translate(-540 -960)`);
+  $("flash").setAttribute("opacity", (s > 0 && lt < .12 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  caption(t);
+};
+</script>
+</body></html>
