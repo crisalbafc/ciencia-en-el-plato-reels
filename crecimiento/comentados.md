@@ -7,3 +7,7 @@
 ## 2026-12-01
 - https://www.instagram.com/reel/DgZlLUQx8ti/ (boticariagarcia, cuscús: no se hierve, se hidrata)
 - https://www.instagram.com/reel/DgZh-NYo8rt/ (beatrizcalidad, ultraprocesados y bliss point)
+
+## 2026-12-02
+- https://www.instagram.com/reel/DgYAUtQR_7h/ (nuclimed, dietas vegetales: de la teoría a la planificación real)
+- https://www.instagram.com/reel/DgaDq7kI8zm/ (cristinags._, colores de las tapas de especias Hacendado)
