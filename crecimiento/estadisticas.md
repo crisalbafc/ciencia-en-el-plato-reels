@@ -28,9 +28,22 @@ Datos de vidIQ (Instagram, @cucharadeciencia). "Tiempo medio" = tiempo medio de 
 | 2026-12-02 21:45 | comida caliente nevera (Dgccx62Odsj) | 2/12 12:30 | Error que cometes (portada con titular) | Conservación y seguridad | 47 s | 121 | 12,8 s | 27,3 % | 30,6 % | 0 | 0 | 0 | 0 |
 | 2026-12-02 21:45 | freidora de aire (Dgc4jKwKZI_) | 2/12 16:32 | ¿Qué harías tú? · consecuencia inesperada (portada con titular) | Tóxicos al cocinar (acrilamida) | 39 s | 131 | 10,0 s | 25,6 % | 39,0 % | 0 | 0 | 0 | 0 |
 | 2026-12-02 21:45 | proteína (DgdT3OeuHc9) | 2/12 20:31 | Mito vs realidad · dato que choca (portada con titular) | Proteína y suplementos | 40 s | 124 | 12,5 s | 31,3 % | 36,8 % | 3 | 0 | 0 | 1 |
+| 2026-12-03 21:45 | arroz recalentado (DgW7WEqIEsw) | 30/11 9:01 | Pregunta/miedo (sin portada) | Conservación y seguridad | 37 s | 1.298 | 12,5 s | 33,8 % | 34,9 % | 45 | 2 | 11 | 2 |
+| 2026-12-03 21:45 | embutido / tabaco (DgXdu3fTPjO) | 30/11 14:02 | Mito vs realidad (sin portada) | Cáncer y tóxicos | 60 s | 1.279 | 12,6 s | 21,0 % | 37,7 % | 39 | 2 | 11 | 4 |
+| 2026-12-03 21:45 | descongelar carne (DgYG2wNBPpK) | 30/11 20:01 | Error que cometes (sin portada) | Conservación y seguridad | 52 s | 140 | 11,4 s | 21,9 % | 33,1 % | 6 | 0 | 0 | 0 |
+| 2026-12-03 21:45 | sal hamburguesa (DgZgLS4I2g_) | 1/12 9:01 | Pregunta que pica (sin portada) | Química de la cocina | 51 s | 146 | 8,0 s | 15,6 % | 47,0 % | 3 | 0 | 0 | 0 |
+| 2026-12-03 21:45 | brócoli vapor (DgaCeyKB4en) | 1/12 14:02 | A vs B · consecuencia inesperada (caja roja) | Cocción y nutrientes | 50 s | 147 | 9,9 s | 19,7 % | 50,7 % | 7 | 0 | 0 | 2 |
+| 2026-12-03 21:45 | huevo duro (DgarszhoQ_m) | 1/12 20:02 | Dato que choca (portada con titular) | Química de la cocina | 47 s | 137 | 11,5 s | 24,6 % | 35,0 % | 3 | 0 | 0 | 0 |
+| 2026-12-03 21:45 | comida caliente nevera (Dgccx62Odsj) | 2/12 12:30 | Error que cometes (portada con titular) | Conservación y seguridad | 47 s | 121 | 12,8 s | 27,3 % | 30,6 % | 0 | 0 | 0 | 0 |
+| 2026-12-03 21:45 | freidora de aire (Dgc4jKwKZI_) | 2/12 16:32 | ¿Qué harías tú? · consecuencia inesperada (portada con titular) | Tóxicos al cocinar (acrilamida) | 39 s | 133 | 10,1 s | 25,9 % | 38,7 % | 0 | 0 | 0 | 0 |
+| 2026-12-03 21:45 | proteína (DgdT3OeuHc9) | 2/12 20:31 | Mito vs realidad · dato que choca (portada con titular) | Proteína y suplementos | 40 s | 126 | 12,3 s | 30,8 % | 43,5 % | 3 | 0 | 0 | 1 |
+| 2026-12-03 21:45 | arroz de ayer (DgepxrcNXD8) | 3/12 9:02 | A vs B · comparación A vs B (portada con titular) | Glucosa / almidón (hidratos) | 34 s | 130 | 8,6 s | 25,4 % | 37,3 % | 1 | 0 | 0 | 0 |
+| 2026-12-03 21:45 | zumo de naranja (DgfMH8bTgtl) | 3/12 14:02 | Qué pasa cuando… · mito que todos creen (portada con titular) | Vitaminas / conservación del zumo | 36 s | 278 | 13,9 s | 38,7 % | 34,0 % | 3 | 0 | 0 | 0 |
+| 2026-12-03 21:45 | lentejas con arroz (Dgf1NpBzYQr) | 3/12 20:01 | Mito que todos creen (portada con titular) | Proteína vegetal / mitos | 50 s | 126 | 15,3 s | 30,6 % | 23,7 % | 1 | 0 | 0 | 0 |
 
 ## Seguidores
 
 - 2026-11-30 21:45 · 1 seguidor · 3 publicaciones (primera revisión)
 - 2026-12-01 21:45 · 1 seguidor (+0) · 6 publicaciones · sigue a 14
 - 2026-12-02 21:45 · 3 seguidores (+2) · 9 publicaciones · sigue a 18
+- 2026-12-03 21:45 · 2 seguidores (−1) · 12 publicaciones · sigue a 20
