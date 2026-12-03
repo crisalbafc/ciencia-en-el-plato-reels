@@ -11,4 +11,4 @@
 - 2026-12-02-0927-proteina.txt · publicado 2/12 20:31 · https://www.instagram.com/reel/DgdT3OeuHc9/
 - 2026-12-02-1322-arroz-de-ayer.txt · publicado 3/12 9:02 · https://www.instagram.com/reel/DgepxrcNXD8/
 - 2026-12-02-2017-zumo-naranja.txt · publicado 3/12 14:02 · https://www.instagram.com/reel/DgfMH8bTgtl/
-- 2026-12-01-0930-lentejas-arroz.txt · programado 3/12 20:00
+- 2026-12-01-0930-lentejas-arroz.txt · publicado 3/12 20:01 · https://www.instagram.com/reel/Dgf1NpBzYQr/
