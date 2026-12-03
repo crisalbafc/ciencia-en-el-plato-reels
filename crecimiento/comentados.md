@@ -11,3 +11,7 @@
 ## 2026-12-02
 - https://www.instagram.com/reel/DgYAUtQR_7h/ (nuclimed, dietas vegetales: de la teoría a la planificación real)
 - https://www.instagram.com/reel/DgaDq7kI8zm/ (cristinags._, colores de las tapas de especias Hacendado)
+
+## 2026-12-03
+- https://www.instagram.com/reel/DgepkDeCoNe/ (boticariagarcia con Magas, dejar los fármacos para perder peso no "rompe" el metabolismo)
+- https://www.instagram.com/reel/DgeI-72ND5Q/ (soyrafacarbajal, el mito del "agua muerta" y el agua estructurada)

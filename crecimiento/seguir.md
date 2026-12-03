@@ -23,6 +23,13 @@
 - cristinasanchez.md (médica, desmonta mitos de alimentos "cancerígenos")
 - blancaolro (dietista, recetas saludables fáciles; muy activa)
 
+## 2026-12-03 (2)
+- soyrafacarbajal (Rafa Carbajal, México; química de alimentos, desmonta bulos virales; muy grande)
+- marinajimeneznutri (Marina Jiménez, nutricionista; desayunos y recetas sencillas; mediana)
+
 ## Vistas pero no propuestas aún (revisar antes)
-- dimequecomes (Lucía Martínez; último reel propio 15/11, revisar actividad)
-- Descartadas: nutjavieravaldivieso (publis de suplementos), garcesphillips (remedios "salud natural"), biancabor_ (inactiva desde 4/11), toniiglesiasmetabolico, drwillisofficial (ciencia general, México), juanrevenga (inactivo en IG), jmmulet (inactivo en IG desde 8/2026), marcosbodoque_ / dr.fontanals / helena.nutriviva / soniasanchezcoach / anacascancoach (gurús, detox o mensajes alarmistas), pablozumaquero (perfil privado), griseldaherrero y malditaes (sin reels)
+- dimequecomes (Lucía Martínez; último reel propio 15/11, sigue sin publicar a 3/12; revisar actividad)
+- tatsquezada (México, seguridad de utensilios y materiales en contacto con alimentos; activa, pero tono algo alarmista con los "tóxicos": dudosa)
+- dellabaldato (Camilo Venegas, Chile; divulgación científica general, poca comida)
+- victor_sanchego_jamon (cortador de jamón, España, muy grande; cultura gastronómica más que ciencia)
+- Descartadas: nutjavieravaldivieso (publis de suplementos), garcesphillips (remedios "salud natural"), biancabor_ (inactiva desde 4/11), toniiglesiasmetabolico, drwillisofficial (ciencia general, México), juanrevenga (inactivo en IG), jmmulet (inactivo en IG desde 8/2026), marcosbodoque_ / dr.fontanals / helena.nutriviva / soniasanchezcoach / anacascancoach (gurús, detox o mensajes alarmistas), pablozumaquero (perfil privado), griseldaherrero y malditaes (sin reels), sugarfree_org (titulares alarmistas sobre diabetes), coachyaralyb (coach de pérdida de peso), chef.explains (en inglés), brioxencasa (panadería comercial)
