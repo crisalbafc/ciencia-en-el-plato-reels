@@ -15,3 +15,7 @@
 ## 2026-12-03
 - https://www.instagram.com/reel/DgepkDeCoNe/ (boticariagarcia con Magas, dejar los fármacos para perder peso no "rompe" el metabolismo)
 - https://www.instagram.com/reel/DgeI-72ND5Q/ (soyrafacarbajal, el mito del "agua muerta" y el agua estructurada)
+
+## 2026-12-04
+- https://www.instagram.com/reel/DggeZlRM8Na/ (raquelobaton, longevidad: vínculos sociales frente al miedo del wellness)
+- https://www.instagram.com/reel/Dgf8AvAR4Tz/ (marinajimeneznutri, desayuno ASMR con yogur, chía y fruta)
