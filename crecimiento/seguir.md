@@ -33,8 +33,12 @@
 - dellabaldato (Camilo Venegas, Chile; microbiología y seguridad alimentaria: huevos, tablas de cortar; mediana)
 - thehealthylatina.ca (Ana, nutricionista latina en Canadá; desinformación nutricional y estudios; pequeña)
 
+## 2026-12-05 (1)
+- farmaceuticofernandez (Guillermo Martín Melgar, farmacéutico; desmonta bulos de salud y alimentación; muy grande, publica a diario)
+
 ## Vistas pero no propuestas aún (revisar antes)
-- dimequecomes (Lucía Martínez; último reel 15/11, sigue sin publicar a 4/12; revisar actividad)
+- dimequecomes (Lucía Martínez; último reel 15/11, sigue sin publicar a 5/12; revisar actividad)
 - tatsquezada (México, seguridad de utensilios y materiales en contacto con alimentos; activa, pero tono algo alarmista con los "tóxicos": dudosa)
+- (5/12: el descubrimiento de vidIQ ya solo devuelve cuentas seguidas o descartadas; probar temas nuevos o handles concretos)
 - victor_sanchego_jamon (cortador de jamón, España, muy grande; cultura gastronómica más que ciencia)
-- Descartadas: nutjavieravaldivieso (publis de suplementos), garcesphillips (remedios "salud natural"), biancabor_ (inactiva desde 4/11), toniiglesiasmetabolico, drwillisofficial (ciencia general, México), juanrevenga (inactivo en IG), jmmulet (inactivo en IG desde 8/2026), marcosbodoque_ / dr.fontanals / helena.nutriviva / soniasanchezcoach / anacascancoach (gurús, detox o mensajes alarmistas), pablozumaquero (perfil privado), griseldaherrero y malditaes (sin reels), sugarfree_org (titulares alarmistas sobre diabetes), coachyaralyb (coach de pérdida de peso), chef.explains (en inglés), brioxencasa (panadería comercial), carloscasabona (inactivo desde 9/2026), healthyhabitat.angie ("hogar saludable", poco basada en evidencia)
+- Descartadas: nutjavieravaldivieso (publis de suplementos), garcesphillips (remedios "salud natural"), biancabor_ (inactiva desde 4/11), toniiglesiasmetabolico, drwillisofficial (ciencia general, México), juanrevenga (inactivo en IG), jmmulet (inactivo en IG desde 8/2026), marcosbodoque_ / dr.fontanals / helena.nutriviva / soniasanchezcoach / anacascancoach (gurús, detox o mensajes alarmistas), pablozumaquero (perfil privado), griseldaherrero y malditaes (sin reels), sugarfree_org (titulares alarmistas sobre diabetes), coachyaralyb (coach de pérdida de peso), chef.explains (en inglés), brioxencasa (panadería comercial), carloscasabona (inactivo desde 9/2026), healthyhabitat.angie ("hogar saludable", poco basada en evidencia), claufitcarnivora (dieta carnívora), raquelbernacer (no existe ese usuario)

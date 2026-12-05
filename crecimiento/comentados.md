@@ -19,3 +19,7 @@
 ## 2026-12-04
 - https://www.instagram.com/reel/DggeZlRM8Na/ (raquelobaton, longevidad: vínculos sociales frente al miedo del wellness)
 - https://www.instagram.com/reel/Dgf8AvAR4Tz/ (marinajimeneznutri, desayuno ASMR con yogur, chía y fruta)
+
+## 2026-12-05
+- https://www.instagram.com/reel/DgiOxZixW0l/ (nuclimed, parodia del testimonio personal frente a la evidencia)
+- https://www.instagram.com/reel/DggxUMQJ0v8/ (soyrafacarbajal, queso calentado en la parrilla con su envase de plástico)
