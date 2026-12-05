@@ -55,6 +55,21 @@ Datos de vidIQ (Instagram, @cucharadeciencia). "Tiempo medio" = tiempo medio de 
 | 2026-12-04 21:45 | lavar el pollo (DghVdCCRc1m) | 4/12 10:02 | 3 errores · consecuencia inesperada (portada con titular) | Seguridad en la cocina (contaminación cruzada) | 39 s | 133 | 10,6 s | 27,2 % | 52,5 % | 1 | 0 | 0 | 0 |
 | 2026-12-04 21:45 | plátano y calambres (Dghw0qxKDPg) | 4/12 14:02 | Mito vs realidad · dato que choca (portada con titular) | Deporte / mitos de minerales (potasio) | 38 s | 120 | 8,7 s | 22,9 % | 43,9 % | 1 | 0 | 0 | 0 |
 | 2026-12-04 21:45 | sin azúcar añadido (DgiaCHqhEFA) | 4/12 20:02 | A vs B · comparación A vs B (portada con titular) | Etiquetas del súper / azúcar | 40 s | 163 | 12,2 s | 30,5 % | 31,9 % | 5 | 0 | 0 | 1 |
+| 2026-12-05 21:45 | sal hamburguesa (DgZgLS4I2g_) | 1/12 9:01 | Pregunta que pica (sin portada) | Química de la cocina | 51 s | 146 | 8,0 s | 15,6 % | 47,0 % | 3 | 0 | 0 | 0 |
+| 2026-12-05 21:45 | brócoli vapor (DgaCeyKB4en) | 1/12 14:02 | A vs B · consecuencia inesperada (caja roja) | Cocción y nutrientes | 50 s | 147 | 9,9 s | 19,7 % | 50,7 % | 7 | 0 | 0 | 2 |
+| 2026-12-05 21:45 | huevo duro (DgarszhoQ_m) | 1/12 20:02 | Dato que choca (portada con titular) | Química de la cocina | 47 s | 137 | 11,5 s | 24,6 % | 35,0 % | 3 | 0 | 0 | 0 |
+| 2026-12-05 21:45 | comida caliente nevera (Dgccx62Odsj) | 2/12 12:30 | Error que cometes (portada con titular) | Conservación y seguridad | 47 s | 121 | 12,8 s | 27,3 % | 30,6 % | 0 | 0 | 0 | 0 |
+| 2026-12-05 21:45 | freidora de aire (Dgc4jKwKZI_) | 2/12 16:32 | ¿Qué harías tú? · consecuencia inesperada (portada con titular) | Tóxicos al cocinar (acrilamida) | 39 s | 133 | 10,1 s | 25,9 % | 38,7 % | 0 | 0 | 0 | 0 |
+| 2026-12-05 21:45 | proteína (DgdT3OeuHc9) | 2/12 20:31 | Mito vs realidad · dato que choca (portada con titular) | Proteína y suplementos | 40 s | 126 | 12,3 s | 30,8 % | 43,5 % | 3 | 0 | 0 | 1 |
+| 2026-12-05 21:45 | arroz de ayer (DgepxrcNXD8) | 3/12 9:02 | A vs B · comparación A vs B (portada con titular) | Glucosa / almidón (hidratos) | 34 s | 131 | 8,6 s | 25,3 % | 36,9 % | 1 | 0 | 0 | 0 |
+| 2026-12-05 21:45 | zumo de naranja (DgfMH8bTgtl) | 3/12 14:02 | Qué pasa cuando… · mito que todos creen (portada con titular) | Vitaminas / conservación del zumo | 36 s | 419 | 14,5 s | 40,3 % | 31,7 % | 3 | 0 | 0 | 0 |
+| 2026-12-05 21:45 | lentejas con arroz (Dgf1NpBzYQr) | 3/12 20:01 | Mito que todos creen (portada con titular) | Proteína vegetal / mitos | 50 s | 1.294 | 14,6 s | 29,3 % | 26,4 % | 34 | 0 | 0 | 2 |
+| 2026-12-05 21:45 | lavar el pollo (DghVdCCRc1m) | 4/12 10:02 | 3 errores · consecuencia inesperada (portada con titular) | Seguridad en la cocina (contaminación cruzada) | 39 s | 133 | 10,6 s | 27,2 % | 52,5 % | 1 | 0 | 0 | 0 |
+| 2026-12-05 21:45 | plátano y calambres (Dghw0qxKDPg) | 4/12 14:02 | Mito vs realidad · dato que choca (portada con titular) | Deporte / mitos de minerales (potasio) | 38 s | 120 | 8,7 s | 22,9 % | 43,9 % | 1 | 0 | 0 | 0 |
+| 2026-12-05 21:45 | sin azúcar añadido (DgiaCHqhEFA) | 4/12 20:02 | A vs B · comparación A vs B (portada con titular) | Etiquetas del súper / azúcar | 40 s | 1.281 | 15,9 s | 39,7 % | 33,7 % | 20 | 0 | 0 | 1 |
+| 2026-12-05 21:45 | lavar el arroz / arsénico (DgjzWjkBU2X) | 5/12 9:03 | Ranking / tier list · error que cometes (portada con titular) | Contaminantes químicos (arsénico en el arroz) | 39 s | 1.180 | 13,5 s | 34,5 % | 32,8 % | 16 | 0 | 2 | 2 |
+| 2026-12-05 21:45 | leche y huesos (DgkVolJBgXr) | 5/12 14:02 | Mito vs realidad · mito que todos creen (portada con titular) | Lácteos / calcio y huesos | 41 s | 120 | 8,4 s | 20,4 % | 43,0 % | 0 | 0 | 0 | 0 |
+| 2026-12-05 21:45 | pasta en la nevera (Dgk-zqotOcR) | 5/12 20:02 | ¿Qué harías tú? · pregunta que pica (portada con titular) | Bulos de conservación / sobras (Bacillus cereus) | 40 s | 528 | 10,8 s | 26,9 % | 24,1 % | 7 | 0 | 0 | 1 |
 
 ## Seguidores
 
@@ -63,3 +78,4 @@ Datos de vidIQ (Instagram, @cucharadeciencia). "Tiempo medio" = tiempo medio de 
 - 2026-12-02 21:45 · 3 seguidores (+2) · 9 publicaciones · sigue a 18
 - 2026-12-03 21:45 · 2 seguidores (−1) · 12 publicaciones · sigue a 20
 - 2026-12-04 21:45 · 2 seguidores (+0) · 15 publicaciones · sigue a 20
+- 2026-12-05 21:45 · 2 seguidores (+0) · 18 publicaciones · sigue a 20
