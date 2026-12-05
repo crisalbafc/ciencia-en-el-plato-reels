@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.inter{font-family:Inter;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6D6"/><stop offset="1" stop-color="#CFE0F2"/></linearGradient>
+  <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1432"/><stop offset="1" stop-color="#2B3A6B"/></linearGradient>
+  <linearGradient id="dawnSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8DB6E8"/><stop offset=".6" stop-color="#F7C7A0"/><stop offset="1" stop-color="#FFE3B0"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="wineG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C2304A"/><stop offset="1" stop-color="#6E1026"/></linearGradient>
+  <linearGradient id="beerG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD25A"/><stop offset="1" stop-color="#E09A12"/></linearGradient>
+  <linearGradient id="glassG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset=".5" stop-color="#DDEFFF" stop-opacity=".25"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".5"/></linearGradient>
+  <linearGradient id="bottleG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1F4D2E"/><stop offset=".4" stop-color="#3C7A4F"/><stop offset="1" stop-color="#173B23"/></linearGradient>
+  <linearGradient id="mugG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#E5ECF2"/><stop offset="1" stop-color="#BFCBD6"/></linearGradient>
+  <linearGradient id="coffeeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5A3B"/><stop offset="1" stop-color="#4A2C1A"/></linearGradient>
+  <linearGradient id="liverG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D0705C"/><stop offset=".6" stop-color="#A44536"/><stop offset="1" stop-color="#6E2A20"/></linearGradient>
+  <linearGradient id="chromeG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F7FA"/><stop offset=".5" stop-color="#AEB9C5"/><stop offset="1" stop-color="#6A7886"/></linearGradient>
+  <linearGradient id="phoneG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A3644"/><stop offset="1" stop-color="#121A23"/></linearGradient>
+  <linearGradient id="sofaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7B6BB0"/><stop offset="1" stop-color="#4E4180"/></linearGradient>
+  <linearGradient id="tubeG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#EEF3F7"/><stop offset="1" stop-color="#C9D4DE"/></linearGradient>
+  <linearGradient id="bacG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFC23D"/><stop offset=".5" stop-color="#F07A2E"/><stop offset="1" stop-color="#E2483D"/></linearGradient>
+  <linearGradient id="curveFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E2483D" stop-opacity=".45"/><stop offset="1" stop-color="#E2483D" stop-opacity="0"/></linearGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <radialGradient id="darkBg" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#1A2A3D"/><stop offset="1" stop-color="#0A121B"/></radialGradient>
+  <radialGradient id="coldBg" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#1E4D6E"/><stop offset="1" stop-color="#0A1A27"/></radialGradient>
+  <radialGradient id="redPulse" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E2483D" stop-opacity=".0"/><stop offset=".7" stop-color="#E2483D" stop-opacity=".5"/><stop offset="1" stop-color="#E2483D" stop-opacity="0"/></radialGradient>
+  <radialGradient id="bulbGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <!-- copa de vino -->
+  <g id="wine">
+    <path d="M-46 -120 Q-50 -40 0 -20 Q50 -40 46 -120Z" fill="url(#glassG)" stroke="#2D3A46" stroke-width="5"/>
+    <path d="M-44 -86 Q-40 -36 0 -24 Q40 -36 44 -86Z" fill="url(#wineG)"/>
+    <ellipse cx="0" cy="-86" rx="44" ry="8" fill="#D6455F"/>
+    <rect x="-4" y="-22" width="8" height="70" fill="#DDEFFF" stroke="#2D3A46" stroke-width="4"/>
+    <ellipse cx="0" cy="50" rx="34" ry="9" fill="#DDEFFF" stroke="#2D3A46" stroke-width="4"/>
+    <path d="M-30 -112 Q-34 -70 -20 -46" stroke="#FFFFFF" stroke-width="6" fill="none" opacity=".7" stroke-linecap="round"/>
+  </g>
+  <!-- caña de cerveza -->
+  <g id="cana">
+    <path d="M-38 -70 L38 -70 L30 60 Q0 68 -30 60Z" fill="url(#beerG)" stroke="#2D3A46" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-44 -70 Q-46 -100 -20 -98 Q-10 -118 10 -104 Q34 -114 44 -92 Q50 -76 40 -70Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5"/>
+    <circle cx="-10" cy="-20" r="5" fill="#FFF1B8"/><circle cx="12" cy="10" r="4" fill="#FFF1B8"/><circle cx="-4" cy="34" r="3" fill="#FFF1B8"/>
+    <path d="M-26 -60 L-20 50" stroke="#FFFFFF" stroke-width="7" opacity=".5" stroke-linecap="round"/>
+  </g>
+  <!-- taza de café -->
+  <g id="mug">
+    <path d="M70 -40 Q120 -40 116 0 Q112 40 64 36" stroke="#BFCBD6" stroke-width="18" fill="none"/>
+    <path d="M-80 -70 L80 -70 L70 60 Q60 80 0 80 Q-60 80 -70 60Z" fill="url(#mugG)" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="-70" rx="80" ry="16" fill="url(#coffeeG)" stroke="#2D3A46" stroke-width="6"/>
+    <ellipse cx="-20" cy="-73" rx="30" ry="5" fill="#B98A63" opacity=".7"/>
+    <path d="M-60 -50 L-52 50" stroke="#FFFFFF" stroke-width="10" opacity=".8" stroke-linecap="round"/>
+  </g>
+  <!-- luna con zzz -->
+  <g id="moon">
+    <path d="M20 -40 A44 44 0 1 0 20 40 A34 34 0 1 1 20 -40Z" fill="#FFE59A" stroke="#C99A2E" stroke-width="4"/>
+  </g>
+  <g id="drop1"><path d="M0 -16 Q10 0 8 8 Q0 18 -8 8 Q-10 0 0 -16Z" fill="#9AD8FF" stroke="#2D6E9A" stroke-width="3"/></g>
+  <g id="ice"><path d="M0 -16 L0 16 M-14 -8 L14 8 M-14 8 L14 -8" stroke="#DFF4FF" stroke-width="4" stroke-linecap="round"/></g>
+</defs>
+
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <g filter="url(#drop)">
+    <rect x="70" y="230" width="400" height="400" rx="18" fill="#FFFFFF"/>
+    <rect x="88" y="248" width="364" height="364" rx="10" fill="url(#sky)"/>
+    <rect id="winNight" x="88" y="248" width="364" height="364" rx="10" fill="url(#nightSky)"/>
+    <rect id="winDawn" x="88" y="248" width="364" height="364" rx="10" fill="url(#dawnSky)" opacity="0"/>
+    <g id="stars"></g>
+    <use id="winMoon" href="#moon" transform="translate(360 330) scale(.8)"/>
+    <circle id="winSun" cx="200" cy="560" r="44" fill="#FFD27A" opacity="0"/>
+    <path d="M88 560 Q180 500 270 548 T452 530 V612 H88Z" fill="#B9D3C2" opacity=".9" id="hills"/>
+    <rect x="266" y="248" width="10" height="364" fill="#FFFFFF"/><rect x="88" y="424" width="364" height="10" fill="#FFFFFF"/>
+    <rect x="52" y="630" width="436" height="22" rx="8" fill="#FFFFFF"/>
+  </g>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#tiles)"/>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#wall)" opacity=".25"/>
+  <path id="wire" d="M0 690 Q270 760 540 700 T1080 700" stroke="#2F5D3A" stroke-width="5" fill="none"/>
+  <g id="bulbs"></g>
+
+  <!-- medidor de alcohol en sangre (escenas 0 y 2) -->
+  <g id="gauge" transform="translate(190 0)">
+    <rect x="-70" y="770" width="140" height="66" rx="16" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="798" text-anchor="middle" font-size="19" fill="#2D3A46">ALCOHOL</text>
+    <text class="mono" x="0" y="824" text-anchor="middle" font-size="19" fill="#2D3A46">EN SANGRE</text>
+    <rect x="-36" y="850" width="72" height="290" rx="36" fill="url(#tubeG)" stroke="#2D3A46" stroke-width="6"/>
+    <clipPath id="tubeClip"><rect x="-26" y="860" width="52" height="270" rx="26"/></clipPath>
+    <rect id="bacLevel" x="-26" y="1130" width="52" height="0" fill="url(#bacG)" clip-path="url(#tubeClip)"/>
+    <g stroke="#2D3A46" stroke-width="4"><line x1="36" y1="920" x2="52" y2="920"/><line x1="36" y1="990" x2="52" y2="990"/><line x1="36" y1="1060" x2="52" y2="1060"/></g>
+    <circle cx="0" cy="1150" r="44" fill="#F07A2E" stroke="#2D3A46" stroke-width="6"/>
+    <circle cx="-12" cy="1138" r="10" fill="#FFFFFF" opacity=".6"/>
+    <g id="bacArrow"><path d="M0 -34 L30 4 L12 4 L12 34 L-12 34 L-12 4 L-30 4Z" fill="#E2483D" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/></g>
+  </g>
+
+  <!-- escena 0: botella y copas -->
+  <g id="g0">
+    <ellipse cx="560" cy="1182" rx="140" ry="18" fill="#000" opacity=".22" filter="url(#soft)"/>
+    <g transform="translate(520 1172)">
+      <path d="M-34 0 L-34 -190 Q-34 -230 -12 -250 L-12 -320 L12 -320 L12 -250 Q34 -230 34 -190 L34 0Z" fill="url(#bottleG)" stroke="#0E2416" stroke-width="5"/>
+      <rect x="-30" y="-170" width="60" height="80" rx="6" fill="#F4EFE6" stroke="#0E2416" stroke-width="3"/>
+      <text class="mono" x="0" y="-124" text-anchor="middle" font-size="16" fill="#6E1026">TINTO</text>
+      <rect x="-14" y="-332" width="28" height="18" rx="4" fill="#6E1026"/>
+      <path d="M-20 -200 L-20 -30" stroke="#FFFFFF" stroke-width="7" opacity=".35" stroke-linecap="round"/>
+    </g>
+    <use href="#cana" transform="translate(640 1110) scale(.75)"/>
+    <g id="bubble0">
+      <rect x="-230" y="-70" width="460" height="128" rx="40" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+      <path d="M150 50 L210 110 L90 56Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+      <rect x="94" y="40" width="96" height="16" fill="#FFFFFF"/>
+      <text class="inter" x="0" y="-8" text-anchor="middle" font-size="44" fill="#1B232B">¡A DORMIR</text>
+      <text class="inter" x="0" y="40" text-anchor="middle" font-size="44" fill="#E2483D">LA MONA!</text>
+    </g>
+  </g>
+
+  <!-- escena 2: café -->
+  <g id="g2">
+    <ellipse cx="560" cy="1184" rx="150" ry="18" fill="#000" opacity=".25" filter="url(#soft)"/>
+    <g id="bigMug"><use href="#mug"/></g>
+    <g id="steam" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity=".85"></g>
+  </g>
+
+  <!-- escena 5: mañana -->
+  <g id="g5w">
+    <ellipse cx="470" cy="1184" rx="120" ry="16" fill="#000" opacity=".25" filter="url(#soft)"/>
+    <g id="clock">
+      <circle cx="-56" cy="-112" r="26" fill="#E2483D" stroke="#2D3A46" stroke-width="5"/><circle cx="56" cy="-112" r="26" fill="#E2483D" stroke="#2D3A46" stroke-width="5"/>
+      <circle r="110" fill="#E2483D" stroke="#2D3A46" stroke-width="6"/>
+      <circle r="88" fill="#FFFFFF" stroke="#2D3A46" stroke-width="4"/>
+      <text class="inter" x="0" y="22" text-anchor="middle" font-size="58" fill="#1B232B">8:00</text>
+      <path d="M-70 96 L-90 124 M70 96 L90 124" stroke="#2D3A46" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <g id="ring" stroke="#2D3A46" stroke-width="6" fill="none" stroke-linecap="round"></g>
+  </g>
+
+  <!-- encimera y muebles -->
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <rect x="470" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/><rect x="596" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/>
+
+  <!-- personaje -->
+  <g id="person" transform="translate(860 905)">
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-60 140 Q0 175 60 140" stroke="#2A4E9F" stroke-width="6" fill="none"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <g id="eyesClosed">
+        <path d="M-38 22 q12 8 24 0" stroke="#22160F" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M14 22 q12 8 24 0" stroke="#22160F" stroke-width="6" fill="none" stroke-linecap="round"/>
+      </g>
+      <g id="eyesOpen" opacity="0">
+        <circle cx="-26" cy="20" r="9" fill="#22160F"/><circle cx="26" cy="20" r="9" fill="#22160F"/>
+        <circle cx="-23" cy="17" r="3" fill="#FFFFFF"/><circle cx="29" cy="17" r="3" fill="#FFFFFF"/>
+      </g>
+      <ellipse id="cheeks" cx="-30" cy="46" rx="15" ry="8" fill="#F06A6A" opacity=".6"/><ellipse cx="36" cy="46" rx="15" ry="8" fill="#F06A6A" opacity=".6"/>
+      <ellipse id="mouthO" cx="0" cy="58" rx="12" ry="10" fill="#7A2E1C" stroke="#5A2A1C" stroke-width="3"/>
+      <path id="mouthS" d="M-14 54 q14 14 28 0" stroke="#7A4A33" stroke-width="5" fill="#9E3B2A" stroke-linecap="round"/>
+    </g>
+    <g id="zzz"></g>
+    <g id="arm">
+      <path d="M-80 170 Q-150 200 -110 120 Q-90 90 -60 80" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+      <g id="handItem">
+        <use id="hWine" href="#wine" transform="translate(-58 70) scale(.62)"/>
+        <use id="hMug" href="#mug" transform="translate(-66 40) scale(.42)"/>
+        <g id="hKeys" transform="translate(-56 40)">
+          <circle cx="0" cy="-30" r="18" fill="none" stroke="#AEB9C5" stroke-width="7"/>
+          <rect x="-16" y="-20" width="44" height="64" rx="16" fill="#1B232B" stroke="#2D3A46" stroke-width="4"/>
+          <circle cx="6" cy="0" r="7" fill="#E2483D"/><circle cx="6" cy="24" r="7" fill="#6FB7E8"/>
+          <path d="M36 -30 L80 -30 L80 -22 L72 -22 L72 -14 L64 -14 L64 -22 L36 -22Z" fill="url(#chromeG)" stroke="#2D3A46" stroke-width="3"/>
+        </g>
+      </g>
+      <circle cx="-56" cy="78" r="20" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+    </g>
+  </g>
+  <rect id="nightTint" width="1080" height="1920" fill="#0B1530" opacity=".16"/>
+</g>
+
+<rect width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- escena 1: estómago → sangre → gráfico -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="url(#darkBg)"/>
+  <g id="stom" transform="translate(300 430)">
+    <path d="M-60 -150 Q-70 -60 -110 -20 Q-170 60 -100 130 Q-20 200 90 150 Q170 100 140 20 Q120 -30 40 -10 Q0 0 -6 -70 Q-8 -130 -10 -150Z" fill="#F2A7A0" stroke="#7A2E2A" stroke-width="7"/>
+    <clipPath id="stomClip"><path d="M-60 -150 Q-70 -60 -110 -20 Q-170 60 -100 130 Q-20 200 90 150 Q170 100 140 20 Q120 -30 40 -10 Q0 0 -6 -70 Q-8 -130 -10 -150Z"/></clipPath>
+    <path id="stomLiq" d="" fill="url(#wineG)" clip-path="url(#stomClip)" opacity=".9"/>
+    <text class="mono" x="10" y="250" text-anchor="middle" font-size="28" fill="#FFFFFF">ESTÓMAGO</text>
+  </g>
+  <g id="vein">
+    <path d="M420 470 Q560 400 700 470 T1000 470" stroke="#7A1B22" stroke-width="64" fill="none" stroke-linecap="round"/>
+    <path id="veinPath" d="M420 470 Q560 400 700 470 T1000 470" stroke="#C2304A" stroke-width="46" fill="none" stroke-linecap="round"/>
+    <text class="mono" x="860" y="390" text-anchor="middle" font-size="28" fill="#FFFFFF">SANGRE</text>
+  </g>
+  <g id="dropsV"></g>
+  <g id="chart" transform="translate(0 0)">
+    <rect x="90" y="700" width="900" height="640" rx="30" fill="#0F1B27" stroke="#2E4A63" stroke-width="4"/>
+    <g id="gridC" stroke="#22394E" stroke-width="2"></g>
+    <rect id="peakZone" x="0" y="740" width="0" height="480" fill="#E2483D" opacity=".18"/>
+    <path id="curveArea" d="" fill="url(#curveFill)"/>
+    <path id="curve" d="" stroke="#FF5A4E" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+    <line x1="180" y1="1220" x2="940" y2="1220" stroke="#C9D2DB" stroke-width="5"/>
+    <line x1="180" y1="740" x2="180" y2="1220" stroke="#C9D2DB" stroke-width="5"/>
+    <g id="ticks"></g>
+    <text class="mono" x="560" y="1310" text-anchor="middle" font-size="26" fill="#C9D2DB">MINUTOS DESPUÉS DE LA ÚLTIMA COPA</text>
+    <g id="bedMark">
+      <line x1="230" y1="740" x2="230" y2="1220" stroke="#FFE59A" stroke-width="4" stroke-dasharray="12 10"/>
+      <use href="#moon" transform="translate(222 790) scale(.55)"/>
+      <text class="mono" x="262" y="800" font-size="24" fill="#FFE59A">TE ACUESTAS</text>
+    </g>
+    <g id="dot"><circle r="18" fill="#FFFFFF" stroke="#FF5A4E" stroke-width="6"/></g>
+  </g>
+</g>
+
+<!-- escena 2 overlay: cuenta atrás -->
+<g id="g2o">
+  <rect width="1080" height="1920" fill="url(#darkBg)"/>
+  <text class="inter" x="540" y="560" text-anchor="middle" font-size="72" fill="#FFFFFF">TRAS LA CENA</text>
+  <text class="inter" x="540" y="650" text-anchor="middle" font-size="72" fill="#FFC23D">DE EMPRESA</text>
+  <g id="cdn"></g>
+</g>
+
+<!-- escena 3: ducha + hígado -->
+<g id="g3">
+  <rect width="1080" height="1920" fill="url(#coldBg)"/>
+  <g id="shower">
+    <path d="M540 180 L540 300 Q540 330 570 330 L700 330" stroke="url(#chromeG)" stroke-width="26" fill="none" stroke-linecap="round"/>
+    <g transform="translate(700 380)">
+      <path d="M-120 -40 Q0 -90 120 -40 L100 20 L-100 20Z" fill="url(#chromeG)" stroke="#2D3A46" stroke-width="6"/>
+      <rect x="-100" y="14" width="200" height="16" rx="8" fill="#6A7886"/>
+    </g>
+    <g id="drops3"></g>
+    <g id="ices"></g>
+    <text class="mono" x="700" y="1040" text-anchor="middle" font-size="30" fill="#9AD8FF" letter-spacing="2">AGUA FRÍA</text>
+  </g>
+  <g id="liverScene">
+    <g id="belt">
+      <rect x="60" y="1190" width="960" height="44" rx="22" fill="#2D3A46" stroke="#6A7886" stroke-width="4"/>
+      <g id="beltMarks" stroke="#6A7886" stroke-width="5"></g>
+    </g>
+    <g id="canas3"></g>
+    <g id="liverChar" transform="translate(700 1020)">
+      <path d="M-200 -40 Q-190 -150 -40 -150 Q140 -150 200 -90 Q240 -40 180 20 Q100 90 -60 100 Q-200 100 -200 -40Z" fill="url(#liverG)" stroke="#4A1A14" stroke-width="7"/>
+      <path d="M-150 -90 Q-60 -130 60 -126" stroke="#FFFFFF" stroke-width="12" fill="none" opacity=".3" stroke-linecap="round"/>
+      <circle cx="-40" cy="-40" r="16" fill="#1B1B1B"/><circle cx="40" cy="-40" r="16" fill="#1B1B1B"/>
+      <circle cx="-35" cy="-45" r="5" fill="#FFF"/><circle cx="45" cy="-45" r="5" fill="#FFF"/>
+      <path id="liverMouth" d="M-30 10 Q0 30 30 10" stroke="#2A0C0B" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M-70 -76 L-20 -66 M70 -76 L20 -66" stroke="#2A0C0B" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g id="hourClock" transform="translate(240 820)">
+      <circle r="100" fill="#FFFFFF" stroke="#2D3A46" stroke-width="7" filter="url(#drop)"/>
+      <path id="hourWedge" d="" fill="#FFC23D" opacity=".8"/>
+      <g stroke="#2D3A46" stroke-width="5"><line x1="0" y1="-84" x2="0" y2="-70"/><line x1="84" y1="0" x2="70" y2="0"/><line x1="0" y1="84" x2="0" y2="70"/><line x1="-84" y1="0" x2="-70" y2="0"/></g>
+      <line id="minHand" x1="0" y1="0" x2="0" y2="-74" stroke="#E2483D" stroke-width="8" stroke-linecap="round"/>
+      <circle r="10" fill="#2D3A46"/>
+      <text class="mono" x="0" y="140" text-anchor="middle" font-size="30" fill="#FFFFFF">1 HORA</text>
+    </g>
+  </g>
+</g>
+
+<!-- escena 4: el peor + 112 -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="url(#darkBg)"/>
+  <g id="sofaScene">
+    <g transform="translate(540 1120)">
+      <rect x="-380" y="-200" width="760" height="150" rx="50" fill="url(#sofaG)" stroke="#2B2350" stroke-width="7"/>
+      <rect x="-420" y="-90" width="840" height="150" rx="40" fill="url(#sofaG)" stroke="#2B2350" stroke-width="7"/>
+      <rect x="-460" y="-150" width="110" height="230" rx="40" fill="#5E4F99" stroke="#2B2350" stroke-width="7"/>
+      <rect x="350" y="-150" width="110" height="230" rx="40" fill="#5E4F99" stroke="#2B2350" stroke-width="7"/>
+      <rect x="-400" y="60" width="30" height="50" fill="#2B2350"/><rect x="370" y="60" width="30" height="50" fill="#2B2350"/>
+      <!-- persona tumbada -->
+      <g id="lying" transform="translate(0 -110)">
+        <path d="M-200 -10 Q-200 -70 -100 -70 L200 -70 Q250 -70 250 -20 Q250 30 200 30 L-100 30 Q-200 30 -200 -10Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="6"/>
+        <rect x="200" y="-56" width="160" height="70" rx="30" fill="#2D3A46" stroke="#1B232B" stroke-width="5"/>
+        <circle cx="-270" cy="-40" r="70" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+        <path d="M-330 -60 Q-320 -120 -250 -110 Q-200 -100 -205 -60 Q-240 -90 -280 -80 Q-310 -70 -330 -60Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+        <path d="M-300 -36 q10 6 20 0 M-256 -36 q10 6 20 0" stroke="#22160F" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <ellipse cx="-268" cy="0" rx="10" ry="6" fill="#7A2E1C"/>
+        <path d="M-120 30 Q-140 90 -180 120" stroke="#3561C4" stroke-width="40" fill="none" stroke-linecap="round"/>
+        <circle cx="-184" cy="124" r="20" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      </g>
+    </g>
+    <use href="#wine" transform="translate(860 1200) rotate(80) scale(.6)"/>
+    <g id="zzz4"></g>
+  </g>
+  <g id="phone">
+    <rect x="-170" y="-320" width="340" height="640" rx="50" fill="url(#phoneG)" stroke="#0A0F14" stroke-width="8"/>
+    <rect x="-146" y="-270" width="292" height="540" rx="24" fill="#0E1620"/>
+    <rect x="-40" y="-300" width="80" height="12" rx="6" fill="#3A4756"/>
+    <text id="dial" class="inter" x="0" y="-130" text-anchor="middle" font-size="110" fill="#FFFFFF">112</text>
+    <text class="mono" x="0" y="-60" text-anchor="middle" font-size="26" fill="#9AA6B2">EMERGENCIAS</text>
+    <g id="keys112"></g>
+    <g id="callBtn" transform="translate(0 200)"><circle r="52" fill="#2A9D8F"/><path d="M-22 -18 Q-26 0 -6 20 Q14 38 26 22 L18 10 L6 16 Q-6 8 -10 -6 L-4 -16Z" fill="#FFFFFF"/></g>
+  </g>
+  <g id="rings"></g>
+</g>
+
+<!-- escena 6: CTA -->
+<g id="g6">
+  <rect width="1080" height="1920" fill="url(#darkBg)"/>
+  <g id="ctaIcons"></g>
+  <text x="540" y="1110" text-anchor="middle" class="inter" font-size="64" fill="#FFFFFF">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  <g id="ctaPill">
+    <rect x="-330" y="-56" width="660" height="112" rx="56" fill="#FFC23D" stroke="#2D3A46" stroke-width="6"/>
+    <text x="0" y="20" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="#1B232B">COMENTA "MITOS"</text>
+  </g>
+  <text id="ctaSub" class="mono" x="540" y="1380" text-anchor="middle" font-size="30" fill="#FFFFFF" letter-spacing="1" opacity="0">GUÍA GRATIS: <tspan fill="#FFC23D">30 MITOS DESMONTADOS</tspan></text>
+</g>
+
+<g id="tags"></g>
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(920 101)"><rect x="-100" y="-26" width="200" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="5">ALCOHOL</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0">Fuentes: NIAAA (EE. UU.) · DGT, Consumo de alcohol</text>
+<!-- GANCHO / PORTADA -->
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 31; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function popEl(e, t, t0, x, y, d = .4, extra = "") { const p = eb((t - t0) / d); e.setAttribute("opacity", clamp((t - t0) / .15)); e.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p)}) ${extra}`); }
+function pop(id, t, t0, x, y, d, extra) { popEl($(id), t, t0, x, y, d, extra); }
+
+// ---------- estáticos ----------
+const BULBS = []; const wire = $("wire"); const WL = wire.getTotalLength();
+for (let i = 0; i < 15; i++) { const p = wire.getPointAtLength(WL * (i + .5) / 15), c = ["#E2483D", "#FFC23D", "#2A9D8F", "#3A86FF"][i % 4];
+  const g = mk("g", { transform: `translate(${p.x} ${p.y + 16})` }, $("bulbs"));
+  const gl = mk("circle", { r: 30, fill: "url(#bulbGlow)", opacity: .5 }, g);
+  mk("rect", { x: -6, y: -20, width: 12, height: 12, rx: 3, fill: "#2F5D3A" }, g);
+  const b = mk("ellipse", { cx: 0, cy: 2, rx: 11, ry: 15, fill: c, stroke: "#2D3A46", "stroke-width": 3 }, g);
+  BULBS.push({ gl, b, ph: i * 1.7 }); }
+const STARS = []; for (let i = 0; i < 14; i++) STARS.push({ el: mk("circle", { cx: 100 + rnd() * 340, cy: 262 + rnd() * 260, r: 2 + rnd() * 3, fill: "#FFFFFF" }, $("stars")), ph: rnd() * 6 });
+// zzz
+function zzzGroup(parent) { const a = []; for (let i = 0; i < 3; i++) { const tx = mk("text", { class: "inter", "font-size": 40 + i * 12, fill: "#3A86FF", stroke: "#FFFFFF", "stroke-width": 3, "paint-order": "stroke" }, parent); tx.textContent = "Z"; a.push(tx); } return a; }
+const ZZ = zzzGroup($("zzz")), ZZ4 = zzzGroup($("zzz4"));
+function animZ(arr, t, x, y) { arr.forEach((z, i) => { const u = (t * .5 + i / 3) % 1; z.setAttribute("opacity", (Math.sin(Math.PI * u)).toFixed(2)); z.setAttribute("x", x + 60 * u + Math.sin(t * 3 + i) * 6); z.setAttribute("y", y - 140 * u); }); }
+
+// escena 1: líquido del estómago, gotas a la sangre, gráfico
+const DV = []; for (let i = 0; i < 10; i++) DV.push({ el: mk("circle", { r: 13, fill: "#E8566E", stroke: "#FFFFFF", "stroke-width": 3 }, $("dropsV")), ph: i / 10 });
+const vein = $("veinPath"), VL = vein.getTotalLength();
+for (let x = 180; x <= 940; x += 95) mk("line", { x1: x, y1: 740, x2: x, y2: 1220 }, $("gridC"));
+for (let y = 740; y <= 1220; y += 80) mk("line", { x1: 180, y1: y, x2: 940, y2: y }, $("gridC"));
+const X0 = 180, X1 = 940, TMAX = 150; const xOf = m => X0 + (X1 - X0) * m / TMAX;
+[0, 30, 60, 90, 120, 150].forEach(m => { const tx = mk("text", { class: "mono", x: xOf(m), y: 1258, "text-anchor": "middle", "font-size": 24, fill: "#C9D2DB" }, $("ticks")); tx.textContent = m; });
+const bac = m => { const k = m / 60; return .9 * k * Math.exp(1 - k); };
+const yOf = v => 1220 - 420 * v;
+function curvePath(mEnd) { let d = ""; for (let m = 0; m <= mEnd; m += 2) d += (m ? " L" : "M") + xOf(m).toFixed(1) + " " + yOf(bac(m)).toFixed(1); return d; }
+$("bedMark").setAttribute("transform", `translate(${xOf(10) - 230} 0)`);
+
+// escena 2: cuenta atrás y vapor
+const CDN = [3, 2, 1].map((n, i) => { const g = mk("g", { opacity: 0 }, $("cdn"));
+  mk("circle", { r: 130, fill: i === 2 ? "#E2483D" : "#FFC23D", stroke: "#FFFFFF", "stroke-width": 10, filter: "url(#drop)" }, g);
+  const tx = mk("text", { class: "inter", x: 0, y: 52, "text-anchor": "middle", "font-size": 160, fill: "#1B232B" }, g); tx.textContent = n; return g; });
+const STEAM = []; for (let i = 0; i < 3; i++) STEAM.push(mk("path", { d: "" }, $("steam")));
+
+// insignias de error
+function badge(n, red) { const g = mk("g", { opacity: 0 }, $("tags"));
+  mk("rect", { x: -170, y: -62, width: 340, height: 124, rx: 30, fill: red ? "#E2483D" : "#FFC23D", stroke: "#1B232B", "stroke-width": 7, filter: "url(#drop)" }, g);
+  const t1 = mk("text", { class: "mono", x: 0, y: -14, "text-anchor": "middle", "font-size": 28, fill: red ? "#FFFFFF" : "#1B232B", "letter-spacing": 4 }, g); t1.textContent = red ? "EL PEOR" : "ERROR";
+  const t2 = mk("text", { class: "inter", x: 0, y: 46, "text-anchor": "middle", "font-size": 58, fill: red ? "#FFFFFF" : "#1B232B" }, g); t2.textContent = red ? "ERROR 1" : `Nº ${n}`;
+  return g; }
+const B3 = badge(3), B2 = badge(2), B1 = badge(1, true);
+
+// escena 3
+const D3 = []; for (let i = 0; i < 26; i++) D3.push({ el: mk("use", { href: "#drop1" }, $("drops3")), x: 600 + rnd() * 200, ph: rnd(), sp: .9 + rnd() * .5 });
+const ICE = []; for (let i = 0; i < 8; i++) ICE.push({ el: mk("use", { href: "#ice" }, $("ices")), x: 560 + rnd() * 280, y: 480 + rnd() * 480, ph: rnd() * 6 });
+for (let x = 80; x < 1020; x += 60) mk("line", { x1: x, y1: 1200, x2: x + 20, y2: 1224 }, $("beltMarks"));
+const CANAS = []; for (let i = 0; i < 4; i++) CANAS.push(mk("use", { href: "#cana" }, $("canas3")));
+
+// escena 4: teclado y ondas
+const K112 = []; ["1", "2", "3", "4", "5", "6", "7", "8", "9", "*", "0", "#"].forEach((k, i) => {
+  const g = mk("g", { transform: `translate(${(i % 3 - 1) * 80} ${-10 + Math.floor(i / 3) * 52})` }, $("keys112"));
+  const c = mk("circle", { r: 22, fill: "#22303E" }, g); const tx = mk("text", { class: "mono", x: 0, y: 8, "text-anchor": "middle", "font-size": 22, fill: "#C9D2DB" }, g); tx.textContent = k; K112.push({ k, c }); });
+const RINGS = []; for (let i = 0; i < 3; i++) RINGS.push(mk("circle", { r: 200, fill: "none", stroke: "#E2483D", "stroke-width": 10, opacity: 0 }, $("rings")));
+// escena 5: timbre
+const RING5 = []; for (let i = 0; i < 4; i++) RING5.push(mk("path", { d: "" }, $("ring")));
+
+// escena 6
+const CI = [mk("use", { href: "#wine" }, $("ctaIcons")), mk("use", { href: "#mug" }, $("ctaIcons")), mk("use", { href: "#cana" }, $("ctaIcons"))];
+
+// etiquetas
+function tag(text, color, opts = {}) {
+  const g = mk("g", { opacity: 0 }, $("tags")); const fs = opts.fs || 32;
+  const tx = mk("text", { class: "mono", x: 0, y: fs * .36, "text-anchor": "middle", "font-size": fs, fill: opts.tc || color, "letter-spacing": 2 }, g); tx.textContent = text;
+  const w = tx.getComputedTextLength() + 70;
+  g.insertBefore(mk("rect", { x: -w / 2, y: -36, width: w, height: 72, rx: 36, fill: opts.bg || "#FFFFFF", stroke: color, "stroke-width": 5, filter: "url(#drop)" }), tx);
+  return g; }
+const T = {
+  bajando: tag("¿YA ESTÁ BAJANDO?", "#E2483D"),
+  sangre: tag("SIGUE PASANDO A LA SANGRE", "#E2483D", { fs: 28 }),
+  dgt: tag("SEGÚN LA DGT", "#3A86FF", { tc: "#1F5FCC" }),
+  pico: tag("PICO: 30–90 MIN", "#E2483D", { fs: 36 }),
+  igual: tag("= IGUAL", "#E2483D", { fs: 36 }),
+  nobaja: tag("NO BAJA EL ALCOHOL", "#E2483D", { fs: 34 }),
+  ritmo: tag("A SU RITMO: 8–10 g/HORA", "#FFC23D", { tc: "#B57A00", fs: 30 }),
+  cana: tag("≈ 1 CAÑA POR HORA", "#2A9D8F", { tc: "#1F7A6F", fs: 36 }),
+  noresp: tag("NO RESPONDE", "#E2483D", { fs: 40 }),
+  sube: tag("EL ALCOHOL SIGUE SUBIENDO", "#E2483D", { fs: 28 }),
+  urg: tag("ES UNA URGENCIA", "#E2483D", { fs: 40, bg: "#FFF1F0" }),
+  niaaa: tag("SEGÚN EL NIAAA (EE. UU.)", "#3A86FF", { tc: "#1F5FCC", fs: 28 }),
+  nobasta: tag("DORMIR UNAS HORAS NO BASTA", "#E2483D", { fs: 28 }),
+  volante: tag("AL VOLANTE, LO SEGURO: 0,0", "#2A9D8F", { tc: "#1F7A6F", fs: 28 }),
+};
+function stampX(text) { const g = mk("g", { opacity: 0 }, $("tags"));
+  mk("rect", { x: -260, y: -80, width: 520, height: 160, rx: 22, fill: "none", stroke: "#E2483D", "stroke-width": 12 }, g);
+  const tx = mk("text", { class: "inter", x: 0, y: 34, "text-anchor": "middle", "font-size": 96, fill: "#E2483D" }, g); tx.textContent = text; return g; }
+const ST_TAMPOCO = stampX("TAMPOCO");
+const SLASH = mk("g", { opacity: 0 }, $("tags")); mk("circle", { r: 120, fill: "none", stroke: "#E2483D", "stroke-width": 18 }, SLASH); mk("line", { x1: -85, y1: -85, x2: 85, y2: 85, stroke: "#E2483D", "stroke-width": 18, "stroke-linecap": "round" }, SLASH);
+const CAR = mk("g", { opacity: 0 }, $("tags"));
+mk("path", { d: "M-110 20 L-90 -30 Q-80 -50 -50 -50 L50 -50 Q80 -50 90 -30 L110 20 Q120 24 120 40 L120 60 L-120 60 L-120 40 Q-120 24 -110 20Z", fill: "#3A86FF", stroke: "#1B232B", "stroke-width": 6 }, CAR);
+mk("path", { d: "M-74 -10 L-62 -36 L62 -36 L74 -10Z", fill: "#CFE0F2", stroke: "#1B232B", "stroke-width": 4 }, CAR);
+mk("circle", { cx: -70, cy: 64, r: 24, fill: "#1B232B" }, CAR); mk("circle", { cx: 70, cy: 64, r: 24, fill: "#1B232B" }, CAR);
+mk("circle", { r: 140, fill: "none", stroke: "#E2483D", "stroke-width": 16 }, CAR); mk("line", { x1: -100, y1: -100, x2: 100, y2: 100, stroke: "#E2483D", "stroke-width": 16, "stroke-linecap": "round" }, CAR);
+
+// subtítulos karaoke
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt);
+    const raw = w[0].replace(/[.,:;]$/, ""); ts.textContent = (j ? " " : "") + (/^(MITOS|DGT)$/.test(raw) ? w[0] : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1600 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// GANCHO
+const HOOK = window.__HOOK || ["DORMIDO, EL ALCOHOL", "SIGUE *SUBIENDO*"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+function setGauge(level, t) {
+  $("bacLevel").setAttribute("y", (1130 - 270 * level).toFixed(1)); $("bacLevel").setAttribute("height", (270 * level + 10).toFixed(1));
+  $("bacArrow").setAttribute("transform", `translate(80 ${1000 - 270 * level + Math.sin(t * 6) * 10}) scale(${1 + .08 * Math.sin(t * 6)})`);
+}
+
+window.render = function (t) {
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start, D = L[s].dur;
+  const kitchen = s === 0 || s === 2 || s === 5;
+  show("g0", s === 0); show("g2", s === 2); show("g5w", s === 5); show("gauge", s === 0 || s === 2);
+  show("g1", s === 1); show("g3", s === 3); show("g4", s === 4); show("g6", s === 6);
+  show("g2o", s === 2 && t < W(2, 7) + .25);
+  show("person", kitchen);
+  Object.values(T).forEach(e => e.setAttribute("opacity", 0)); [SLASH, CAR, ST_TAMPOCO, B3, B2, B1].forEach(e => e.setAttribute("opacity", 0));
+  $("srcTxt").setAttribute("opacity", s >= 1 && s <= 5 ? 1 : 0);
+  $("brandTxt").setAttribute("fill", kitchen && !(s === 2 && t < W(2, 7) + .25) ? "#2D3A46" : "#FFFFFF");
+  BULBS.forEach(b => { const v = .55 + .45 * Math.sin(t * 5 + b.ph); b.gl.setAttribute("opacity", (v * .8).toFixed(2)); b.b.setAttribute("opacity", (.7 + .3 * v).toFixed(2)); });
+  STARS.forEach(st => st.el.setAttribute("opacity", (.5 + .5 * Math.sin(t * 4 + st.ph)).toFixed(2)));
+  const morning = s === 5;
+  $("winNight").setAttribute("opacity", morning ? 0 : 1); $("stars").setAttribute("opacity", morning ? 0 : 1); $("winMoon").setAttribute("opacity", morning ? 0 : 1);
+  $("winDawn").setAttribute("opacity", morning ? 1 : 0); $("winSun").setAttribute("opacity", morning ? 1 : 0);
+  if (morning) $("winSun").setAttribute("cy", (560 - 160 * eo(lt / D)).toFixed(1));
+  $("nightTint").setAttribute("opacity", morning ? 0 : .16);
+  let zoom = 1 + .05 * clamp(lt / D);
+  $("zzz").setAttribute("opacity", 0);
+  ["hWine", "hMug", "hKeys"].forEach(id => show(id, false));
+
+  if (s === 0) {
+    // se queda dormido con la copa en la mano; el alcohol en sangre sube
+    $("eyesOpen").setAttribute("opacity", 0); $("eyesClosed").setAttribute("opacity", 1);
+    show("mouthO", true); show("mouthS", false); $("mouthO").setAttribute("ry", 7 + 3 * Math.sin(t * 3));
+    $("head").setAttribute("transform", `rotate(${14 + Math.sin(t * 1.5) * 5} 0 60)`);
+    show("hWine", true);
+    $("arm").setAttribute("transform", `rotate(${Math.sin(t * 1.5) * 3} -80 170)`);
+    $("zzz").setAttribute("opacity", 1); animZ(ZZ, t, 40, -80);
+    setGauge(.25 + .6 * eo(t / 2.8), t);
+    $("bubble0").setAttribute("transform", `translate(540 730) scale(${1 + .03 * Math.sin(t * 4)})`);
+    T.bajando.setAttribute("opacity", 1); T.bajando.setAttribute("transform", `translate(300 1300) scale(${1 + .04 * Math.sin(t * 5)})`);
+  } else { $("head").setAttribute("transform", `rotate(${Math.sin(t * 1.6) * 3} 0 10)`); $("arm").setAttribute("transform", ""); }
+
+  if (s === 1) {
+    zoom = 1;
+    // estómago con vino que se mueve y baja
+    const lvl = 60 - 40 * clamp(lt / D);
+    let d = `M-200 ${lvl}`; for (let x = -200; x <= 220; x += 20) d += ` L${x} ${(lvl + Math.sin(x / 30 + t * 5) * 8).toFixed(1)}`; d += " L220 260 L-200 260Z";
+    $("stomLiq").setAttribute("d", d);
+    $("stom").setAttribute("transform", `translate(300 430) rotate(${Math.sin(t * 2) * 2})`);
+    DV.forEach((c, i) => { const u = ((t * .35 + c.ph) % 1); let x, y;
+      if (u < .2) { const q = u / .2; x = 380 + 60 * q; y = 470 + Math.sin(q * 3.14) * -30; }
+      else { const p = vein.getPointAtLength(VL * (u - .2) / .8); x = p.x; y = p.y; }
+      c.el.setAttribute("cx", x.toFixed(1)); c.el.setAttribute("cy", y.toFixed(1)); c.el.setAttribute("opacity", clamp((t - W(1, 3)) / .3)); });
+    // curva que se dibuja: de la última copa al pico
+    const m = 150 * clamp((t - W(1, 7)) / (W(1, 13) + .6 - W(1, 7)));
+    $("curve").setAttribute("d", curvePath(Math.max(2, m)));
+    $("curveArea").setAttribute("d", curvePath(Math.max(2, m)) + ` L${xOf(Math.max(2, m)).toFixed(1)} 1220 L${X0} 1220Z`);
+    $("dot").setAttribute("transform", `translate(${xOf(m)} ${yOf(bac(m))}) scale(${1 + .15 * Math.sin(t * 8)})`);
+    const pz = eo((t - W(1, 9)) / .5);
+    $("peakZone").setAttribute("x", xOf(30)); $("peakZone").setAttribute("width", ((xOf(90) - xOf(30)) * pz).toFixed(1));
+    $("bedMark").setAttribute("opacity", clamp((t - W(1, 7)) / .3));
+    popEl(T.sangre, t, W(1, 3), 700, 620);
+    popEl(T.pico, t, W(1, 9), xOf(60), 900, .4, `rotate(${-3 + Math.sin(t * 5) * 1.5})`);
+    popEl(T.dgt, t, W(1, 11), 540, 1410);
+  }
+  if (s === 2) {
+    // cuenta atrás 3-2-1 y luego el café
+    CDN.forEach((g, i) => { const t0 = W(2, 1) + i * .28; popEl(g, t, t0, 540 + (i - 1) * 300, 960 + Math.sin(t * 4 + i) * 8, .35); });
+    const c0 = W(2, 7);
+    if (t >= c0) {
+      popEl(B3, t, c0, 540, 300, .4, `rotate(${-4 + Math.sin(t * 4) * 1.5})`);
+      $("eyesOpen").setAttribute("opacity", 1); $("eyesClosed").setAttribute("opacity", 0);
+      show("mouthO", false); show("mouthS", true);
+      show("hMug", true);
+      $("arm").setAttribute("transform", `translate(0 ${Math.sin(t * 2) * 4})`);
+      const mx = 560, my = 1100;
+      $("bigMug").setAttribute("transform", `translate(${mx} ${my}) scale(${1.1 + .02 * Math.sin(t * 3)})`);
+      STEAM.forEach((p, i) => { let d = ""; for (let k = 0; k <= 10; k++) { const yy = my - 110 - k * 18, xx = mx - 40 + i * 40 + Math.sin(k * .7 + t * 4 + i) * 14; d += (k ? " L" : "M") + xx.toFixed(1) + " " + yy.toFixed(1); }
+        p.setAttribute("d", d); p.setAttribute("opacity", (.5 + .3 * Math.sin(t * 3 + i)).toFixed(2)); });
+      setGauge(.85, t);
+      popEl(T.igual, t, W(2, 12), 330, 900, .4, `rotate(${-4})`);
+      popEl(T.nobaja, t, W(2, 10), 540, 1300);
+      if (t > W(2, 12)) { popEl(SLASH, t, W(2, 12), mx, my - 10, .35); SLASH.setAttribute("opacity", .0 + clamp((t - W(2, 12)) / .2)); }
+    }
+  }
+  if (s === 3) {
+    zoom = 1;
+    const sw = W(3, 5), out = eo((t - sw) / .5);
+    $("shower").setAttribute("transform", `translate(0 ${-900 * out})`);
+    $("shower").setAttribute("opacity", 1 - out);
+    D3.forEach(d => { const u = ((t * d.sp + d.ph) % 1); d.el.setAttribute("transform", `translate(${d.x} ${420 + u * 560})`); d.el.setAttribute("opacity", (1 - u).toFixed(2)); });
+    ICE.forEach(c => c.el.setAttribute("transform", `translate(${c.x + Math.sin(t * 2 + c.ph) * 10} ${c.y}) rotate(${t * 60 + c.ph * 50}) scale(${.8 + .3 * Math.sin(t * 4 + c.ph)})`));
+    if (t < sw) popEl(B2, t, W(3, 0), 300, 330, .4, `rotate(${-4 + Math.sin(t * 4) * 1.5})`);
+    if (t < sw) { popEl(ST_TAMPOCO, t, W(3, 4), 420, 760, .25, "rotate(-8)"); if (t >= W(3, 4)) ST_TAMPOCO.setAttribute("transform", `translate(420 760) scale(${1.8 - .8 * eo((t - W(3, 4)) / .25)}) rotate(-8)`); }
+    // hígado con cinta: una caña por hora
+    $("liverScene").setAttribute("opacity", out);
+    $("liverScene").setAttribute("transform", `translate(0 ${120 * (1 - out)})`);
+    const bt = Math.max(0, t - sw);
+    $("beltMarks").setAttribute("transform", `translate(${-(bt * 40) % 60} 0)`);
+    const cyc = 1.5; // segundos por "hora"
+    const phase = bt / cyc, done = Math.floor(phase), f = phase - done;
+    CANAS.forEach((c, i) => { const slot = i - (f > .6 ? (f - .6) / .4 : 0);
+      let x = 560 - slot * 170, y = 1110, sc = .9, op = 1;
+      if (i === 0) { const k = clamp(f / .6); x = 560 + 60 * k; sc = .9 * (1 - .9 * k); op = 1 - k; y = 1110 - 60 * k; }
+      c.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.05, sc)})`); c.setAttribute("opacity", op.toFixed(2)); });
+    $("liverMouth").setAttribute("d", f < .6 ? `M-30 10 Q0 ${30 + 14 * Math.sin(f * 30)} 30 10` : "M-30 10 Q0 30 30 10");
+    $("liverChar").setAttribute("transform", `translate(${760} ${1000 + Math.sin(t * 3) * 6}) scale(${(1 + .04 * Math.sin(t * 6)) * .85})`);
+    const ang = 360 * (phase % 1);
+    $("minHand").setAttribute("transform", `rotate(${ang})`);
+    const a = (ang - 90) * Math.PI / 180, large = ang > 180 ? 1 : 0;
+    $("hourWedge").setAttribute("d", ang < 1 ? "" : `M0 0 L0 -84 A84 84 0 ${large} 1 ${(84 * Math.cos(a)).toFixed(1)} ${(84 * Math.sin(a)).toFixed(1)}Z`);
+    popEl(T.ritmo, t, W(3, 10), 540, 640);
+    popEl(T.cana, t, W(3, 12), 540, 1370, .4, `rotate(${-2 + Math.sin(t * 5)})`);
+  }
+  if (s === 4) {
+    zoom = 1;
+    const ph = W(4, 13), pp = eo((t - ph) / .5);
+    $("sofaScene").setAttribute("transform", `translate(540 ${-60 * pp}) scale(${1 - .3 * pp}) translate(-540 0)`);
+    $("sofaScene").setAttribute("opacity", 1 - .7 * pp);
+    $("lying").setAttribute("transform", `translate(0 ${-110 + Math.sin(t * 1.4) * 4})`);
+    animZ(ZZ4, t, 200, 860);
+    popEl(B1, t, W(4, 0), 540, 360, .45, `rotate(${-4 + Math.sin(t * 4) * 1.5}) scale(${1 + .05 * Math.sin(t * 8)})`);
+    if (t < ph) { popEl(T.noresp, t, W(4, 11), 540, 700, .4, `rotate(-3)`); popEl(T.niaaa, t, W(4, 4), 540, 1340); }
+    if (t > W(4, 11) && t < ph) popEl(T.sube, t, W(4, 11) + .4, 540, 1430);
+    // teléfono
+    $("phone").setAttribute("opacity", clamp((t - ph) / .2));
+    $("phone").setAttribute("transform", `translate(540 ${1950 - 950 * pp}) rotate(${Math.sin(t * 20) * (t > W(4, 16) ? 2 : 0)})`);
+    const digits = t < W(4, 16) ? "" : (t < W(4, 17) ? "1" : (t < W(4, 18) ? "11" : "112"));
+    $("dial").textContent = digits || "_";
+    K112.forEach(k => k.c.setAttribute("fill", (k.k === "1" && t > W(4, 16) && t < W(4, 18)) || (k.k === "2" && t > W(4, 18) && t < W(4, 18) + .3) ? "#FFC23D" : "#22303E"));
+    $("callBtn").setAttribute("transform", `translate(0 200) scale(${t > W(4, 18) ? 1 + .12 * Math.sin(t * 10) : 1})`);
+    RINGS.forEach((r, i) => { const u = ((t * .8 + i / 3) % 1); r.setAttribute("r", 200 + 300 * u); r.setAttribute("cx", 540); r.setAttribute("cy", 1000);
+      r.setAttribute("opacity", t > W(4, 14) ? ((1 - u) * .7).toFixed(2) : 0); });
+    if (t >= ph) popEl(T.urg, t, W(4, 14), 540, 1500 - 50, .4, `rotate(${-3 + Math.sin(t * 6)})`);
+    if (t >= ph && t < ph + .12) $("flash").setAttribute("opacity", .3);
+  }
+  if (s === 5) {
+    $("eyesOpen").setAttribute("opacity", 1); $("eyesClosed").setAttribute("opacity", 0);
+    show("mouthO", true); show("mouthS", false); $("mouthO").setAttribute("ry", 12 + 8 * Math.max(0, Math.sin(t * 2.5)));
+    show("hKeys", true);
+    $("arm").setAttribute("transform", `rotate(${Math.sin(t * 6) * 4} -60 80)`);
+    const shake = lt < 1.6 ? Math.sin(t * 50) * 5 : 0;
+    $("clock").setAttribute("transform", `translate(470 ${1060}) rotate(${shake})`);
+    RING5.forEach((p, i) => { const side = i < 2 ? -1 : 1, k = i % 2; const r = 140 + k * 30;
+      p.setAttribute("d", `M${470 + side * r * .6} ${1060 - r * .8} Q${470 + side * r} ${1060 - r * .4} ${470 + side * r * .9} ${1060}`);
+      p.setAttribute("opacity", lt < 1.6 ? (.5 + .5 * Math.sin(t * 20 + i)).toFixed(2) : 0); });
+    popEl(T.nobasta, t, W(5, 4), 540, 700, .4, `rotate(-2)`);
+    popEl(CAR, t, W(5, 7), 250, 920, .4, `scale(.8)`);
+    popEl(T.volante, t, W(5, 7) + .3, 540, 1300);
+  }
+  if (s === 6) {
+    zoom = 1;
+    CI.forEach((c, i) => { const p = eb((t - L[6].start - i * .15) / .4);
+      c.setAttribute("transform", `translate(${290 + i * 250} ${780 + Math.sin(t * 3 + i) * 16}) rotate(${Math.sin(t * 2 + i) * 8}) scale(${Math.max(.01, p) * 1.4})`); });
+    const p = eb((t - W(6, 6)) / .4), pul = t > W(6, 7) ? 1 + .05 * Math.sin((t - W(6, 7)) * 9) : 1;
+    $("ctaPill").setAttribute("opacity", clamp((t - W(6, 6)) / .15)); $("ctaPill").setAttribute("transform", `translate(540 1260) scale(${(Math.max(.01, p) * pul).toFixed(3)})`);
+    $("ctaSub").setAttribute("opacity", clamp((t - W(6, 12)) / .3));
+  }
+  $("world").setAttribute("transform", `translate(540 960) scale(${zoom}) translate(-540 -960)`);
+  if (!(s === 4 && t >= W(4, 13) && t < W(4, 13) + .12)) $("flash").setAttribute("opacity", (s > 0 && lt < .12 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  caption(t);
+};
+</script>
+</body></html>
