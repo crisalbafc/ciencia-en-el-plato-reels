@@ -23,3 +23,7 @@
 ## 2026-12-05
 - https://www.instagram.com/reel/DgiOxZixW0l/ (nuclimed, parodia del testimonio personal frente a la evidencia)
 - https://www.instagram.com/reel/DggxUMQJ0v8/ (soyrafacarbajal, queso calentado en la parrilla con su envase de plástico)
+
+## 2026-12-07
+- https://www.instagram.com/reel/Dgofm0qJPqH/ (soyrafacarbajal, propuestas para prohibir los chicles por los microplásticos)
+- https://www.instagram.com/reel/DgnpMLWIo_j/ (marinajimeneznutri, mi desayuno como nutricionista: tostada, requesón y fruta a la sartén)

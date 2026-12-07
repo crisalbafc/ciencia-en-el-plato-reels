@@ -36,8 +36,16 @@
 ## 2026-12-05 (1)
 - farmaceuticofernandez (Guillermo Martín Melgar, farmacéutico; desmonta bulos de salud y alimentación; muy grande, publica a diario)
 
+## 2026-12-07 (4)
+- hydroxide.foodscience (Hydroxide; ciencia de los alimentos en español; muy grande)
+- mara.comidologa (Mara Galmarini, Argentina; comidóloga, ciencia de la comida; mediana)
+- juanmartin.nutricion (Juan Martín Alonso, nutricionista; mediana, publica a diario)
+- hablemosnutricion (Erika Frías, dietista-nutricionista; pequeña)
+
 ## Vistas pero no propuestas aún (revisar antes)
-- dimequecomes (Lucía Martínez; último reel 15/11, sigue sin publicar a 5/12; revisar actividad)
+- dimequecomes (Lucía Martínez; último reel 15/11, sigue sin publicar a 7/12; revisar actividad)
+- macafrutis (Macarena García, nutrición para lipedema; activa pero muy poca interacción y temática estrecha: dudosa)
+- (7/12: tecnología de los alimentos y dietista-nutricionista divulgación ya agotados; probar p. ej. química en la cocina, etiquetado, seguridad alimentaria en casa)
 - tatsquezada (México, seguridad de utensilios y materiales en contacto con alimentos; activa, pero tono algo alarmista con los "tóxicos": dudosa)
 - (5/12: el descubrimiento de vidIQ ya solo devuelve cuentas seguidas o descartadas; probar temas nuevos o handles concretos)
 - victor_sanchego_jamon (cortador de jamón, España, muy grande; cultura gastronómica más que ciencia)
