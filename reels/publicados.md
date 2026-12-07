@@ -18,3 +18,5 @@
 - 2026-12-04-0916-lavar-arroz-arsenico.txt · publicado 5/12 9:03 · https://www.instagram.com/reel/DgjzWjkBU2X/
 - 2026-12-04-1315-leche-huesos.txt · publicado 5/12 14:02 · https://www.instagram.com/reel/DgkVolJBgXr/
 - 2026-12-04-2027-pasta-nevera-veneno.txt · publicado 5/12 20:02 · https://www.instagram.com/reel/Dgk-zqotOcR/
+- 2026-12-07-1318-mahonesa-casera.txt · publicado 7/12 15:05 · https://www.instagram.com/reel/DgpmYWRJAcG/
+- 2026-12-05-2013-alcohol-dormir.txt · programado 7/12 20:00
