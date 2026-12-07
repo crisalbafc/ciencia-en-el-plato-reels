@@ -79,3 +79,14 @@ Datos de vidIQ (Instagram, @cucharadeciencia). "Tiempo medio" = tiempo medio de 
 - 2026-12-03 21:45 · 2 seguidores (−1) · 12 publicaciones · sigue a 20
 - 2026-12-04 21:45 · 2 seguidores (+0) · 15 publicaciones · sigue a 20
 - 2026-12-05 21:45 · 2 seguidores (+0) · 18 publicaciones · sigue a 20
+
+## 7/12 (22:15)
+Seguidores: 4 · Siguiendo: 20 · Publicaciones: 20
+| Reel | Vistas | % visto | Salto | Compartidos |
+|---|---|---|---|---|
+| mahonesa (7/12 15:05) | 1.359 | 35 % | 35 % | 0 |
+| alcohol (7/12 20:03) | 317 | 28 % | 36 % | 0 |
+| pasta nevera (5/12) | 1.230 | 26 % | 37 % | 1 |
+| lavar arroz arsénico (5/12) | 1.217 | 34 % | 33 % | 2 |
+| sin azúcar añadido (4/12) | 1.283 | 40 % | 34 % | 0 |
+| leche huesos (5/12) | 121 | 20 % | 43 % | 0 |
