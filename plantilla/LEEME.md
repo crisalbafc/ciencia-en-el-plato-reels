@@ -71,3 +71,10 @@ sin repetir el formato de los 2 reels anteriores (mira la columna de formato en 
 6. **¿Qué harías tú?** — se plantea una situación con 2-3 opciones en pantalla ("piénsalo antes de que te lo diga"), se explica y se revela la buena al final. Engancha a verlo entero.
 
 Apunta el formato elegido en `reels/ganchos.md` junto al gancho (campo "formato: …").
+
+## Compartir y guardar (prioridad desde el 8/12)
+Dato: todos los reels se paran en ~1.200-1.300 visualizaciones porque casi nadie los comparte ni los guarda. Cristóbal no los va a mover él: el vídeo tiene que conseguirlo solo.
+- **"Mándaselo a…" con una persona concreta**, dicho por la voz en el cierre y escrito en pantalla: "a tu madre, que lava el pollo", "a quien deja la olla toda la noche fuera". Nunca genérico ("a tus amigos").
+- **Escena final = chuleta para guardar**: tarjeta limpia con el título del tema y 2-4 reglas cortas (sacadas de la fuente), etiqueta "📌 GUÁRDALO" arriba, franja "📤 MÁNDASELO A …" debajo y, si hay guía, "COMENTA <PALABRA>". Quieta y legible al menos 2 s: tiene que servir como captura de pantalla.
+- **Filtro de tema**: si no se puede completar "Mándaselo a ____" con alguien que todos tenemos cerca, ese tema no va hoy.
+- El texto de la publicación repite la chuleta ("📌 Guárdalo:") y el "📤 Mándaselo a…".
