@@ -27,3 +27,7 @@
 ## 2026-12-07
 - https://www.instagram.com/reel/Dgofm0qJPqH/ (soyrafacarbajal, propuestas para prohibir los chicles por los microplásticos)
 - https://www.instagram.com/reel/DgnpMLWIo_j/ (marinajimeneznutri, mi desayuno como nutricionista: tostada, requesón y fruta a la sartén)
+
+## 2026-12-08
+- https://www.instagram.com/reel/Dgm34jpi1fH/ (carlosriosq, natillas de chocolate con caqui y cacao)
+- https://www.instagram.com/reel/DgpFjdRI0Rl/ (farmaceuticofernandez, descalza en la nieve: el frío no resfría, el virus sí)
