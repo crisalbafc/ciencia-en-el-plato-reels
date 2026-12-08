@@ -78,3 +78,8 @@ Dato: todos los reels se paran en ~1.200-1.300 visualizaciones porque casi nadie
 - **Escena final = chuleta para guardar**: tarjeta limpia con el título del tema y 2-4 reglas cortas (sacadas de la fuente), etiqueta "📌 GUÁRDALO" arriba, franja "📤 MÁNDASELO A …" debajo y, si hay guía, "COMENTA <PALABRA>". Quieta y legible al menos 2 s: tiene que servir como captura de pantalla.
 - **Filtro de tema**: si no se puede completar "Mándaselo a ____" con alguien que todos tenemos cerca, ese tema no va hoy.
 - El texto de la publicación repite la chuleta ("📌 Guárdalo:") y el "📤 Mándaselo a…".
+
+## Cierre corto (8/12)
+El cierre con "Sígueme para más cucharadas de ciencia. Y comenta MITOS y te envío mi guía gratis con los 30 mitos de la comida, desmontados con estudios" duraba ~9 s (más del 20 % del vídeo). Ahora la última frase de voz dura 4 s como mucho y solo tiene:
+"Mándaselo a <persona>. Comenta <PALABRA> y te mando <nombre corto de GUIAS.md>." (o, sin guía, "Mándaselo a <persona> y sígueme.").
+Nada de "Sígueme para más cucharadas de ciencia" en la voz cuando hay guía: el "SÍGUEME" va solo en pantalla.
