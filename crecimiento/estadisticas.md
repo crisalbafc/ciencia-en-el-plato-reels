@@ -90,3 +90,12 @@ Seguidores: 4 · Siguiendo: 20 · Publicaciones: 20
 | lavar arroz arsénico (5/12) | 1.217 | 34 % | 33 % | 2 |
 | sin azúcar añadido (4/12) | 1.283 | 40 % | 34 % | 0 |
 | leche huesos (5/12) | 121 | 20 % | 43 % | 0 |
+
+## 8/12 (22:15)
+Seguidores: 4 · Siguiendo: 20 · Publicaciones: 22
+| Reel | Vistas | % visto | Salto | Compartidos |
+|---|---|---|---|---|
+| gambas (8/12 14:01) | 1.265 | 42 % | 31 % | 2 |
+| cúrcuma (8/12 20:01, 2 h) | 66 | 24 % | 39 % | 0 |
+| alcohol (7/12) | 1.114 | 30 % | 33 % | 1 |
+| mahonesa (7/12) | 1.390 | 35 % | 35 % | 0 |
