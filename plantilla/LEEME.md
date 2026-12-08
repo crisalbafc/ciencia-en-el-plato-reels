@@ -4,7 +4,7 @@ Estilo: ilustración vectorial a pantalla completa (SVG), cocina con luz y degra
 personaje fijo (chico de camiseta azul), etiquetas en fuente mono con borde de color,
 subtítulos tipo karaoke abajo (caja oscura, palabra actual en amarillo #FFC23D),
 marca "CUCHARA DE CIENCIA" arriba a la izquierda y pastilla del tema arriba a la derecha.
-Formato 1080x1920, 30 fps, duración objetivo 50-60 s, un cambio de plano cada 4-8 s.
+Formato 1080x1920, 30 fps, duración objetivo 25-30 s (máximo 30, pedido por Cristóbal el 8/12: la gente ve de media 11-15 s), un cambio de plano cada 3-5 s.
 
 ## Pasos
 1. Guion por escenas (una frase o dos por escena, 6-9 escenas), cada dato con su estudio.
