@@ -1,5 +1,5 @@
 VIDEO: https://assets.vidiq.com/compositions/111a6d3e-e31d-42d3-ba8c-1cfc09d56d39/w1dvejbp1ezdkaynqpjh6f00.mp4
-FUENTE: https://www.bmj.com/content/368/bmj.m513
+FUENTE: https://pmc.ncbi.nlm.nih.gov/articles/PMC7190072/ (Drouin-Chartier et al. 2020, BMJ) + AESAN 2022 https://riojasalud.es/files/content/ciudadanos/escuela-salud/cuida-tu-salud/alimentacion/profesionales/2022_AESAN_INFORME_recomend_dieteticas_sostenibles_AF.pdf
 GUIA: guias/mitos.pdf
 
 ¿Sin huevos por el colesterol? 🥚
