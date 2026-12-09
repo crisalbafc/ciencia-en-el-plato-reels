@@ -99,3 +99,12 @@ Seguidores: 4 · Siguiendo: 20 · Publicaciones: 22
 | cúrcuma (8/12 20:01, 2 h) | 66 | 24 % | 39 % | 0 |
 | alcohol (7/12) | 1.114 | 30 % | 33 % | 1 |
 | mahonesa (7/12) | 1.390 | 35 % | 35 % | 0 |
+
+## 9/12 (22:15)
+Seguidores: 4 · Siguiendo: 20 · Publicaciones: 24
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| espinacas (9/12 14:02) | 669 | 32 % | 38 % | 0 | 6 |
+| resaca (9/12 20:01, 2 h) | 118 | 32 % | 38 % | 0 | 0 |
+| cúrcuma (8/12) | 112 | 20 % | 45 % | 0 | 0 |
+| gambas (8/12) | 1.270 | 42 % | 31 % | 2 | 0 |
