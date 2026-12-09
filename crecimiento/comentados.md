@@ -31,3 +31,7 @@
 ## 2026-12-08
 - https://www.instagram.com/reel/Dgm34jpi1fH/ (carlosriosq, natillas de chocolate con caqui y cacao)
 - https://www.instagram.com/reel/DgpFjdRI0Rl/ (farmaceuticofernandez, descalza en la nieve: el frío no resfría, el virus sí)
+
+## 2026-12-09
+- https://www.instagram.com/reel/DguWRXSooaA/ (farmaceuticofernandez, gusanos amazónicos como primera comida de un bebé: cocinarlos siempre)
+- https://www.instagram.com/reel/DgtXKkAH84D/ (soyrafacarbajal, plantas medicinales: natural no es sinónimo de seguro)

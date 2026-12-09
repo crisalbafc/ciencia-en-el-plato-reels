@@ -45,7 +45,14 @@
 ## 2026-12-08 (1)
 - mesabeaciencia (Marlon Toscano; higiene y manipulación de alimentos, buenas prácticas; muy grande, verificado)
 
+## 2026-12-09 (2)
+- nutriciondealtura (Lucía, dietista-nutricionista deportiva colegiada, Palencia; pequeña)
+- juanutrifarma (Juan Asensio, farmacéutico con máster en nutrición deportiva; pequeña pero reels muy virales)
+
 ## Vistas pero no propuestas aún (revisar antes)
+- yonave.nunez (Yonave Núñez, panadería explicada, muy activa, 100K; vende cursos y es más técnica de panadería que ciencia: dudosa)
+- nutricion.cestaro (Emmanuel Cestaro, Argentina, 4,6M; muy grande, sin revisar el tono)
+- (9/12: "nutrición deportiva basada en evidencia" dio 2 cuentas nuevas; "microbiología y fermentación" solo panadería. Probar p. ej. alergias e intolerancias alimentarias, nutrición infantil, cocina con ciencia)
 - dimequecomes (Lucía Martínez; último reel 15/11, sigue sin publicar a 8/12; revisar actividad)
 - macafrutis (Macarena García, nutrición para lipedema; activa pero muy poca interacción y temática estrecha: dudosa)
 - (8/12: "química en la cocina" y "etiquetado y seguridad alimentaria" solo dieron 1 cuenta nueva; probar handles concretos o temas como microbiología, fermentación, nutrición deportiva basada en evidencia)
