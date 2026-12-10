@@ -108,3 +108,12 @@ Seguidores: 4 · Siguiendo: 20 · Publicaciones: 24
 | resaca (9/12 20:01, 2 h) | 118 | 32 % | 38 % | 0 | 0 |
 | cúrcuma (8/12) | 112 | 20 % | 45 % | 0 | 0 |
 | gambas (8/12) | 1.270 | 42 % | 31 % | 2 | 0 |
+
+## 10/12 (22:15) — primeros reels de 30 s con chuleta y "Mándaselo a"
+Seguidores: 5 · Siguiendo: 21 · Publicaciones: 26
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| anisakis (10/12 14:01, 29 s) | 1.238 | 39 % | 26 % | 0 | 0 |
+| huevos (10/12 20:01, 29 s, 2 h) | 118 | 22 % | 49 % | 0 | 0 |
+| resaca (9/12) | 561 | 54 % | 36 % | 0 | 2 |
+| espinacas (9/12) | 863 | 31 % | 40 % | 0 | 6 |
