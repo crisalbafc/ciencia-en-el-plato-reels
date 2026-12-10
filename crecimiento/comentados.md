@@ -35,3 +35,7 @@
 ## 2026-12-09
 - https://www.instagram.com/reel/DguWRXSooaA/ (farmaceuticofernandez, gusanos amazónicos como primera comida de un bebé: cocinarlos siempre)
 - https://www.instagram.com/reel/DgtXKkAH84D/ (soyrafacarbajal, plantas medicinales: natural no es sinónimo de seguro)
+
+## 2026-12-10
+- https://www.instagram.com/reel/DgwM4WWJ8cz/ (soyrafacarbajal, refresco agitado contra el fuego de un transformador)
+- https://www.instagram.com/reel/Dgr6z-sIjH-/ (farmaceuticofernandez, cómo funcionan las inyecciones para adelgazar GLP-1)
