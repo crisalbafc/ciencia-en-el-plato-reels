@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FA3B8"/><stop offset="1" stop-color="#D5DEE8"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="ojG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC24A"/><stop offset="1" stop-color="#F28A12"/></linearGradient>
+  <linearGradient id="glassG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset=".3" stop-color="#FFFFFF" stop-opacity=".15"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".4"/></linearGradient>
+  <radialGradient id="mandG" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#FFC56B"/><stop offset=".6" stop-color="#F7931E"/><stop offset="1" stop-color="#C9620A"/></radialGradient>
+  <radialGradient id="virG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#B6F07A"/><stop offset=".7" stop-color="#5FBF3A"/><stop offset="1" stop-color="#3A8A22"/></radialGradient>
+  <radialGradient id="glowO" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFB13D" stop-opacity=".55"/><stop offset="1" stop-color="#FFB13D" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <linearGradient id="snowSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2B44"/><stop offset=".6" stop-color="#4F6F96"/><stop offset="1" stop-color="#A9C3DC"/></linearGradient>
+  <linearGradient id="mtnG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5D7392"/><stop offset="1" stop-color="#2E3F57"/></linearGradient>
+  <linearGradient id="snowG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D3E2F0"/></linearGradient>
+  <linearGradient id="barO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC24A"/><stop offset="1" stop-color="#F28A12"/></linearGradient>
+  <linearGradient id="barG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AEB8C4"/><stop offset="1" stop-color="#6E7885"/></linearGradient>
+  <linearGradient id="thermoG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E2483D"/><stop offset="1" stop-color="#FF8A6A"/></linearGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <g id="mand"><circle r="38" fill="url(#mandG)" stroke="#A4500A" stroke-width="4"/><circle cx="-12" cy="-12" r="2.5" fill="#C9620A" opacity=".5"/><circle cx="8" cy="10" r="2.5" fill="#C9620A" opacity=".5"/><circle cx="16" cy="-6" r="2.5" fill="#C9620A" opacity=".5"/><ellipse cx="-13" cy="-15" rx="10" ry="6" fill="#FFFFFF" opacity=".45"/><path d="M0 -38 Q12 -56 30 -50 Q18 -36 0 -38Z" fill="#3E9A3A" stroke="#22601F" stroke-width="3"/></g>
+  <g id="virus"><g stroke="#3A8A22" stroke-width="5" stroke-linecap="round"><path d="M0 -26 V-38 M0 26 V38 M-26 0 H-38 M26 0 H38 M18 18 L27 27 M-18 -18 L-27 -27 M18 -18 L27 -27 M-18 18 L-27 27"/></g><g fill="#7ED957"><circle cy="-40" r="6"/><circle cy="40" r="6"/><circle cx="-40" r="6"/><circle cx="40" r="6"/><circle cx="29" cy="29" r="6"/><circle cx="-29" cy="-29" r="6"/><circle cx="29" cy="-29" r="6"/><circle cx="-29" cy="29" r="6"/></g><circle r="27" fill="url(#virG)" stroke="#2E6E1A" stroke-width="4"/><circle cx="-9" cy="-4" r="4" fill="#1B3A10"/><circle cx="9" cy="-4" r="4" fill="#1B3A10"/><path d="M-9 8 q9 8 18 0" stroke="#1B3A10" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+  <g id="pill"><rect x="-34" y="-15" width="68" height="30" rx="15" fill="#FFFFFF" stroke="#C9620A" stroke-width="4"/><path d="M0 -15 H19 A15 15 0 0 1 19 15 H0Z" fill="#F7931E"/><text x="-14" y="7" text-anchor="middle" class="blk" font-size="18" fill="#C9620A">C</text></g>
+  <g id="pp"><circle cy="-22" r="11" fill="#9FB7D6"/><path d="M-15 12 Q-15 -8 0 -8 Q15 -8 15 12Z" fill="#9FB7D6"/></g>
+  <g id="icoShield"><circle r="34" fill="#E2483D"/><path d="M0 -20 L16 -13 V0 Q16 13 0 20 Q-16 13 -16 0 V-13Z" fill="#FFFFFF"/><path d="M-6 -6 L6 6 M6 -6 L-6 6" stroke="#E2483D" stroke-width="4" stroke-linecap="round"/></g>
+  <g id="icoClock"><circle r="34" fill="#F7931E"/><circle r="19" fill="none" stroke="#FFFFFF" stroke-width="5"/><path d="M0 -11 V0 L8 6" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <g id="icoThermo"><circle r="34" fill="#6B7682"/><rect x="-6" y="-22" width="12" height="30" rx="6" fill="#FFFFFF"/><circle cy="12" r="10" fill="#FFFFFF"/><circle cy="12" r="5" fill="#E2483D"/><rect x="-2" y="-8" width="4" height="18" fill="#E2483D"/></g>
+  <g id="icoRun"><circle r="34" fill="#2A9D8F"/><circle cx="4" cy="-17" r="6" fill="#FFFFFF"/><path d="M2 -8 L-3 6 L8 14 M-3 6 L-12 16 M0 -4 L-12 -2 M0 -4 L12 2" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="flake"><path d="M0 -12 V12 M-10 -6 L10 6 M-10 6 L10 -6" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/></g>
+</defs>
+
+<!-- ===== escena 0: cocina, resfriado con zumo ===== -->
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <g filter="url(#drop)">
+    <rect x="70" y="230" width="400" height="400" rx="18" fill="#FFFFFF"/>
+    <rect x="88" y="248" width="364" height="364" rx="10" fill="url(#sky)"/>
+    <g id="rainW"></g>
+    <path d="M88 560 Q180 520 270 548 T452 530 V612 H88Z" fill="#8FA9C0" opacity=".9"/>
+    <rect x="266" y="248" width="10" height="364" fill="#FFFFFF"/><rect x="88" y="424" width="364" height="10" fill="#FFFFFF"/>
+    <rect x="52" y="630" width="436" height="22" rx="8" fill="#FFFFFF"/>
+  </g>
+  <!-- caja de pañuelos en el estante -->
+  <g transform="translate(780 330)">
+    <rect x="-170" y="60" width="340" height="18" rx="6" fill="#B98756"/>
+    <rect x="-70" y="0" width="140" height="60" rx="8" fill="#7FC8C0" stroke="#3E7F78" stroke-width="4"/>
+    <path id="tissueTop" d="M-14 0 Q0 -40 14 0" fill="#FFFFFF" stroke="#C9D2DB" stroke-width="3"/>
+    <g transform="translate(115 22)"><use href="#mand" transform="scale(.6)"/></g>
+  </g>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#tiles)"/>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#wall)" opacity=".25"/>
+
+  <!-- persona -->
+  <g id="person" transform="translate(860 905)">
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <!-- bufanda -->
+    <path d="M-62 108 Q0 140 62 108 L66 130 Q0 166 -66 130Z" fill="#E2483D" stroke="#8E241C" stroke-width="4"/>
+    <path id="scarfEnd" d="M30 136 L52 210 L22 214 L12 140Z" fill="#E2483D" stroke="#8E241C" stroke-width="4"/>
+    <path d="M-40 120 v22 M-20 126 v24 M0 128 v24 M20 126 v24 M40 120 v22" stroke="#FFFFFF" stroke-width="4" opacity=".55"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="-76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <!-- ojos cansados -->
+      <circle cx="-26" cy="22" r="9" fill="#22160F"/><circle cx="26" cy="22" r="9" fill="#22160F"/>
+      <path d="M-38 16 Q-26 8 -14 16 L-14 18 L-38 18Z M14 16 Q26 8 38 16 L38 18 L14 18Z" fill="#E7B08A"/>
+      <path d="M-38 18 H-14 M14 18 H38" stroke="#7A4A33" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-40 -6 q12 6 24 2 M16 -4 q12 4 24 -2" stroke="#22160F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-34" cy="46" rx="14" ry="8" fill="#F08E86" opacity=".65"/><ellipse cx="38" cy="46" rx="14" ry="8" fill="#F08E86" opacity=".65"/>
+      <circle id="nose" cx="2" cy="38" r="13" fill="#F06A5E" stroke="#B5443A" stroke-width="3"/>
+      <ellipse cx="-2" cy="34" rx="4" ry="3" fill="#FFFFFF" opacity=".7"/>
+      <path id="drop0" d="M8 50 q-5 9 0 14 q5 -5 0 -14Z" fill="#9ED3F5" stroke="#4E95C4" stroke-width="2"/>
+      <path d="M-14 62 q14 -6 28 0" stroke="#7A4A33" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- brazo con el vaso de zumo -->
+    <g id="armUp">
+      <path d="M-70 160 Q-150 120 -170 30" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+      <g id="glass" transform="translate(-172 -40)">
+        <circle r="120" fill="url(#glowO)"/>
+        <path d="M-58 -90 L58 -90 L46 90 Q0 100 -46 90Z" fill="url(#ojG)"/>
+        <g id="bubbles"></g>
+        <path d="M-62 -110 L62 -110 L48 92 Q0 104 -48 92Z" fill="url(#glassG)" stroke="#8A9AAB" stroke-width="5"/>
+        <path id="straw" d="M14 -90 L40 -170 L76 -176" stroke="#E2483D" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <g transform="translate(-50 -104) rotate(-20)"><circle r="34" fill="#FFB13D" stroke="#C9620A" stroke-width="5"/><circle r="26" fill="#FFD27A"/><path d="M0 -24 V24 M-24 0 H24 M-17 -17 L17 17 M17 -17 L-17 17" stroke="#F7A21E" stroke-width="3"/></g>
+        <text x="0" y="40" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" opacity=".9">C</text>
+      </g>
+      <circle cx="-170" cy="24" r="22" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+    </g>
+  </g>
+  <g id="viruses"></g>
+
+  <!-- frutero con mandarinas -->
+  <ellipse cx="330" cy="1182" rx="200" ry="18" fill="#000" opacity=".25" filter="url(#soft)"/>
+  <g id="bowl" transform="translate(330 1120)">
+    <g id="mands"></g>
+    <path d="M-190 -30 Q-180 60 0 66 Q180 60 190 -30Z" fill="#E9F2F8" stroke="#2D3A46" stroke-width="6"/>
+    <path d="M-150 0 Q0 30 150 0" stroke="#9FB7D6" stroke-width="5" fill="none"/>
+  </g>
+  <g id="rollM"><use href="#mand"/></g>
+
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <rect x="470" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/><rect x="596" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/>
+  <g id="bubble0">
+    <rect x="-290" y="-58" width="580" height="116" rx="40" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+    <path d="M150 50 L210 100 L205 50Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="140" y="40" width="64" height="14" fill="#FFFFFF"/>
+    <text x="0" y="17" text-anchor="middle" class="blk" font-size="48" fill="#1B232B">¡VITAMINA C A TOPE!</text>
+  </g>
+  <g id="tag0">
+    <rect x="-250" y="-38" width="500" height="76" rx="38" fill="#FFFFFF" stroke="#E9A23B" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="12" text-anchor="middle" font-size="34" fill="#C77C12" letter-spacing="2">¿Y TE PROTEGE?</text>
+  </g>
+</g>
+<rect id="vg" width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- ===== escena 1: la revisión ===== -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="coch">
+    <rect x="-420" y="-80" width="840" height="160" rx="28" fill="#FFFFFF" filter="url(#drop)"/>
+    <rect x="-400" y="-60" width="250" height="120" rx="18" fill="#2B3F8F"/>
+    <text x="-275" y="-8" text-anchor="middle" class="blk" font-size="34" fill="#FFFFFF">REVISIÓN</text>
+    <text x="-275" y="34" text-anchor="middle" class="blk" font-size="34" fill="#FFFFFF">COCHRANE</text>
+    <text class="mono" x="-120" y="-10" font-size="29" fill="#1B232B">Hemilä y Chalker</text>
+    <text class="mono" x="-120" y="32" font-size="29" fill="#1B232B">2013 · lo más sólido</text>
+  </g>
+  <g id="trials"></g>
+  <g id="cnt29">
+    <text id="cntA" x="0" y="0" text-anchor="middle" class="blk" font-size="150" fill="#FFC23D">0</text>
+    <text class="mono" x="0" y="56" text-anchor="middle" font-size="36" fill="#FFFFFF" letter-spacing="8">ENSAYOS</text>
+  </g>
+  <g id="cntPpl">
+    <rect x="-330" y="-60" width="660" height="120" rx="60" fill="#1B2733" stroke="#3A86FF" stroke-width="5"/>
+    <text id="cntB" x="0" y="20" text-anchor="middle" class="blk" font-size="64" fill="#FFFFFF">0</text>
+  </g>
+  <g id="tagDose">
+    <rect x="-300" y="-32" width="600" height="64" rx="32" fill="#FFFFFF"/>
+    <text class="mono" x="0" y="10" text-anchor="middle" font-size="28" fill="#1B232B">≥200 mg/día VS PLACEBO</text>
+  </g>
+</g>
+
+<!-- ===== escenas 2-3: A vs B ===== -->
+<g id="gAB">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <text x="540" y="250" text-anchor="middle" class="blk" font-size="64" fill="#FFFFFF">¿CUÁNDO LA TOMAS?</text>
+  <line id="vsLine" x1="540" y1="300" x2="540" y2="1520" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="14 14" opacity=".4"/>
+  <g id="vsBadge" transform="translate(540 330)"><circle r="48" fill="#E2483D" stroke="#FFFFFF" stroke-width="6"/><text y="16" text-anchor="middle" class="blk" font-size="40" fill="#FFFFFF">VS</text></g>
+  <!-- columna A -->
+  <g id="colA">
+    <rect x="40" y="400" width="470" height="1120" rx="34" fill="#16222E" stroke="#F7931E" stroke-width="6"/>
+    <rect x="40" y="400" width="470" height="110" rx="34" fill="#F7931E"/><rect x="40" y="470" width="470" height="40" fill="#F7931E"/>
+    <text x="275" y="475" text-anchor="middle" class="blk" font-size="50" fill="#1B232B">A · A DIARIO</text>
+    <g id="calA"></g>
+    <text class="mono" x="275" y="790" text-anchor="middle" font-size="26" fill="#C9D2DB" letter-spacing="3">¿CUÁNTOS RESFRIADOS?</text>
+    <g transform="translate(0 1060)">
+      <line x1="80" y1="0" x2="470" y2="0" stroke="#5A6672" stroke-width="4"/>
+      <rect id="aP" x="125" y="-220" width="120" height="220" rx="10" fill="url(#barG)"/>
+      <rect id="aV" x="305" y="-220" width="120" height="220" rx="10" fill="url(#barO)"/>
+      <text class="mono" x="185" y="36" text-anchor="middle" font-size="24" fill="#C9D2DB">PLACEBO</text>
+      <text class="mono" x="365" y="36" text-anchor="middle" font-size="24" fill="#FFC24A">VIT. C</text>
+    </g>
+    <g id="tagSame"><rect x="-170" y="-38" width="340" height="76" rx="38" fill="#FFFFFF"/><text x="0" y="17" text-anchor="middle" class="blk" font-size="44" fill="#1B232B">= LOS MISMOS</text></g>
+    <g id="durA">
+      <text class="mono" x="275" y="1200" text-anchor="middle" font-size="26" fill="#C9D2DB" letter-spacing="3">DURACIÓN</text>
+      <rect x="80" y="1230" width="390" height="40" rx="20" fill="#2B3743"/>
+      <rect id="dA1" x="80" y="1230" width="390" height="40" rx="20" fill="url(#barG)"/>
+      <rect x="80" y="1290" width="390" height="40" rx="20" fill="#2B3743"/>
+      <rect id="dA2" x="80" y="1290" width="359" height="40" rx="20" fill="#F7931E"/>
+    </g>
+    <g id="tag8"><rect x="-190" y="-50" width="380" height="100" rx="26" fill="#F7931E"/><text x="0" y="0" text-anchor="middle" class="blk" font-size="52" fill="#1B232B">−8 %</text><text class="mono" x="0" y="34" text-anchor="middle" font-size="24" fill="#1B232B">EN ADULTOS</text></g>
+  </g>
+  <!-- columna B -->
+  <g id="colB">
+    <rect x="570" y="400" width="470" height="1120" rx="34" fill="#16222E" stroke="#3A86FF" stroke-width="6"/>
+    <rect x="570" y="400" width="470" height="110" rx="34" fill="#3A86FF"/><rect x="570" y="470" width="470" height="40" fill="#3A86FF"/>
+    <text x="805" y="475" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF">B · YA RESFRIADO</text>
+    <!-- termómetro y virus -->
+    <g transform="translate(720 660)">
+      <rect x="-18" y="-110" width="36" height="170" rx="18" fill="#FFFFFF" stroke="#8A9AAB" stroke-width="4"/>
+      <rect id="thermoFill" x="-8" y="-40" width="16" height="100" rx="8" fill="url(#thermoG)"/>
+      <circle cy="72" r="30" fill="#E2483D" stroke="#8A9AAB" stroke-width="4"/>
+      <path d="M22 -90 h12 M22 -60 h12 M22 -30 h12 M22 0 h12" stroke="#8A9AAB" stroke-width="4"/>
+    </g>
+    <g id="virB" transform="translate(900 640)"><use href="#virus" transform="scale(1.6)"/></g>
+    <g id="pillB"><use href="#pill" transform="scale(1.4)"/></g>
+        <g transform="translate(0 1060)">
+      <line x1="610" y1="0" x2="1000" y2="0" stroke="#5A6672" stroke-width="4"/>
+      <rect id="bP" x="655" y="-240" width="120" height="240" rx="10" fill="url(#barG)"/>
+      <rect id="bV" x="835" y="-236" width="120" height="236" rx="10" fill="#3A86FF"/>
+      <text class="mono" x="715" y="36" text-anchor="middle" font-size="24" fill="#C9D2DB">PLACEBO</text>
+      <text class="mono" x="895" y="36" text-anchor="middle" font-size="24" fill="#8FB8FF">VIT. C</text>
+      <text class="mono" x="805" y="-270" text-anchor="middle" font-size="26" fill="#C9D2DB" letter-spacing="3">DURACIÓN</text>
+    </g>
+    <g id="tagNo"><rect x="-200" y="-56" width="400" height="112" rx="26" fill="#FFFFFF"/><text x="0" y="-6" text-anchor="middle" class="blk" font-size="44" fill="#1B232B">SIN EFECTO</text><text x="0" y="38" text-anchor="middle" class="blk" font-size="44" fill="#E2483D">CLARO</text></g>
+    <text id="qB" x="805" y="1000" text-anchor="middle" class="blk" font-size="220" fill="#3A86FF" opacity=".5">?</text>
+  </g>
+  <g id="stampNo">
+    <g transform="rotate(-8)">
+      <rect x="-420" y="-80" width="840" height="160" rx="18" fill="#0E1620" stroke="#E2483D" stroke-width="12"/>
+      <text x="0" y="34" text-anchor="middle" class="blk" font-size="88" fill="#E2483D" letter-spacing="2">NINGUNA LO EVITA</text>
+    </g>
+  </g>
+</g>
+
+<!-- ===== escena 4: la excepción ===== -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="url(#snowSky)"/>
+  <circle cx="820" cy="420" r="70" fill="#F4F7FB" opacity=".85"/>
+  <path d="M-20 900 L200 560 L330 720 L520 470 L700 760 L860 600 L1100 900Z" fill="url(#mtnG)"/>
+  <path d="M200 560 L250 630 L225 640 L200 615 L180 640 L160 620Z M520 470 L590 570 L560 560 L525 590 L495 560 L470 550Z M860 600 L920 680 L890 675 L865 700 L840 680Z" fill="#FFFFFF"/>
+  <path d="M0 980 Q270 870 540 930 T1080 900 V1920 H0Z" fill="url(#snowG)"/>
+  <!-- tienda militar -->
+  <g transform="translate(860 960)"><path d="M-110 40 L0 -70 L110 40Z" fill="#5E6B3A" stroke="#3A4422" stroke-width="5"/><path d="M0 -70 L0 40 L-30 40Z" fill="#45502A"/><path d="M-110 40 H110" stroke="#3A4422" stroke-width="5"/></g>
+  <g id="runners"></g>
+  <g id="flakes"></g>
+  <g id="tagExc"><rect x="-230" y="-46" width="460" height="92" rx="46" fill="#E2483D"/><text x="0" y="17" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">LA EXCEPCIÓN</text></g>
+  <g id="lblRun"><rect x="-150" y="-30" width="300" height="60" rx="30" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="4"/><text class="mono" x="0" y="10" text-anchor="middle" font-size="26" fill="#1B232B">MARATONIANOS</text></g>
+  <g id="lblSol"><rect x="-150" y="-30" width="300" height="60" rx="30" fill="#FFFFFF" stroke="#5E6B3A" stroke-width="4"/><text class="mono" x="0" y="10" text-anchor="middle" font-size="26" fill="#1B232B">SOLDADOS · FRÍO</text></g>
+  <g id="chart4">
+    <rect x="-440" y="-190" width="880" height="380" rx="34" fill="#FFFFFF" filter="url(#drop)"/>
+    <text class="mono" x="0" y="-136" text-anchor="middle" font-size="28" fill="#4A5561" letter-spacing="3">RESFRIADOS · ESFUERZO EXTREMO</text>
+    <text class="mono" x="-400" y="-58" font-size="26" fill="#4A5561">PLACEBO</text>
+    <rect x="-400" y="-40" width="800" height="50" rx="25" fill="#E9EEF3"/>
+    <rect id="e1" x="-400" y="-40" width="800" height="50" rx="25" fill="url(#barG)"/>
+    <text class="mono" x="-400" y="58" font-size="26" fill="#C9620A">VITAMINA C</text>
+    <rect x="-400" y="76" width="800" height="50" rx="25" fill="#E9EEF3"/>
+    <rect id="e2" x="-400" y="76" width="384" height="50" rx="25" fill="#F7931E"/>
+    <text class="mono" x="0" y="168" text-anchor="middle" font-size="22" fill="#6B7682">5 ensayos · 598 personas (maratón, esquí, soldados)</text>
+  </g>
+  <g id="tag50"><rect x="-150" y="-62" width="300" height="124" rx="30" fill="#2A9D8F" stroke="#FFFFFF" stroke-width="6"/><text x="0" y="0" text-anchor="middle" class="blk" font-size="64" fill="#FFFFFF">−50 %</text><text class="mono" x="0" y="40" text-anchor="middle" font-size="24" fill="#FFFFFF">LA MITAD</text></g>
+</g>
+
+<!-- ===== escena 5: chuleta ===== -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="930" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#FFC23D"/><rect x="60" y="400" width="960" height="50" fill="#FFC23D"/>
+    <text x="540" y="375" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">VITAMINA C Y RESFRIADO</text>
+    <text class="mono" x="540" y="425" text-anchor="middle" font-size="30" fill="#7A2B12" letter-spacing="3">LO QUE DICE LA CIENCIA</text>
+    <g id="rules"></g>
+    <text class="mono" x="540" y="1190" text-anchor="middle" font-size="22" fill="#6B7682">*Suplementos ≥200 mg/día · Revisión Cochrane 2013</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1270" width="960" height="120" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1330)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text id="sendTxt" x="575" y="1348" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">MÁNDASELO A MAMÁ, LA DEL ZUMO</text>
+  </g>
+  <g id="ctaC">
+    <rect x="190" y="1430" width="700" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1505" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">COMENTA "MITOS"</text>
+    <text class="mono" x="540" y="1600" text-anchor="middle" font-size="28" fill="#FFFFFF" letter-spacing="1">GUÍA GRATIS: LOS 30 MITOS DE LA COMIDA</text>
+    <text class="mono" x="540" y="1700" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">SÍGUEME · CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(915 101)"><rect x="-115" y="-26" width="230" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="4">RESFRIADO</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0">Fuente: Hemilä y Chalker, Cochrane 2013 (CD000980)</text>
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 77; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function pop(id, t, t0, x, y, d = .4, s0 = 1) { const p = eb((t - t0) / d); $(id).setAttribute("opacity", clamp((t - t0) / .15)); $(id).setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p) * s0})`); }
+const fit = (e, w) => { if (e.getComputedTextLength() > w) { e.setAttribute("textLength", w); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+
+// ---------- estáticos ----------
+const RAIN = []; for (let i = 0; i < 16; i++) RAIN.push({ x: 95 + rnd() * 350, ph: rnd(), el: mk("line", { stroke: "#FFFFFF", "stroke-width": 3, opacity: .6, "stroke-linecap": "round" }, $("rainW")) });
+const MANDS = [[-110, -40], [-40, -50], [30, -48], [100, -40], [-75, -100], [0, -105], [70, -96], [-30, -150], [40, -150]].map(p => mk("use", { href: "#mand", transform: `translate(${p[0]} ${p[1]})` }, $("mands")));
+const VIR = []; for (let i = 0; i < 5; i++) VIR.push({ a: i / 5 * Math.PI * 2, r: 150 + (i % 2) * 40, sp: .6 + rnd() * .5, el: mk("use", { href: "#virus" }, $("viruses")) });
+const BUB = []; for (let i = 0; i < 8; i++) BUB.push({ x: -40 + rnd() * 80, ph: rnd(), r: 3 + rnd() * 4, el: mk("circle", { fill: "#FFFFFF", opacity: .6 }, $("bubbles")) });
+// escena 1: 29 ensayos
+const TR = []; for (let i = 0; i < 29; i++) { const c = i % 6, r = Math.floor(i / 6); const g = mk("g", {}, $("trials"));
+  mk("rect", { x: -70, y: -44, width: 140, height: 88, rx: 12, fill: "#1B2733", stroke: "#3A4A5A", "stroke-width": 3 }, g);
+  mk("use", { href: "#pill", transform: "translate(-30 -8) scale(.7)" }, g);
+  const tv = mk("text", { x: 28, y: -1, "text-anchor": "middle", class: "blk", "font-size": 22, fill: "#8A9AAB" }, g); tv.textContent = "VS";
+  mk("rect", { x: 46, y: -22, width: 16, height: 30, rx: 8, fill: "#AEB8C4" }, g);
+  const tn = mk("text", { x: 0, y: 34, "text-anchor": "middle", class: "mono", "font-size": 18, fill: "#6B7682" }, g); tn.textContent = "ENSAYO " + (i + 1);
+  TR.push({ x: 115 + c * 170, y: 640 + r * 110, el: g }); }
+// A: calendario de pastillas
+const DAYS = ["L", "M", "X", "J", "V", "S", "D"]; const CAL = DAYS.map((d, i) => { const x = 85 + i * 63; const g = mk("g", { transform: `translate(${x} 600)` }, $("calA"));
+  mk("rect", { x: -27, y: -40, width: 54, height: 110, rx: 12, fill: "#22303D" }, g);
+  const tx = mk("text", { x: 0, y: -12, "text-anchor": "middle", class: "mono", "font-size": 24, fill: "#C9D2DB" }, g); tx.textContent = d;
+  const p = mk("use", { href: "#pill", transform: "translate(0 30) rotate(90) scale(.62)", opacity: 0 }, g); return p; });
+// escena 4: corredores y copos
+const RUN = []; for (let i = 0; i < 3; i++) { const g = mk("g", {}, $("runners"));
+  const body = mk("path", { stroke: ["#3A86FF", "#E2483D", "#2A9D8F"][i], "stroke-width": 16, fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round" }, g);
+  mk("circle", { cx: 0, cy: -118, r: 20, fill: "url(#skin)", stroke: "#7A4A33", "stroke-width": 4 }, g);
+  mk("path", { d: "M-20 -126 Q0 -150 20 -126 Z", fill: ["#1F2F55", "#8E241C", "#1D5F57"][i] }, g);
+  RUN.push({ x0: 120 + i * 210, ph: i * 1.7, el: g, body }); }
+const FL = []; for (let i = 0; i < 40; i++) FL.push({ x: rnd() * 1080, y: rnd() * 1300, sp: 60 + rnd() * 90, s: .6 + rnd() * .8, el: mk("use", { href: "#flake", opacity: .85 }, $("flakes")) });
+// chuleta
+const RULES = [["icoShield", "A diario: no evita resfriados*", "en la población general"], ["icoClock", "Solo los acorta un poco", "−8 % en adultos, −14 % en niños"], ["icoThermo", "Ya resfriado: sin efecto claro", "empezar al enfermar no se vio útil"], ["icoRun", "Excepción: esfuerzo extremo", "maratón, frío: la mitad de resfriados"]];
+RULES.forEach((r, i) => { const g = mk("g", { transform: `translate(0 ${545 + i * 168})` }, $("rules"));
+  if (i) mk("line", { x1: 110, y1: -84, x2: 970, y2: -84, stroke: "#E9E1D2", "stroke-width": 3 }, g);
+  mk("use", { href: "#" + r[0], transform: "translate(160 0) scale(1.35)" }, g);
+  const a = mk("text", { x: 240, y: -6, class: "blk", "font-size": 46, fill: "#1B232B" }, g); a.textContent = r[1]; fit(a, 740);
+  const b = mk("text", { class: "mono", x: 242, y: 44, "font-size": 30, fill: i === 3 ? "#1D7A6F" : "#4A5561" }, g); b.textContent = r[2]; fit(b, 730); });
+fit($("sendTxt"), 820);
+
+// ---------- karaoke ----------
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+const KEEP = ["MITOS", "Cochrane", "C"];
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", class: "blk", "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); ts.textContent = (j ? " " : "") + (KEEP.includes(w[0].replace(/[.,]$/, "")) ? w[0] : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1660 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// ---------- gancho ----------
+const HOOK = window.__HOOK || ["VITAMINA C:", "NO *EVITA* RESFRIADOS"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+function bar(id, x, base, h) { $(id).setAttribute("y", base - h); $(id).setAttribute("height", Math.max(0, h)); }
+
+window.render = function (t) {
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start, D = L[s].dur;
+  show("world", s === 0); show("vg", s === 0); show("g1", s === 1); show("gAB", s === 2 || s === 3); show("g4", s === 4); show("g5", s === 5);
+  $("srcTxt").setAttribute("opacity", s >= 1 && s <= 4 ? 1 : 0); $("srcTxt").setAttribute("fill", s === 4 ? "#2D3A46" : "#C9D2DB");
+  $("brandTxt").setAttribute("fill", s === 0 ? "#2D3A46" : "#FFFFFF");
+
+  if (s === 0) {
+    const zoom = 1 + .05 * clamp(t / 2.9);
+    $("world").setAttribute("transform", `translate(540 960) scale(${zoom}) translate(-540 -960)`);
+    // estornudo/tos: la cabeza se sacude
+    const sn = Math.max(0, Math.sin(t * 2.6)) ** 6;
+    $("head").setAttribute("transform", `rotate(${Math.sin(t * 1.6) * 3 - sn * 6} 0 10) translate(0 ${sn * 6})`);
+    $("nose").setAttribute("r", 13 + 1.5 * Math.sin(t * 5));
+    $("drop0").setAttribute("transform", `translate(0 ${((t * .8) % 1) * 10})`); $("drop0").setAttribute("opacity", 1 - ((t * .8) % 1));
+    $("glass").setAttribute("transform", `translate(-172 ${-40 + Math.sin(t * 3) * 6}) rotate(${Math.sin(t * 2) * 6})`);
+    BUB.forEach(b => { const ph = (t * .6 + b.ph) % 1; b.el.setAttribute("cx", b.x + Math.sin(t * 4 + b.ph * 9) * 4); b.el.setAttribute("cy", 80 - ph * 160); b.el.setAttribute("r", b.r); b.el.setAttribute("opacity", .6 * (1 - ph)); });
+    $("scarfEnd").setAttribute("transform", `rotate(${Math.sin(t * 3) * 5} 20 136)`);
+    $("tissueTop").setAttribute("d", `M-14 0 Q${Math.sin(t * 3) * 10} -40 14 0`);
+    // virus girando alrededor de la cabeza
+    VIR.forEach((v, i) => { const a = v.a + t * v.sp; v.el.setAttribute("transform", `translate(${860 + Math.cos(a) * v.r} ${910 + Math.sin(a) * v.r * .6 - 10}) rotate(${t * 60 + i * 40}) scale(${.75 + .08 * Math.sin(t * 5 + i)})`); });
+    RAIN.forEach(r => { const ph = (t * 1.4 + r.ph) % 1; const y = 250 + ph * 360; r.el.setAttribute("x1", r.x); r.el.setAttribute("x2", r.x - 6); r.el.setAttribute("y1", y); r.el.setAttribute("y2", y + 22); });
+    // mandarina que rueda por la encimera
+    const rp = (t * .35 + .25) % 1; $("rollM").setAttribute("transform", `translate(${560 + rp * 120} ${1132}) rotate(${rp * 200}) scale(.95)`);
+    MANDS.forEach((m, i) => m.setAttribute("opacity", 1));
+    pop("bubble0", t, -1, 450, 640, .35, 1 + .02 * Math.sin(t * 6));
+    pop("tag0", t, -1, 330, 1340, .35, 1.1);
+  }
+  if (s === 1) {
+    pop("coch", t, L[1].start + .05, 540, 420, .4);
+    const t0 = W(1, 4) - .2, t1 = W(1, 5) + .5;
+    TR.forEach((r, i) => { const ti = t0 + (t1 - t0) * i / 28; const p = eb((t - ti) / .25); r.el.setAttribute("opacity", clamp((t - ti) / .1));
+      r.el.setAttribute("transform", `translate(${r.x} ${r.y - (1 - clamp((t - ti) / .25)) * 80}) scale(${Math.max(.01, p)})`); });
+    // escáner que recorre los ensayos
+    const n = Math.round(29 * clamp((t - t0) / (t1 - t0)));
+    $("cntA").textContent = n;
+    pop("cnt29", t, t0, 540, 1270, .3, 1 + .03 * Math.sin(t * 9));
+    const pb = eo((t - W(1, 9) + .1) / .7);
+    $("cntB").textContent = (Math.round(11306 * pb)).toLocaleString("es-ES").replace(/\s/g, ".").replace(/^(\d{2})(\d{3})$/, "$1.$2") + " PERSONAS";
+    pop("cntPpl", t, W(1, 7), 540, 1430, .35);
+    pop("tagDose", t, W(1, 2), 540, 545, .35);
+  }
+  if (s === 2 || s === 3) {
+    const A = s === 2;
+    $("colA").setAttribute("opacity", A ? 1 : .45); $("colB").setAttribute("opacity", A ? .4 : 1);
+    $("vsBadge").setAttribute("transform", `translate(540 330) scale(${1 + .06 * Math.sin(t * 6)}) rotate(${Math.sin(t * 3) * 6})`);
+    // columna A
+    const tA = L[2].start;
+    CAL.forEach((p, i) => { const ti = tA + .1 + i * .13; p.setAttribute("opacity", clamp((t - ti) / .1)); p.setAttribute("transform", `translate(0 ${30 - (1 - eo((t - ti) / .25)) * 60}) rotate(90) scale(.62)`); });
+    const gr = eo((t - W(2, 3)) / .6);
+    bar("aP", 125, 0, 220 * gr); bar("aV", 305, 0, 216 * gr * (1 + (A ? .01 * Math.sin(t * 8) : 0)));
+    pop("tagSame", t, W(2, 4), 275, 960, .35);
+    if (t < W(2, 4)) $("tagSame").setAttribute("opacity", 0);
+    const dp = eo((t - W(2, 7)) / .5);
+    $("durA").setAttribute("opacity", clamp((t - W(2, 7) + .2) / .2));
+    $("dA1").setAttribute("width", 390 * dp); $("dA2").setAttribute("width", 359 * dp);
+    pop("tag8", t, W(2, 10), 275, 1410, .35);
+    if (t < W(2, 10)) $("tag8").setAttribute("opacity", 0);
+    // columna B
+    const tb = L[3].start;
+    $("qB").setAttribute("opacity", A ? .5 + .2 * Math.sin(t * 4) : 0);
+    $("thermoFill").setAttribute("y", -40 - 40 * clamp((t - tb) / 1.2) - (A ? 0 : 6 * Math.sin(t * 5)));
+    $("thermoFill").setAttribute("height", 100 + 40 * clamp((t - tb) / 1.2) + (A ? 0 : 6 * Math.sin(t * 5)));
+    $("virB").setAttribute("transform", `translate(${900 + Math.sin(t * 2) * 10} ${640 + Math.cos(t * 3) * 10}) rotate(${t * 50}) scale(1.6)`);
+    const pd = clamp((t - W(3, 2)) / .6);
+    $("pillB").setAttribute("transform", `translate(${880 + Math.sin(t * 4) * 4} ${A ? -200 : 420 + eo(pd) * 300}) rotate(${pd * 180}) scale(1.2)`);
+    const gb = A ? 0 : eo((t - W(3, 7) + .3) / .6);
+    bar("bP", 655, 0, 240 * gb); bar("bV", 835, 0, 236 * gb);
+    pop("tagNo", t, W(3, 11), 805, 1185, .35);
+    if (A || t < W(3, 11)) $("tagNo").setAttribute("opacity", 0);
+    const u = t - W(3, 7);
+    if (!A && u > 0) { const sp = clamp(u / .22); const sc = 2.4 - 1.4 * eo(sp) + (u > .22 ? .04 * Math.exp(-(u - .22) * 8) * Math.sin(u * 50) : 0);
+      $("stampNo").setAttribute("opacity", clamp(u / .1)); $("stampNo").setAttribute("transform", `translate(540 1470) scale(${sc})`); }
+    else $("stampNo").setAttribute("opacity", 0);
+  }
+  if (s === 4) {
+    RUN.forEach((r, i) => { const ti = W(4, 2) + i * .2; const on = clamp((t - ti) / .3);
+      const x = r.x0 + 40 + (t - L[4].start) * 22; const y = 1000 + i * 30;
+      const a = Math.sin(t * 9 + r.ph);
+      const k1x = 22 * a, k2x = -22 * a;
+      r.body.setAttribute("d", `M0 -95 L0 -30 M0 -30 L${k1x} 10 L${k1x * .6 - 14} 50 M0 -30 L${k2x} 10 L${k2x * .6 - 14} 50 M0 -80 L${-20 * a} -45 L${-20 * a + 18} -30 M0 -80 L${20 * a} -45 L${20 * a + 18} -30`);
+      r.el.setAttribute("opacity", on); r.el.setAttribute("transform", `translate(${x} ${y + Math.abs(a) * -8}) scale(${.9 + i * .05})`); });
+    FL.forEach(f => { const y = (f.y + t * f.sp) % 1300; f.el.setAttribute("transform", `translate(${(f.x + Math.sin(t + f.y) * 20)} ${y + 260}) rotate(${t * 40}) scale(${f.s})`); });
+    pop("tagExc", t, L[4].start + .05, 540, 300, .35);
+    pop("lblRun", t, W(4, 2), 330, 860, .35);
+    pop("lblSol", t, W(4, 4), 830, 860, .35);
+    pop("chart4", t, W(4, 8) - .2, 540, 1340, .4);
+    const ep = eo((t - W(4, 9)) / .6);
+    $("e1").setAttribute("width", 800 * ep); $("e2").setAttribute("width", 384 * eo((t - W(4, 10)) / .6));
+    pop("tag50", t, W(4, 11), 790, 1415, .35, 1 + .03 * Math.sin(t * 8));
+  }
+  if (s === 5) {
+    const p = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p) * 120})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .3));
+    $("sendStrip").setAttribute("opacity", clamp((t - L[5].start - .2) / .3));
+    $("ctaC").setAttribute("opacity", clamp((t - W(5, 3) + .1) / .3));
+  }
+  const cut = (s > 0 && lt < .12);
+  $("flash").setAttribute("opacity", (cut && s !== 5 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  if (s === 5) $("cap").innerHTML = ""; else caption(t);
+};
+</script>
+</body></html>
