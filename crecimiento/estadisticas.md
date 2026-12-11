@@ -117,3 +117,12 @@ Seguidores: 5 · Siguiendo: 21 · Publicaciones: 26
 | huevos (10/12 20:01, 29 s, 2 h) | 118 | 22 % | 49 % | 0 | 0 |
 | resaca (9/12) | 561 | 54 % | 36 % | 0 | 2 |
 | espinacas (9/12) | 863 | 31 % | 40 % | 0 | 6 |
+
+## 11/12 (22:15) — hoy no se publicó (sin aprobación anoche)
+Seguidores: 5 · Siguiendo: 21 · Publicaciones: 26
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| anisakis (10/12, 29 s) | 1.259 | 39 % | 26 % | 0 | 0 |
+| huevos (10/12, 29 s) | 121 | 22 % | 49 % | 0 | 0 |
+| resaca (9/12) | 562 | 54 % | 37 % | 0 | 2 |
+| espinacas (9/12) | 863 | 31 % | 40 % | 0 | 6 |
