@@ -39,3 +39,7 @@
 ## 2026-12-10
 - https://www.instagram.com/reel/DgwM4WWJ8cz/ (soyrafacarbajal, refresco agitado contra el fuego de un transformador)
 - https://www.instagram.com/reel/Dgr6z-sIjH-/ (farmaceuticofernandez, cómo funcionan las inyecciones para adelgazar GLP-1)
+
+## 2026-12-11
+- https://www.instagram.com/reel/DgwkZnSsITO/ (elcomidista, vuelven los huevos rellenos: dos versiones en bares)
+- https://www.instagram.com/reel/Dgyg2voDeNh/ (soyrafacarbajal, compuestos bioactivos de la cáscara de nuez pecana con un hongo)
