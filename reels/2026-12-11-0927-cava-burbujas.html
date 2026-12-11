@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wallR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2230"/><stop offset="1" stop-color="#5C3442"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE3EA"/></linearGradient>
+  <linearGradient id="cavaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9A0"/><stop offset="1" stop-color="#E9B949"/></linearGradient>
+  <linearGradient id="flatG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2DE9C"/><stop offset="1" stop-color="#CFA650"/></linearGradient>
+  <linearGradient id="glassG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset=".3" stop-color="#FFFFFF" stop-opacity=".12"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".35"/></linearGradient>
+  <linearGradient id="bottleG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E4A2C"/><stop offset=".45" stop-color="#3C7A4E"/><stop offset="1" stop-color="#143520"/></linearGradient>
+  <linearGradient id="foilG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9A13A"/><stop offset=".5" stop-color="#F6DB7A"/><stop offset="1" stop-color="#A9822A"/></linearGradient>
+  <linearGradient id="stomG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7A9A8"/><stop offset="1" stop-color="#D9686E"/></linearGradient>
+  <linearGradient id="vesG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B3202B"/><stop offset=".5" stop-color="#E2483D"/><stop offset="1" stop-color="#B3202B"/></linearGradient>
+  <radialGradient id="bokehG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD37A" stop-opacity=".8"/><stop offset="1" stop-color="#FFD37A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient>
+  <radialGradient id="spark" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#FFE38A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC23D" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".25"/></filter>
+  <!-- copa de cava (origen en la base del pie) -->
+  <clipPath id="bowlClip"><path d="M-42 -300 L42 -300 L36 -150 Q30 -112 0 -108 Q-30 -112 -36 -150Z"/></clipPath>
+  <g id="fluteBody">
+    <ellipse cx="0" cy="0" rx="46" ry="10" fill="#FFFFFF" opacity=".55" stroke="#C9D8E6" stroke-width="3"/>
+    <path d="M-4 -106 L-4 -6 M4 -106 L4 -6" stroke="#E8F1F8" stroke-width="5" opacity=".8"/>
+  </g>
+  <g id="fluteRim"><path d="M-46 -310 L46 -310 L40 -150 Q33 -104 0 -100 Q-33 -104 -40 -150Z" fill="url(#glassG)" stroke="#E8F1F8" stroke-width="5" stroke-linejoin="round"/><path d="M-30 -290 L-26 -160" stroke="#FFFFFF" stroke-width="6" opacity=".7" stroke-linecap="round"/></g>
+  <!-- iconos chuleta -->
+  <g id="icoBub"><circle r="34" fill="#E9B949"/><circle cx="-8" cy="8" r="9" fill="none" stroke="#FFFFFF" stroke-width="4"/><circle cx="10" cy="-4" r="6" fill="none" stroke="#FFFFFF" stroke-width="4"/><circle cx="-4" cy="-14" r="4" fill="none" stroke="#FFFFFF" stroke-width="3.5"/><circle cx="12" cy="14" r="3.5" fill="#FFFFFF"/></g>
+  <g id="icoClock"><circle r="34" fill="#E2483D"/><circle r="19" fill="none" stroke="#FFFFFF" stroke-width="4.5"/><path d="M0 -10 V0 L8 6" stroke="#FFFFFF" stroke-width="4.5" fill="none" stroke-linecap="round"/><rect x="-5" y="-29" width="10" height="7" rx="2" fill="#FFFFFF"/></g>
+  <g id="icoCount"><circle r="34" fill="#3A86FF"/><path d="M-12 -18 L12 -18 L9 2 Q7 10 0 10 Q-7 10 -9 2Z" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/><path d="M0 10 V20 M-9 20 H9" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/><path d="M-10 -9 H10" stroke="#FFFFFF" stroke-width="3"/></g>
+  <g id="icoCar"><circle r="34" fill="#2A9D8F"/><path d="M-20 6 L-15 -8 Q-13 -13 -7 -13 H7 Q13 -13 15 -8 L20 6 V14 H-20Z" fill="#FFFFFF"/><circle cx="-11" cy="15" r="5" fill="#2A9D8F" stroke="#FFFFFF" stroke-width="3"/><circle cx="11" cy="15" r="5" fill="#2A9D8F" stroke="#FFFFFF" stroke-width="3"/><rect x="-10" y="-9" width="20" height="8" rx="2" fill="#2A9D8F"/></g>
+  <g id="pIco"><circle cy="-30" r="15" fill="#9FB7D6"/><path d="M-20 18 Q-20 -10 0 -10 Q20 -10 20 18Z" fill="#9FB7D6"/></g>
+  <g id="pIcoY"><circle cy="-30" r="15" fill="#FFC23D"/><path d="M-20 18 Q-20 -10 0 -10 Q20 -10 20 18Z" fill="#FFC23D"/></g>
+</defs>
+
+<!-- ===== escena 0: cena de empresa, brindis ===== -->
+<g id="world">
+  <rect y="-300" width="1080" height="1480" fill="url(#wallR)"/>
+  <g id="bokeh"></g>
+  <!-- ventana con la ciudad de noche -->
+  <g filter="url(#drop)">
+    <rect x="640" y="580" width="340" height="300" rx="16" fill="#FFFFFF" opacity=".9"/>
+    <rect x="656" y="596" width="308" height="268" rx="8" fill="#1A2440"/>
+    <g fill="#2E3B5E"><rect x="670" y="720" width="50" height="144"/><rect x="730" y="680" width="60" height="184"/><rect x="800" y="740" width="44" height="124"/><rect x="852" y="700" width="70" height="164"/><rect x="928" y="760" width="36" height="104"/></g>
+    <g id="winLights"></g>
+    <rect x="806" y="596" width="8" height="268" fill="#FFFFFF" opacity=".9"/>
+  </g>
+  <!-- guirnalda -->
+  <path d="M0 170 Q270 250 540 175 T1080 170" stroke="#2F6B3A" stroke-width="14" fill="none"/>
+  <g id="lights"></g>
+  <!-- cartel -->
+  <g transform="translate(250 640) rotate(-3)">
+    <rect x="-170" y="-60" width="340" height="120" rx="14" fill="#FFF6E5" stroke="#E9A23B" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="-12" text-anchor="middle" font-size="26" fill="#C77C12" letter-spacing="3">CENA DE</text>
+    <text class="blk" x="0" y="34" text-anchor="middle" font-size="42" fill="#E2483D">EMPRESA</text>
+  </g>
+  <!-- persona -->
+  <g id="person" transform="translate(500 890)">
+    <path d="M-130 300 Q-130 120 0 110 Q130 120 130 300Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <path d="M-30 112 L0 150 L30 112" fill="none" stroke="#1F2F55" stroke-width="5"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <!-- corona de papel -->
+      <path d="M-58 -62 L-46 -112 L-22 -78 L0 -122 L22 -78 L46 -112 L58 -62Z" fill="#FFC23D" stroke="#C77C12" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="-76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <circle id="eyeL" cx="-26" cy="16" r="9" fill="#22160F"/><circle id="eyeR" cx="26" cy="16" r="9" fill="#22160F"/>
+      <circle cx="-23" cy="13" r="3" fill="#FFFFFF"/><circle cx="29" cy="13" r="3" fill="#FFFFFF"/>
+      <path d="M-40 -8 q12 -8 24 -2 M16 -10 q12 -6 24 2" stroke="#22160F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse id="blushL" cx="-38" cy="44" rx="16" ry="9" fill="#F0626A" opacity=".55"/><ellipse id="blushR" cx="40" cy="44" rx="16" ry="9" fill="#F0626A" opacity=".55"/>
+      <path d="M-24 48 Q0 74 24 48 Q0 60 -24 48Z" fill="#7A2B1F" stroke="#7A2B1F" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <!-- brazo levantando la copa -->
+    <path d="M100 180 Q200 160 210 40" stroke="#3561C4" stroke-width="46" fill="none" stroke-linecap="round"/>
+    <g id="toastFlute" transform="translate(212 60)">
+      <g transform="scale(.9)">
+        <g clip-path="url(#bowlClip)"><rect id="tfLiq" x="-50" y="-260" width="100" height="170" fill="url(#cavaG)"/><g id="tfBub"></g></g>
+        <use href="#fluteRim"/><use href="#fluteBody"/>
+      </g>
+      <circle cx="0" cy="-30" r="24" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+    </g>
+  </g>
+  <g id="airBub"></g>
+  <!-- mesa -->
+  <rect x="0" y="1150" width="1080" height="80" fill="url(#cloth)"/>
+  <path d="M0 1230 H1080 V1260 Q540 1290 0 1260Z" fill="#C9D2DB"/>
+  <!-- botella de cava -->
+  <ellipse cx="170" cy="1160" rx="80" ry="12" fill="#000" opacity=".25" filter="url(#soft)"/>
+  <g id="bottle0" transform="translate(170 1155)">
+    <path d="M-62 0 V-230 Q-62 -300 -22 -330 V-420 H22 V-330 Q62 -300 62 -230 V0Z" fill="url(#bottleG)" stroke="#0E2416" stroke-width="5"/>
+    <path d="M-24 -440 H24 V-330 Q0 -322 -24 -330Z" fill="url(#foilG)" stroke="#8A6A20" stroke-width="3"/>
+    <rect x="-56" y="-190" width="112" height="110" rx="10" fill="#FFF6E5"/>
+    <text class="blk" x="0" y="-122" text-anchor="middle" font-size="40" fill="#1B232B">CAVA</text>
+    <text class="mono" x="0" y="-95" text-anchor="middle" font-size="16" fill="#C77C12">BRUT</text>
+    <path d="M-40 -280 Q-44 -150 -40 -20" stroke="#FFFFFF" stroke-width="8" opacity=".25" stroke-linecap="round"/>
+  </g>
+  <!-- copa en la mesa -->
+  <g id="tableFlute" transform="translate(880 1160) scale(.75)">
+    <g clip-path="url(#bowlClip)"><rect x="-50" y="-250" width="100" height="160" fill="url(#cavaG)"/><g id="tbBub"></g></g>
+    <use href="#fluteRim"/><use href="#fluteBody"/>
+  </g>
+  <rect x="0" y="1260" width="1080" height="900" fill="#24161D"/>
+  <g id="bubble0">
+    <rect x="-210" y="-58" width="420" height="116" rx="40" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+    <path d="M60 50 L20 104 L100 50Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="30" y="40" width="80" height="14" fill="#FFFFFF"/>
+    <text x="0" y="17" text-anchor="middle" class="blk" font-size="52" fill="#1B232B">¡CHIN CHIN!</text>
+  </g>
+  <g id="tag0">
+    <rect x="-260" y="-38" width="520" height="76" rx="38" fill="#FFFFFF" stroke="#E9B949" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="12" text-anchor="middle" font-size="32" fill="#9A6A10" letter-spacing="2">¿Y LAS BURBUJAS?</text>
+  </g>
+</g>
+<rect id="vg" width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- ===== escena 1: ¿qué harías tú? ===== -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="qChip"><rect x="-260" y="-48" width="520" height="96" rx="48" fill="#FFC23D"/><text x="0" y="18" text-anchor="middle" class="blk" font-size="52" fill="#1B232B">¿QUÉ HARÍAS TÚ?</text></g>
+  <g id="sameTag"><rect x="-330" y="-40" width="660" height="80" rx="20" fill="#1B2733" stroke="#E9B949" stroke-width="4"/><text class="mono" x="0" y="12" text-anchor="middle" font-size="32" fill="#FFFFFF" letter-spacing="2">MISMO CAVA · MISMO ALCOHOL</text></g>
+  <!-- botella central que sirve -->
+  <g id="bottle1"><g transform="scale(.8)">
+    <path d="M-62 0 V-230 Q-62 -300 -22 -330 V-420 H22 V-330 Q62 -300 62 -230 V0Z" fill="url(#bottleG)" stroke="#0E2416" stroke-width="5"/>
+    <path d="M-24 -440 H24 V-330 Q0 -322 -24 -330Z" fill="url(#foilG)" stroke="#8A6A20" stroke-width="3"/>
+    <rect x="-56" y="-190" width="112" height="110" rx="10" fill="#FFF6E5"/>
+    <text class="blk" x="0" y="-122" text-anchor="middle" font-size="40" fill="#1B232B">CAVA</text>
+  </g></g>
+  <g id="fA" transform="translate(290 1180)"><g transform="scale(1.9)">
+    <g clip-path="url(#bowlClip)"><rect id="fALiq" x="-50" y="-250" width="100" height="160" fill="url(#cavaG)"/><g id="fABub"></g></g>
+    <use href="#fluteRim"/><use href="#fluteBody"/></g></g>
+  <g id="fB" transform="translate(790 1180)"><g transform="scale(1.9)">
+    <g clip-path="url(#bowlClip)"><rect id="fBLiq" x="-50" y="-250" width="100" height="160" fill="url(#flatG)"/></g>
+    <use href="#fluteRim"/><use href="#fluteBody"/></g></g>
+  <g id="optA"><rect x="-200" y="-56" width="400" height="112" rx="28" fill="#FFFFFF" stroke="#E9B949" stroke-width="6"/><circle cx="-140" r="34" fill="#E9B949"/><text x="-140" y="16" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">A</text><text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#1B232B">CON GAS</text></g>
+  <g id="optB"><rect x="-200" y="-56" width="400" height="112" rx="28" fill="#FFFFFF" stroke="#9AA6B2" stroke-width="6"/><circle cx="-140" r="34" fill="#6B7682"/><text x="-140" y="16" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">B</text><text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#1B232B">SIN GAS</text></g>
+  <g id="think">
+    <circle r="78" fill="#1B2733" stroke="#2B3743" stroke-width="14"/>
+    <path id="thinkArc" d="" stroke="#FFC23D" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <text id="thinkN" x="0" y="26" text-anchor="middle" class="blk" font-size="76" fill="#FFFFFF">3</text>
+    <text class="mono" x="0" y="130" text-anchor="middle" font-size="28" fill="#C9D2DB" letter-spacing="6">PIÉNSALO</text>
+  </g>
+</g>
+
+<!-- ===== escena 2: el estudio ===== -->
+<g id="g2">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="studyCard">
+    <rect x="-460" y="-210" width="920" height="420" rx="34" fill="#FFFFFF" filter="url(#drop)"/>
+    <rect x="-460" y="-210" width="920" height="90" rx="34" fill="#3A86FF"/><rect x="-460" y="-160" width="920" height="40" fill="#3A86FF"/>
+    <text x="0" y="-148" text-anchor="middle" class="blk" font-size="40" fill="#FFFFFF">UNIVERSIDAD DE SURREY · 2003</text>
+    <g id="ppl"></g>
+    <text id="cntP" x="0" y="170" text-anchor="middle" class="blk" font-size="44" fill="#1B232B">0 PERSONAS</text>
+  </g>
+  <g id="sA" transform="translate(300 1380)"><g transform="scale(1.45)">
+    <g clip-path="url(#bowlClip)"><rect x="-50" y="-250" width="100" height="160" fill="url(#cavaG)"/><g id="sABub"></g></g>
+    <use href="#fluteRim"/><use href="#fluteBody"/></g></g>
+  <g id="sB" transform="translate(780 1380)"><g transform="scale(1.45)">
+    <g clip-path="url(#bowlClip)"><rect x="-50" y="-250" width="100" height="160" fill="url(#flatG)"/><g id="sBBub"></g></g>
+    <use href="#fluteRim"/><use href="#fluteBody"/></g></g>
+  <g id="escBub"></g>
+  <g id="labA"><rect x="-170" y="-36" width="340" height="72" rx="36" fill="#E9B949"/><text x="0" y="14" text-anchor="middle" class="blk" font-size="38" fill="#1B232B">CAVA NORMAL</text></g>
+  <g id="labB"><rect x="-190" y="-36" width="380" height="72" rx="36" fill="#9AA6B2"/><text x="0" y="14" text-anchor="middle" class="blk" font-size="38" fill="#1B232B">SIN BURBUJAS</text></g>
+  <g id="doseTag"><rect x="-300" y="-36" width="600" height="72" rx="20" fill="#1B2733" stroke="#3A86FF" stroke-width="4"/><text class="mono" x="0" y="11" text-anchor="middle" font-size="28" fill="#FFFFFF">MISMA DOSIS DE ALCOHOL</text></g>
+</g>
+
+<!-- ===== escena 3: resultado ===== -->
+<g id="g3">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="ansChip"><rect x="-250" y="-46" width="500" height="92" rx="46" fill="#E9B949" stroke="#FFFFFF" stroke-width="5"/><text x="0" y="17" text-anchor="middle" class="blk" font-size="48" fill="#1B232B">RESPUESTA: A</text></g>
+  <g transform="translate(0 0)">
+    <rect x="70" y="400" width="940" height="600" rx="34" fill="#16212C" stroke="#2B3743" stroke-width="4"/>
+    <text class="mono" x="110" y="460" font-size="28" fill="#C9D2DB" letter-spacing="3">ALCOHOL EN SANGRE</text>
+    <text class="mono" x="970" y="460" text-anchor="end" font-size="20" fill="#6B7682">esquema</text>
+    <path d="M140 920 H960 M140 920 V500" stroke="#4A5663" stroke-width="5" fill="none"/>
+    <text class="mono" x="950" y="965" text-anchor="end" font-size="24" fill="#9AA6B2">TIEMPO →</text>
+    <path id="lineB" d="M140 920 C330 840 520 720 900 690" stroke="#9AA6B2" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <path id="lineA" d="M140 920 C260 720 420 580 900 600" stroke="#FFC23D" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <g id="tipA"><circle r="18" fill="#FFC23D"/></g><g id="tipB"><circle r="15" fill="#9AA6B2"/></g>
+    <g id="cLabA"><rect x="-140" y="-32" width="280" height="64" rx="32" fill="#FFC23D"/><text x="0" y="12" text-anchor="middle" class="blk" font-size="34" fill="#1B232B">A · CON GAS</text></g>
+    <g id="cLabB"><rect x="-140" y="-32" width="280" height="64" rx="32" fill="#9AA6B2"/><text x="0" y="12" text-anchor="middle" class="blk" font-size="34" fill="#1B232B">B · SIN GAS</text></g>
+  </g>
+  <!-- test de reflejos -->
+  <g id="react" transform="translate(540 1300)">
+    <rect x="-440" y="-200" width="880" height="400" rx="34" fill="#16212C" stroke="#2B3743" stroke-width="4"/>
+    <text class="mono" x="-250" y="-140" text-anchor="middle" font-size="28" fill="#C9D2DB" letter-spacing="3">TEST DE REFLEJOS</text>
+    <circle id="lamp" cx="-250" cy="20" r="80" fill="#2B3743" stroke="#4A5663" stroke-width="8"/>
+    <circle id="lampGlow" cx="-250" cy="20" r="140" fill="url(#bokehG)" opacity="0"/>
+    <g id="btn" transform="translate(30 70)"><ellipse rx="110" ry="34" fill="#7A1F1A"/><ellipse id="btnTop" cx="0" cy="-24" rx="100" ry="30" fill="#E2483D" stroke="#7A1F1A" stroke-width="5"/></g>
+    <g id="hand"><rect x="-26" y="-150" width="52" height="130" rx="26" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/><rect x="-46" y="-260" width="92" height="120" rx="34" fill="#3561C4"/></g>
+    <g id="watch" transform="translate(300 10)"><circle r="92" fill="#FFFFFF" stroke="#2D3A46" stroke-width="8"/><rect x="-14" y="-122" width="28" height="26" rx="6" fill="#2D3A46"/><path id="watchHand" d="M0 0 V-70" stroke="#E2483D" stroke-width="8" stroke-linecap="round"/><circle r="10" fill="#2D3A46"/></g>
+    <g id="slowTag"><rect x="-190" y="-40" width="380" height="80" rx="22" fill="#E2483D" stroke="#FFFFFF" stroke-width="5"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">MÁS LENTO</text></g>
+  </g>
+</g>
+
+<!-- ===== escena 4: por qué (estómago) ===== -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="#120E14"/>
+  <g id="hypTag"><rect x="-320" y="-56" width="640" height="112" rx="28" fill="#FFFFFF"/><text class="mono" x="0" y="-8" text-anchor="middle" font-size="28" fill="#4A5561" letter-spacing="2">HIPÓTESIS: EL GAS</text><text x="0" y="38" text-anchor="middle" class="blk" font-size="48" fill="#E2483D">ACELERA EL PASO</text></g>
+  <g id="body" transform="translate(0 0)">
+    <!-- esófago -->
+    <path d="M430 330 Q440 450 470 520" stroke="#E98A8C" stroke-width="56" fill="none" stroke-linecap="round"/>
+    <!-- estómago -->
+    <path id="stom" d="M470 500 Q560 470 640 520 Q760 600 730 760 Q700 900 560 930 Q480 945 450 900 Q430 860 470 840 Q560 820 600 760 Q630 690 560 640 Q490 600 470 560Z" fill="url(#stomG)" stroke="#9E3A44" stroke-width="7"/>
+    <clipPath id="stomClip"><path d="M470 500 Q560 470 640 520 Q760 600 730 760 Q700 900 560 930 Q480 945 450 900 Q430 860 470 840 Q560 820 600 760 Q630 690 560 640 Q490 600 470 560Z"/></clipPath>
+    <g clip-path="url(#stomClip)"><rect id="stomLiq" x="420" y="700" width="360" height="260" fill="url(#cavaG)" opacity=".9"/><g id="stomBub"></g></g>
+    <!-- intestino -->
+    <path d="M455 905 Q380 980 420 1060 Q470 1150 600 1120 Q720 1090 760 1170 Q790 1250 680 1290 Q560 1330 470 1290" stroke="#F2B49A" stroke-width="64" fill="none" stroke-linecap="round"/>
+    <path d="M455 905 Q380 980 420 1060 Q470 1150 600 1120 Q720 1090 760 1170 Q790 1250 680 1290 Q560 1330 470 1290" stroke="#D98C72" stroke-width="64" fill="none" stroke-linecap="round" opacity=".25"/>
+    <!-- vaso sanguíneo -->
+    <path d="M150 1420 Q540 1360 930 1420" stroke="url(#vesG)" stroke-width="70" fill="none" stroke-linecap="round"/>
+    <g id="mols"></g>
+    <g id="vesMols"></g>
+    <text class="mono" x="180" y="1530" font-size="26" fill="#F08E86" letter-spacing="3">SANGRE</text>
+    <text class="mono" x="800" y="610" font-size="26" fill="#F0B8B8" letter-spacing="3">ESTÓMAGO</text>
+    <text class="mono" x="800" y="1110" font-size="26" fill="#F2C4A8" letter-spacing="3">INTESTINO</text>
+  </g>
+  <g id="smallTag"><rect x="-390" y="-42" width="780" height="84" rx="22" fill="#FFC23D"/><text x="0" y="15" text-anchor="middle" class="blk" font-size="40" fill="#1B232B">ESTUDIO PEQUEÑO · 12 PERSONAS</text></g>
+  <!-- brindis -->
+  <g id="cheers">
+    <rect x="-420" y="-260" width="840" height="520" rx="40" fill="#1E1520" stroke="#3A2A34" stroke-width="4"/>
+    <g id="chL"><g transform="scale(1.1)"><g clip-path="url(#bowlClip)"><rect x="-50" y="-250" width="100" height="160" fill="url(#cavaG)"/></g><use href="#fluteRim"/><use href="#fluteBody"/></g></g>
+    <g id="chR"><g transform="scale(1.1)"><g clip-path="url(#bowlClip)"><rect x="-50" y="-250" width="100" height="160" fill="url(#cavaG)"/></g><use href="#fluteRim"/><use href="#fluteBody"/></g></g>
+    <circle id="sparkC" cx="0" cy="-250" r="70" fill="url(#spark)"/>
+  </g>
+  <g id="eyeTag"><rect x="-240" y="-46" width="480" height="92" rx="46" fill="#E2483D" stroke="#FFFFFF" stroke-width="5"/><text x="0" y="17" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">OJO AL BRINDAR</text></g>
+</g>
+
+<!-- ===== escena 5: chuleta ===== -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="930" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#FFC23D"/><rect x="60" y="400" width="960" height="50" fill="#FFC23D"/>
+    <text x="540" y="375" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">CAVA EN LA CENA</text>
+    <text class="mono" x="540" y="425" text-anchor="middle" font-size="30" fill="#7A2B12" letter-spacing="3">LO QUE DICE LA CIENCIA</text>
+    <g id="rules"></g>
+    <text class="mono" x="540" y="1190" text-anchor="middle" font-size="22" fill="#6B7682">Fuente: Ridout et al., Alcohol and Alcoholism 2003 (12 personas)</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1265" width="960" height="160" rx="30" fill="#3A86FF"/>
+    <g transform="translate(135 1345)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text x="580" y="1333" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">MÁNDASELO A TU COMPI</text>
+    <text x="580" y="1393" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">DE LA CENA DE EMPRESA</text>
+  </g>
+  <g id="ctaC">
+    <rect x="240" y="1465" width="600" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1540" text-anchor="middle" class="blk" font-size="60" fill="#1B232B">SÍGUEME</text>
+    <text class="mono" x="540" y="1640" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(935 101)"><rect x="-95" y="-26" width="190" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="4">CAVA</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0">Fuente: Ridout et al., Alcohol and Alcoholism 2003</text>
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 57; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function pop(id, t, t0, x, y, d = .4, s0 = 1) { const p = eb((t - t0) / d); $(id).setAttribute("opacity", clamp((t - t0) / .15)); $(id).setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p) * s0})`); }
+const fit = (e, w) => { if (e.getComputedTextLength() > w) { e.setAttribute("textLength", w); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+// burbujas dentro de una copa (coordenadas locales de la copa)
+const bubs = (n, parent) => { const a = []; for (let i = 0; i < n; i++) a.push({ x: (rnd() - .5) * 56, ph: rnd(), sp: .5 + rnd() * .7, el: mk("circle", { r: 2.5 + rnd() * 3.5, fill: "#FFFFFF", opacity: .85 }, $(parent)) }); return a; };
+const runBubs = (B, t, top = -250, bot = -112, k = 1) => B.forEach(b => { const ph = (t * b.sp * k + b.ph) % 1; const y = bot - ph * (bot - top); const w = 1 - (bot - y) / (bot - top) * .25; b.el.setAttribute("cx", b.x * w + Math.sin(t * 5 + b.ph * 9) * 2); b.el.setAttribute("cy", y); });
+
+// ---------- estáticos ----------
+const BOK = []; for (let i = 0; i < 16; i++) BOK.push({ x: rnd() * 1080, y: 260 + rnd() * 820, r: 30 + rnd() * 50, ph: rnd() * 6, el: mk("circle", { fill: "url(#bokehG)" }, $("bokeh")) });
+for (let i = 0; i < 22; i++) mk("rect", { x: 676 + rnd() * 270, y: 700 + rnd() * 150, width: 8, height: 10, fill: "#FFD37A", opacity: .5 + rnd() * .5 }, $("winLights"));
+const garY = x => { if (x <= 540) { const u = x / 540; return (1 - u) * (1 - u) * 170 + 2 * (1 - u) * u * 250 + u * u * 175; } const u = (x - 540) / 540; return (1 - u) * (1 - u) * 175 + 2 * (1 - u) * u * 100 + u * u * 170; };
+const LIGHTS = []; for (let i = 0; i < 14; i++) { const x = 30 + i * 76; LIGHTS.push(mk("circle", { cx: x, cy: garY(x) + 14, r: 11, fill: ["#E2483D", "#FFC23D", "#3A86FF", "#6CCB3E"][i % 4] }, $("lights"))); }
+const TF = bubs(14, "tfBub"), TB = bubs(8, "tbBub");
+const AIR = []; for (let i = 0; i < 12; i++) AIR.push({ x: 690 + (rnd() - .5) * 90, ph: rnd(), sp: .25 + rnd() * .3, el: mk("circle", { r: 6 + rnd() * 10, fill: "none", stroke: "#FFE9A0", "stroke-width": 3, opacity: .8 }, $("airBub")) });
+const FA = bubs(18, "fABub");
+const SA = bubs(14, "sABub"), SB = bubs(14, "sBBub");
+const ESC = []; for (let i = 0; i < 14; i++) ESC.push({ x: 780 + (rnd() - .5) * 110, ph: rnd(), el: mk("circle", { r: 5 + rnd() * 8, fill: "none", stroke: "#E8F1F8", "stroke-width": 3 }, $("escBub")) });
+const PPL = []; for (let i = 0; i < 12; i++) { const c = i % 6, r = Math.floor(i / 6); PPL.push(mk("use", { href: "#pIco", transform: `translate(${-300 + c * 120} ${-45 + r * 100}) scale(1.35)`, opacity: .2 }, $("ppl"))); }
+const STB = []; for (let i = 0; i < 16; i++) STB.push({ x: 470 + rnd() * 240, ph: rnd(), sp: .4 + rnd() * .5, el: mk("circle", { r: 4 + rnd() * 7, fill: "#FFFFFF", opacity: .8 }, $("stomBub")) });
+// moléculas de alcohol: recorren estómago → intestino → sangre
+const PATH = [[540, 760], [590, 860], [470, 905], [410, 990], [440, 1080], [560, 1125], [700, 1120], [770, 1200], [700, 1285], [600, 1330], [540, 1395]];
+const MOL = []; for (let i = 0; i < 12; i++) MOL.push({ ph: i / 12, el: mk("circle", { r: 13, fill: "#FF8A3D", stroke: "#FFFFFF", "stroke-width": 3 }, $("mols")) });
+const VM = []; for (let i = 0; i < 10; i++) VM.push({ ph: i / 10, el: mk("circle", { r: 11, fill: "#FF8A3D", stroke: "#FFFFFF", "stroke-width": 3 }, $("vesMols")) });
+const along = u => { u = clamp(u) * (PATH.length - 1); const i = Math.min(PATH.length - 2, Math.floor(u)), f = u - i; return [PATH[i][0] + (PATH[i + 1][0] - PATH[i][0]) * f, PATH[i][1] + (PATH[i + 1][1] - PATH[i][1]) * f]; };
+// chuleta
+const RULES = [["icoBub", "Con burbujas, te sube más", "mismo alcohol, más en sangre"], ["icoClock", "Reflejos más lentos", "lo midieron en el mismo estudio"], ["icoCount", "Cuenta las copas igual", "el cava no es «más suave»"], ["icoCar", "¿Conduces? Alcohol 0,0", "es lo que recomienda la DGT"]];
+RULES.forEach((r, i) => { const g = mk("g", { transform: `translate(0 ${545 + i * 168})` }, $("rules"));
+  if (i) mk("line", { x1: 110, y1: -84, x2: 970, y2: -84, stroke: "#E9E1D2", "stroke-width": 3 }, g);
+  mk("use", { href: "#" + r[0], transform: "translate(160 0) scale(1.35)" }, g);
+  const a = mk("text", { x: 240, y: -6, class: "blk", "font-size": 46, fill: "#1B232B" }, g); a.textContent = r[1]; fit(a, 740);
+  const b = mk("text", { class: "mono", x: 242, y: 44, "font-size": 30, fill: i === 3 ? "#1D7A6F" : "#4A5561" }, g); b.textContent = r[2]; fit(b, 730); });
+[...document.querySelectorAll("#sendStrip text")].forEach(e => fit(e, 800));
+
+// ---------- karaoke ----------
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+const KEEP = ["Surrey"];
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", class: "blk", "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); const raw = w[0].replace(/[.,]$/, ""); ts.textContent = (j ? " " : "") + (KEEP.includes(raw.replace(/[¿?]/g, "")) || raw === "Universidad" ? w[0] : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${(sceneAt(t) === 0 ? 1730 : 1660) + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// ---------- gancho ----------
+const HOOK = window.__HOOK || ["LAS *BURBUJAS*", "TE SUBEN MÁS"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+window.render = function (t) {
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start;
+  show("world", s === 0); show("vg", s === 0); for (let i = 1; i <= 5; i++) show("g" + i, s === i);
+  $("srcTxt").setAttribute("opacity", s >= 2 && s <= 4 ? 1 : 0);
+
+  if (s === 0) {
+    const zoom = 1 + .05 * clamp(t / 2.7);
+    $("world").setAttribute("transform", `translate(540 960) scale(${1.12 * zoom}) translate(-540 -700)`);
+    BOK.forEach(b => { b.el.setAttribute("cx", b.x + Math.sin(t * .6 + b.ph) * 14); b.el.setAttribute("cy", b.y); b.el.setAttribute("r", b.r * (.85 + .15 * Math.sin(t * 2 + b.ph))); });
+    LIGHTS.forEach((l, i) => l.setAttribute("opacity", .55 + .45 * Math.max(0, Math.sin(t * 5 + i * 1.3))));
+    const sw = Math.sin(t * 4);
+    $("head").setAttribute("transform", `rotate(${Math.sin(t * 2.2) * 5} 0 10)`);
+    $("toastFlute").setAttribute("transform", `translate(${212 + sw * 6} ${60 - Math.abs(sw) * 10}) rotate(${sw * 7})`);
+    $("blushL").setAttribute("opacity", .45 + .25 * clamp(t / 2.5)); $("blushR").setAttribute("opacity", .45 + .25 * clamp(t / 2.5));
+    runBubs(TF, t, -255, -112, 1.4); runBubs(TB, t, -245, -112, 1.1);
+    AIR.forEach((a, i) => { const ph = (t * a.sp + a.ph) % 1; a.el.setAttribute("cx", a.x + Math.sin(t * 3 + i) * 18 - ph * 120); a.el.setAttribute("cy", 640 - ph * 380); a.el.setAttribute("opacity", .9 * (1 - ph)); });
+    pop("bubble0", t, -1, 300, 830, .35, 1 + .03 * Math.sin(t * 6));
+    pop("tag0", t, -1, 540, 1228, .35, 1.08 + .03 * Math.sin(t * 5));
+  }
+  if (s === 1) {
+    pop("qChip", t, L[1].start, 540, 290, .35, 1 + .02 * Math.sin(t * 6));
+    pop("sameTag", t, W(1, 3) - .1, 540, 420, .35);
+    // la botella sirve en las dos copas
+    const pour = clamp((t - L[1].start) / 2.2);
+    const bx = 540, by = 640; show("bottle1", false);
+    $("bottle1").setAttribute("transform", `translate(${bx + Math.sin(pour * Math.PI * 2) * 160} ${by}) rotate(${110 + Math.sin(t * 6) * 3})`);
+    $("bottle1").setAttribute("opacity", 1 - clamp((t - L[1].start - 2.2) / .3));
+    $("fALiq").setAttribute("y", -112 - 138 * eo(clamp((t - L[1].start - .2) / 1.2)));
+    $("fBLiq").setAttribute("y", -112 - 138 * eo(clamp((t - L[1].start - .9) / 1.2)));
+    runBubs(FA, t, -250, -112, 1.5);
+    $("fA").setAttribute("transform", `translate(290 ${1180 + Math.sin(t * 2.5) * 6})`);
+    $("fB").setAttribute("transform", `translate(790 ${1180 + Math.sin(t * 2.5 + 1) * 6})`);
+    pop("optA", t, W(1, 7) - .05, 290, 1300, .35, t > W(1, 12) ? 1 + .04 * Math.sin(t * 9) : 1);
+    pop("optB", t, W(1, 9), 790, 1300, .35, t > W(1, 12) ? 1 + .04 * Math.sin(t * 9 + 1.5) : 1);
+    const tt = t - W(1, 12) + .1;
+    if (tt > 0) { const rem = L[2].start - W(1, 12) + .1; const u = clamp(tt / rem);
+      $("think").setAttribute("opacity", clamp(tt / .15)); $("think").setAttribute("transform", `translate(540 1500) scale(${eb(tt / .3)})`);
+      const a = -Math.PI / 2 + u * Math.PI * 2 * .999, r = 78; $("thinkArc").setAttribute("d", `M0 -${r} A${r} ${r} 0 ${u > .5 ? 1 : 0} 1 ${Math.cos(a) * r} ${Math.sin(a) * r}`);
+      $("thinkN").textContent = Math.max(1, 3 - Math.floor(u * 3)); }
+    else $("think").setAttribute("opacity", 0);
+  }
+  if (s === 2) {
+    pop("studyCard", t, L[2].start, 540, 560, .4);
+    const n = Math.round(12 * clamp((t - W(2, 7)) / .8));
+    PPL.forEach((p, i) => { p.setAttribute("href", i < n ? "#pIcoY" : "#pIco"); p.setAttribute("opacity", i < n ? 1 : .2); });
+    $("cntP").textContent = n + " PERSONAS";
+    pop("sA", t, W(2, 9) - .1, 300, 1380, .35); pop("sB", t, W(2, 12) - .1, 780, 1380, .35);
+    runBubs(SA, t, -250, -112, 1.5);
+    // al cava B le quitan las burbujas
+    const dg = clamp((t - W(2, 15) + .1) / .7);
+    SB.forEach(b => { b.el.setAttribute("opacity", .85 * (1 - dg)); }); runBubs(SB, t, -250, -112, 1.5);
+    ESC.forEach((e, i) => { const ph = (t * .9 + e.ph) % 1; const on = dg > 0 && dg < 1 || (t > W(2, 15) && t < W(2, 15) + 1.2); e.el.setAttribute("cx", e.x + Math.sin(t * 4 + i) * 10); e.el.setAttribute("cy", 950 - ph * 60); e.el.setAttribute("opacity", on ? .9 * (1 - ph) : 0); });
+    pop("labA", t, W(2, 10) - .05, 300, 1500, .35); pop("labB", t, W(2, 15) - .05, 780, 1500, .35);
+    pop("doseTag", t, W(2, 12), 540, 845, .35);
+  }
+  if (s === 3) {
+    pop("ansChip", t, L[3].start, 540, 300, .35, 1 + .03 * Math.sin(t * 7));
+    const dp = clamp((t - L[3].start - .1) / (W(3, 6) - L[3].start + .1));
+    ["lineA", "lineB"].forEach((id, k) => { const e = $(id), len = e.getTotalLength(); e.setAttribute("stroke-dasharray", len); e.setAttribute("stroke-dashoffset", len * (1 - dp));
+      const pt = e.getPointAtLength(len * Math.max(.001, dp)); $(k ? "tipB" : "tipA").setAttribute("transform", `translate(${pt.x} ${pt.y})`); });
+    pop("cLabA", t, W(3, 3), 760, 530, .35); pop("cLabB", t, W(3, 3) + .2, 760, 780, .35);
+    const rOn = t >= W(3, 7) - .2;
+    $("react").setAttribute("opacity", rOn ? clamp((t - W(3, 7) + .2) / .2) : 0);
+    const lampOn = t > W(3, 8);
+    $("lamp").setAttribute("fill", lampOn ? "#6CCB3E" : "#2B3743"); $("lampGlow").setAttribute("opacity", lampOn ? .8 + .2 * Math.sin(t * 12) : 0);
+    const press = eo((t - W(3, 9) - .25) / .2);
+    $("hand").setAttribute("transform", `translate(30 ${20 + press * 26})`);
+    $("btnTop").setAttribute("cy", -24 + press * 12);
+    const wt = clamp((t - W(3, 8)) / 1.2);
+    $("watchHand").setAttribute("transform", `rotate(${wt * 300})`);
+    pop("slowTag", t, W(3, 10), 250, 140, .35, 1 + .04 * Math.sin(t * 9));
+    if (t < W(3, 10)) $("slowTag").setAttribute("opacity", 0);
+  }
+  if (s === 4) {
+    pop("hypTag", t, L[4].start + .05, 540, 290, .35); if (t > W(4, 10) - .2) $("hypTag").setAttribute("opacity", 0);
+    const mp = t - L[4].start;
+    $("stomLiq").setAttribute("y", 700 + Math.sin(t * 3) * 10);
+    STB.forEach(b => { const ph = (t * b.sp + b.ph) % 1; b.el.setAttribute("cx", b.x + Math.sin(t * 4 + b.ph * 9) * 6); b.el.setAttribute("cy", 920 - ph * 210); });
+    const fast = W(4, 4) <= t ? 1.6 : 1;
+    MOL.forEach(m => { const u = (mp * .32 * fast + m.ph) % 1; const [x, y] = along(u); m.el.setAttribute("cx", x + Math.sin(t * 6 + m.ph * 20) * 4); m.el.setAttribute("cy", y); m.el.setAttribute("opacity", clamp(mp / .3) * (u > .95 ? (1 - u) / .05 : 1)); });
+    VM.forEach(m => { const u = (t * .25 + m.ph) % 1; const x = 150 + u * 780, y = 1420 - Math.sin(u * Math.PI) * 50; m.el.setAttribute("cx", x); m.el.setAttribute("cy", y); m.el.setAttribute("opacity", clamp((mp - .8) / .4)); });
+    const bodyOut = eo((t - W(4, 10) + .2) / .4);
+    $("body").setAttribute("transform", `translate(540 ${1000 - bodyOut * 250}) scale(${.9 - .2 * bodyOut}) translate(-540 -900)`);
+    $("body").setAttribute("opacity", 1 - .85 * bodyOut);
+    pop("smallTag", t, W(4, 7) - .05, 540, 410, .35);
+    const cOn = t >= W(4, 10) - .2;
+    $("cheers").setAttribute("opacity", cOn ? clamp((t - W(4, 10) + .2) / .25) : 0);
+    $("cheers").setAttribute("transform", `translate(540 1170) scale(.8)`);
+    const ck = eo((t - W(4, 11)) / .35), bounce = t > W(4, 11) + .35 ? Math.sin((t - W(4, 11) - .35) * 14) * 6 * Math.exp(-(t - W(4, 11) - .35) * 3) : 0;
+    $("chL").setAttribute("transform", `translate(${-200 + 150 * ck - bounce} 200) rotate(${25 * ck})`);
+    $("chR").setAttribute("transform", `translate(${200 - 150 * ck + bounce} 200) rotate(${-25 * ck})`);
+    $("sparkC").setAttribute("opacity", t > W(4, 11) + .3 ? .9 * Math.exp(-(t - W(4, 11) - .3) * 2) + .2 : 0);
+    $("sparkC").setAttribute("r", 60 + 30 * Math.sin(t * 10));
+    pop("eyeTag", t, W(4, 11), 540, 880, .35, 1 + .03 * Math.sin(t * 8));
+    if (t < W(4, 11)) $("eyeTag").setAttribute("opacity", 0);
+  }
+  if (s === 5) {
+    const p = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p) * 120})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .3));
+    $("sendStrip").setAttribute("opacity", clamp((t - L[5].start - .2) / .3));
+    $("ctaC").setAttribute("opacity", clamp((t - W(5, 9) + .1) / .3));
+  }
+  const cut = (s > 0 && lt < .12);
+  $("flash").setAttribute("opacity", (cut && s !== 5 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  if (s === 5) $("cap").innerHTML = ""; else caption(t);
+};
+</script>
+</body></html>
