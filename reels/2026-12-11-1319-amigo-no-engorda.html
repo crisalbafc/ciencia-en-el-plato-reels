@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FB2E5"/><stop offset="1" stop-color="#D7ECFA"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="shirtG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3CC0AE"/><stop offset="1" stop-color="#1D7A6F"/></linearGradient>
+  <linearGradient id="bunG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5B95A"/><stop offset="1" stop-color="#D68A2E"/></linearGradient>
+  <linearGradient id="barO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC24A"/><stop offset="1" stop-color="#F28A12"/></linearGradient>
+  <linearGradient id="barG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AEB8C4"/><stop offset="1" stop-color="#6E7885"/></linearGradient>
+  <linearGradient id="fatG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#F2B233"/></linearGradient>
+  <linearGradient id="flameG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E2483D"/><stop offset=".6" stop-color="#F7931E"/><stop offset="1" stop-color="#FFD25A"/></linearGradient>
+  <radialGradient id="glowY" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFC23D" stop-opacity=".55"/><stop offset="1" stop-color="#FFC23D" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <!-- hamburguesa -->
+  <g id="burger">
+    <path d="M-70 -10 Q-70 -62 0 -64 Q70 -62 70 -10Z" fill="url(#bunG)" stroke="#8E5A1C" stroke-width="5"/>
+    <g fill="#FFF3D6"><ellipse cx="-30" cy="-40" rx="5" ry="3"/><ellipse cx="0" cy="-50" rx="5" ry="3"/><ellipse cx="28" cy="-38" rx="5" ry="3"/><ellipse cx="-8" cy="-28" rx="5" ry="3"/></g>
+    <path d="M-76 -8 Q-60 6 -44 -6 Q-28 8 -12 -6 Q4 8 20 -6 Q36 8 52 -6 Q66 6 76 -8 L76 2 H-76Z" fill="#6CC04A" stroke="#3E7F2A" stroke-width="4"/>
+    <path d="M-74 2 L74 2 L66 12 L-66 12Z" fill="#F7C531"/>
+    <rect x="-72" y="10" width="144" height="22" rx="10" fill="#6B3A1E" stroke="#3F1F0E" stroke-width="4"/>
+    <path d="M-70 32 H70 Q70 52 0 54 Q-70 52 -70 32Z" fill="url(#bunG)" stroke="#8E5A1C" stroke-width="5"/>
+  </g>
+  <g id="pizza"><path d="M0 -60 L44 40 Q0 56 -44 40Z" fill="#F7C531" stroke="#B9831A" stroke-width="5" stroke-linejoin="round"/><path d="M-44 40 Q0 58 44 40 L48 50 Q0 70 -48 50Z" fill="#D68A2E" stroke="#8E5A1C" stroke-width="4"/><circle cx="-6" cy="0" r="9" fill="#E2483D"/><circle cx="14" cy="24" r="9" fill="#E2483D"/><circle cx="-16" cy="30" r="8" fill="#E2483D"/></g>
+  <g id="donut"><circle r="40" fill="#D68A2E" stroke="#8E5A1C" stroke-width="5"/><path d="M-36 -6 Q-30 -36 0 -38 Q32 -36 37 -4 Q30 10 16 4 Q0 12 -14 4 Q-30 12 -36 -6Z" fill="#F28AB2"/><circle r="13" fill="#0E1620" stroke="#8E5A1C" stroke-width="4"/><g stroke-width="4" stroke-linecap="round"><path d="M-20 -22 l6 -3" stroke="#FFFFFF"/><path d="M10 -28 l6 2" stroke="#FFC23D"/><path d="M22 -12 l3 5" stroke="#3A86FF"/></g></g>
+  <g id="pp"><circle cy="-22" r="11" fill="#9FB7D6"/><path d="M-15 12 Q-15 -8 0 -8 Q15 -8 15 12Z" fill="#9FB7D6"/></g>
+  <g id="flame"><path d="M0 -40 Q26 -12 20 12 Q16 34 0 36 Q-16 34 -20 12 Q-24 -8 -6 -24 Q-4 -8 6 -6 Q8 -20 0 -40Z" fill="url(#flameG)" stroke="#B5331F" stroke-width="3"/><path d="M0 4 Q10 14 6 26 Q0 32 -6 26 Q-10 14 0 4Z" fill="#FFF1B8"/></g>
+  <g id="chair"><rect x="-26" y="-60" width="12" height="62" rx="5" fill="#8E6239"/><rect x="-26" y="-4" width="56" height="12" rx="5" fill="#B98756"/><path d="M-22 8 V40 M24 8 V40" stroke="#8E6239" stroke-width="8" stroke-linecap="round"/></g>
+  <g id="icoWalk"><circle r="34" fill="#2A9D8F"/><circle cx="3" cy="-18" r="6" fill="#FFFFFF"/><path d="M1 -9 L-2 6 L8 18 M-2 6 L-10 18 M0 -4 L-10 2 M0 -4 L10 0" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="icoTen"><circle r="34" fill="#F7931E"/><text y="11" text-anchor="middle" class="blk" font-size="30" fill="#FFFFFF">×10</text></g>
+  <g id="icoChair"><circle r="34" fill="#E2483D"/><g transform="translate(-2 4) scale(.5)"><rect x="-26" y="-60" width="12" height="62" rx="5" fill="#FFFFFF"/><rect x="-26" y="-4" width="56" height="12" rx="5" fill="#FFFFFF"/><path d="M-22 8 V40 M24 8 V40" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/></g></g>
+  <g id="icoDna"><circle r="34" fill="#3A86FF"/><path d="M-10 -22 Q14 -8 -10 6 Q14 20 -10 24 M10 -22 Q-14 -8 10 6 Q-14 20 10 24" stroke="#FFFFFF" stroke-width="4" fill="none"/><path d="M-6 -14 H6 M-6 0 H6 M-6 14 H6" stroke="#FFFFFF" stroke-width="3"/></g>
+</defs>
+
+<!-- ===== escena 0: cocina, el amigo que come de todo ===== -->
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <g filter="url(#drop)">
+    <rect x="360" y="560" width="360" height="300" rx="18" fill="#FFFFFF"/>
+    <rect x="376" y="576" width="328" height="268" rx="10" fill="url(#sky)"/>
+    <circle id="sun" cx="640" cy="640" r="34" fill="#FFE27A"/>
+    <path d="M376 800 Q470 760 540 786 T704 770 V844 H376Z" fill="#7FB07A"/>
+    <rect x="534" y="576" width="10" height="268" fill="#FFFFFF"/>
+  </g>
+  <rect x="0" y="880" width="1080" height="300" fill="url(#tiles)"/>
+  <rect x="0" y="880" width="1080" height="300" fill="url(#wall)" opacity=".25"/>
+
+  <!-- yo (camiseta azul) con ensalada, mirando con envidia -->
+  <g id="me" transform="translate(230 905)">
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="meHead">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <g id="meEyes"><circle cx="-14" cy="22" r="9" fill="#22160F"/><circle cx="38" cy="22" r="9" fill="#22160F"/></g>
+      <path d="M-30 -6 q14 -8 26 0 M24 -12 q14 -6 28 4" stroke="#22160F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M0 58 q14 -8 28 2" stroke="#7A4A33" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="meArm">
+      <path d="M70 170 Q140 160 160 120" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+      <circle cx="160" cy="116" r="22" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+    </g>
+    <text id="meQ" x="-60" y="-110" class="blk" font-size="90" fill="#3A86FF">?</text>
+  </g>
+
+  <!-- el amigo (camiseta verde) comiendo hamburguesa, inquieto -->
+  <g id="fr" transform="translate(790 880)">
+    <g id="frBody">
+      <path d="M-96 300 Q-96 130 0 120 Q96 130 96 300Z" fill="url(#shirtG)" stroke="#124B44" stroke-width="5"/>
+      <rect x="-20" y="78" width="40" height="52" rx="16" fill="url(#skin)"/>
+      <g id="frHead">
+        <circle cx="0" cy="10" r="74" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+        <g fill="#C26A2E" stroke="#7A3A12" stroke-width="4"><circle cx="-56" cy="-34" r="22"/><circle cx="-26" cy="-58" r="24"/><circle cx="10" cy="-64" r="24"/><circle cx="44" cy="-50" r="22"/><circle cx="64" cy="-20" r="18"/></g>
+        <circle cx="-72" cy="16" r="15" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+        <path d="M-40 14 q10 -10 20 0 M12 14 q10 -10 20 0" stroke="#22160F" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <ellipse cx="-38" cy="40" rx="13" ry="7" fill="#F08E86" opacity=".6"/><ellipse cx="34" cy="40" rx="13" ry="7" fill="#F08E86" opacity=".6"/>
+        <ellipse id="frMouth" cx="-4" cy="50" rx="20" ry="14" fill="#7A2B12" stroke="#4A1A0A" stroke-width="3"/>
+      </g>
+      <g id="frArm">
+        <path d="M-60 180 Q-150 170 -150 90" stroke="#1D7A6F" stroke-width="40" fill="none" stroke-linecap="round"/>
+        <g id="frBurger" transform="translate(-150 40) scale(.95)"><use href="#burger"/></g>
+        <circle cx="-150" cy="88" r="21" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      </g>
+      <!-- mano que tamborilea -->
+      <g id="frHand2">
+        <path d="M70 180 Q120 220 130 270" stroke="#1D7A6F" stroke-width="40" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g id="fidget"><path d="M150 230 q14 -10 0 -20 M170 236 q20 -14 0 -30" stroke="#2D3A46" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  </g>
+  <g id="crumbs"></g>
+
+  <!-- comida en la encimera -->
+  <ellipse cx="770" cy="1180" rx="260" ry="18" fill="#000" opacity=".25" filter="url(#soft)"/>
+  <g transform="translate(640 1135)"><rect x="-110" y="-16" width="220" height="30" rx="6" fill="#F5E9D4" stroke="#B98756" stroke-width="4"/><g id="pz" transform="translate(-20 -40) rotate(-80) scale(.8)"><use href="#pizza"/></g></g>
+  <g id="fries" transform="translate(910 1110)"><g id="friesSticks"></g><path d="M-46 -20 L46 -20 L36 60 L-36 60Z" fill="#E2483D" stroke="#8E241C" stroke-width="5"/><text y="30" text-anchor="middle" class="blk" font-size="26" fill="#FFFFFF">XL</text></g>
+  <g id="dn" transform="translate(500 1132)"><use href="#donut"/></g>
+  <!-- mi ensaladita -->
+  <g transform="translate(250 1130)"><path d="M-80 -16 Q-74 34 0 38 Q74 34 80 -16Z" fill="#E9F2F8" stroke="#2D3A46" stroke-width="5"/><g fill="#6CC04A" stroke="#3E7F2A" stroke-width="3"><ellipse cx="-30" cy="-22" rx="22" ry="12"/><ellipse cx="10" cy="-28" rx="24" ry="12"/><ellipse cx="40" cy="-18" rx="18" ry="10"/></g><circle cx="-6" cy="-24" r="8" fill="#E2483D"/></g>
+
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <rect x="470" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/><rect x="596" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/>
+  <g id="bubble0">
+    <rect x="-250" y="-58" width="500" height="116" rx="40" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+    <path d="M60 50 L90 104 L110 50Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="54" y="40" width="64" height="14" fill="#FFFFFF"/>
+    <text x="0" y="17" text-anchor="middle" class="blk" font-size="50" fill="#1B232B">¡COMO DE TODO!</text>
+  </g>
+  <g id="tag0">
+    <rect x="-250" y="-38" width="500" height="76" rx="38" fill="#FFFFFF" stroke="#E9A23B" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="12" text-anchor="middle" font-size="34" fill="#C77C12" letter-spacing="2">¿Y NO ENGORDA?</text>
+  </g>
+</g>
+<rect id="vg" width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- ===== escena 1: el experimento ===== -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="card1">
+    <rect x="-420" y="-80" width="840" height="160" rx="28" fill="#FFFFFF" filter="url(#drop)"/>
+    <rect x="-400" y="-60" width="250" height="120" rx="18" fill="#B5331F"/>
+    <text x="-275" y="-8" text-anchor="middle" class="blk" font-size="38" fill="#FFFFFF">SCIENCE</text>
+    <text x="-275" y="36" text-anchor="middle" class="blk" font-size="38" fill="#FFFFFF">1999</text>
+    <text class="mono" x="-120" y="-10" font-size="29" fill="#1B232B">Levine et al.</text>
+    <text class="mono" x="-120" y="32" font-size="29" fill="#1B232B">Clínica Mayo · EE. UU.</text>
+  </g>
+  <g id="ppl16"></g>
+  <g id="foods1"></g>
+  <g id="kcal1">
+    <rect x="-330" y="-62" width="660" height="124" rx="62" fill="#F7931E" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="0" y="22" text-anchor="middle" class="blk" font-size="64" fill="#1B232B">+1.000 kcal / DÍA</text>
+  </g>
+  <g id="weeks">
+    <text class="mono" x="0" y="-70" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="4">SEMANAS</text>
+    <g id="weekBoxes"></g>
+  </g>
+</g>
+
+<!-- ===== escena 2: misma comida, ×10 de grasa ===== -->
+<g id="g2">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <text x="540" y="270" text-anchor="middle" class="blk" font-size="60" fill="#FFFFFF">MISMAS CALORÍAS DE MÁS</text>
+  <line x1="540" y1="330" x2="540" y2="1500" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="14 14" opacity=".4"/>
+  <g id="vs2" transform="translate(540 360)"><circle r="48" fill="#E2483D" stroke="#FFFFFF" stroke-width="6"/><text y="16" text-anchor="middle" class="blk" font-size="40" fill="#FFFFFF">VS</text></g>
+  <g id="colL">
+    <rect x="40" y="420" width="470" height="1080" rx="34" fill="#16222E" stroke="#2A9D8F" stroke-width="6"/>
+    <rect x="40" y="420" width="470" height="100" rx="34" fill="#2A9D8F"/><rect x="40" y="480" width="470" height="40" fill="#2A9D8F"/>
+    <text x="275" y="490" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF">PERSONA A</text>
+    <g id="sL"></g>
+  </g>
+  <g id="colR">
+    <rect x="570" y="420" width="470" height="1080" rx="34" fill="#16222E" stroke="#F7931E" stroke-width="6"/>
+    <rect x="570" y="420" width="470" height="100" rx="34" fill="#F7931E"/><rect x="570" y="480" width="470" height="40" fill="#F7931E"/>
+    <text x="805" y="490" text-anchor="middle" class="blk" font-size="46" fill="#1B232B">PERSONA B</text>
+    <g id="sR"></g>
+  </g>
+  <!-- barras de grasa -->
+  <g transform="translate(0 1400)">
+    <text class="mono" x="275" y="56" text-anchor="middle" font-size="26" fill="#C9D2DB" letter-spacing="3">GRASA GANADA</text>
+    <text class="mono" x="805" y="56" text-anchor="middle" font-size="26" fill="#C9D2DB" letter-spacing="3">GRASA GANADA</text>
+    <rect id="fL" x="205" y="-30" width="140" height="30" rx="10" fill="url(#fatG)"/>
+    <rect id="fR" x="735" y="-200" width="140" height="200" rx="10" fill="url(#fatG)"/>
+    <line x1="120" y1="0" x2="430" y2="0" stroke="#5A6672" stroke-width="4"/><line x1="650" y1="0" x2="960" y2="0" stroke="#5A6672" stroke-width="4"/>
+  </g>
+  <g id="x10"><circle r="96" fill="#E2483D" stroke="#FFFFFF" stroke-width="8"/><text y="12" text-anchor="middle" class="blk" font-size="80" fill="#FFFFFF">×10</text><text class="mono" y="54" text-anchor="middle" font-size="22" fill="#FFFFFF">HASTA</text></g>
+</g>
+
+<!-- ===== escena 3: NEAT ===== -->
+<g id="g3">
+  <rect width="1080" height="1920" fill="url(#wall)"/>
+  <rect x="0" y="1180" width="1080" height="740" fill="url(#cab)"/>
+  <rect x="0" y="1160" width="1080" height="30" fill="url(#counter)"/>
+  <g id="neatTitle">
+    <rect x="-400" y="-90" width="800" height="180" rx="34" fill="#0E1620" filter="url(#drop)"/>
+    <text x="0" y="10" text-anchor="middle" class="blk" font-size="96" fill="#FFC23D" letter-spacing="4">NEAT</text>
+    <text class="mono" x="0" y="60" text-anchor="middle" font-size="28" fill="#FFFFFF" letter-spacing="2">MOVERTE SIN HACER DEPORTE</text>
+  </g>
+  <g id="pan1"><rect x="-160" y="-250" width="320" height="500" rx="30" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="6" filter="url(#drop)"/><g id="fig1"></g><use href="#flame" id="fl1"/><rect x="-120" y="170" width="240" height="56" rx="28" fill="#2A9D8F"/><text x="0" y="209" text-anchor="middle" class="blk" font-size="36" fill="#FFFFFF">DE PIE</text></g>
+  <g id="pan2"><rect x="-160" y="-250" width="320" height="500" rx="30" fill="#FFFFFF" stroke="#3A86FF" stroke-width="6" filter="url(#drop)"/><line x1="-140" y1="120" x2="140" y2="120" stroke="#C9D2DB" stroke-width="6" stroke-dasharray="20 16" id="road"/><g id="fig2"></g><use href="#flame" id="fl2"/><rect x="-120" y="170" width="240" height="56" rx="28" fill="#3A86FF"/><text x="0" y="209" text-anchor="middle" class="blk" font-size="36" fill="#FFFFFF">ANDANDO</text></g>
+  <g id="pan3"><rect x="-160" y="-250" width="320" height="500" rx="30" fill="#FFFFFF" stroke="#F7931E" stroke-width="6" filter="url(#drop)"/><g transform="translate(-10 100) scale(1.4)"><use href="#chair"/></g><g id="fig3"></g><g id="shake"><path d="M70 50 q14 -10 0 -20 M90 56 q20 -14 0 -30" stroke="#F7931E" stroke-width="5" fill="none" stroke-linecap="round"/></g><use href="#flame" id="fl3"/><rect x="-140" y="170" width="280" height="56" rx="28" fill="#F7931E"/><text x="0" y="209" text-anchor="middle" class="blk" font-size="30" fill="#1B232B">SIN PARAR QUIETO</text></g>
+  <g id="noGym"><rect x="-330" y="-46" width="660" height="92" rx="46" fill="#FFFFFF" stroke="#E2483D" stroke-width="5"/><g transform="translate(-268 0)"><rect x="-30" y="-6" width="60" height="12" fill="#4A5561"/><rect x="-42" y="-22" width="14" height="44" rx="4" fill="#4A5561"/><rect x="28" y="-22" width="14" height="44" rx="4" fill="#4A5561"/><path d="M-40 30 L40 -30" stroke="#E2483D" stroke-width="7" stroke-linecap="round"/></g><text x="40" y="14" text-anchor="middle" class="blk" font-size="40" fill="#1B232B">NO ES IR AL GIMNASIO</text></g>
+  <g id="gauge">
+    <rect x="-420" y="-110" width="840" height="220" rx="34" fill="#0E1620" stroke="#FFC23D" stroke-width="5"/>
+    <text class="mono" x="0" y="-52" text-anchor="middle" font-size="26" fill="#C9D2DB" letter-spacing="2">GASTO EXTRA AL COMER DE MÁS</text>
+    <text id="gNum" x="0" y="40" text-anchor="middle" class="blk" font-size="88" fill="#FFC23D">+0 kcal/día</text>
+    <text class="mono" x="0" y="86" text-anchor="middle" font-size="22" fill="#8A9AAB">en quien más lo activó (en otros, casi nada)</text>
+  </g>
+</g>
+
+<!-- ===== escena 4: dos horas más sentados ===== -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="card4">
+    <rect x="-420" y="-80" width="840" height="160" rx="28" fill="#FFFFFF" filter="url(#drop)"/>
+    <rect x="-400" y="-60" width="250" height="120" rx="18" fill="#B5331F"/>
+    <text x="-275" y="-8" text-anchor="middle" class="blk" font-size="38" fill="#FFFFFF">SCIENCE</text>
+    <text x="-275" y="36" text-anchor="middle" class="blk" font-size="38" fill="#FFFFFF">2005</text>
+    <text class="mono" x="-120" y="-10" font-size="29" fill="#1B232B">20 personas · sensores</text>
+    <text class="mono" x="-120" y="32" font-size="29" fill="#1B232B">cada medio segundo · 10 días</text>
+  </g>
+  <g id="sensorP"></g>
+  <g id="dayA">
+    <text class="mono" x="-440" y="-60" font-size="30" fill="#7ED9C9" letter-spacing="2">GRUPO SIN OBESIDAD</text>
+    <rect x="-440" y="-36" width="880" height="72" rx="20" fill="#22303D"/>
+    <rect id="sitA" x="-440" y="-36" width="0" height="72" rx="20" fill="#E2483D"/>
+  </g>
+  <g id="dayB">
+    <text class="mono" x="-440" y="-60" font-size="30" fill="#FFB3A8" letter-spacing="2">GRUPO CON OBESIDAD</text>
+    <rect x="-440" y="-36" width="880" height="72" rx="20" fill="#22303D"/>
+    <rect id="sitB" x="-440" y="-36" width="0" height="72" rx="20" fill="#E2483D"/>
+    <rect id="sitB2" x="0" y="-36" width="0" height="72" fill="#FF7A6B"/>
+  </g>
+  <text id="legend4" class="mono" x="540" y="1070" text-anchor="middle" font-size="26" fill="#C9D2DB" letter-spacing="2">█ HORAS SENTADO AL DÍA (ESQUEMA)</text>
+  <g id="plus2"><rect x="-200" y="-70" width="400" height="140" rx="36" fill="#E2483D" stroke="#FFFFFF" stroke-width="6"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="80" fill="#FFFFFF">+2 H</text><text class="mono" x="0" y="52" text-anchor="middle" font-size="24" fill="#FFFFFF">SENTADOS AL DÍA</text></g>
+  <g id="kcal350"><rect x="-380" y="-62" width="760" height="124" rx="30" fill="#FFFFFF"/><text x="0" y="0" text-anchor="middle" class="blk" font-size="48" fill="#1B232B">≈ 350 kcal/día</text><text class="mono" x="0" y="40" text-anchor="middle" font-size="24" fill="#4A5561">que gastarían moviéndose como el otro grupo</text></g>
+</g>
+
+<!-- ===== escena 5: chuleta ===== -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="930" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#FFC23D"/><rect x="60" y="400" width="960" height="50" fill="#FFC23D"/>
+    <text id="chTitle" x="540" y="375" text-anchor="middle" class="blk" font-size="56" fill="#1B232B">¿POR QUÉ NO ENGORDA?</text>
+    <text class="mono" x="540" y="425" text-anchor="middle" font-size="30" fill="#7A2B12" letter-spacing="3">LO QUE DICE LA CIENCIA</text>
+    <g id="rules"></g>
+    <text class="mono" x="540" y="1190" text-anchor="middle" font-size="22" fill="#6B7682">*Levine et al., Science 1999 y 2005 · estudios pequeños</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1270" width="960" height="120" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1330)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text id="sendTxt" x="575" y="1348" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">MÁNDASELO A TU AMIGO, EL QUE NUNCA ENGORDA</text>
+  </g>
+  <g id="ctaC">
+    <rect x="240" y="1440" width="600" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1515" text-anchor="middle" class="blk" font-size="60" fill="#1B232B">SÍGUEME</text>
+    <text class="mono" x="540" y="1620" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(915 101)"><rect x="-115" y="-26" width="230" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="4">PESO</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0">Fuente: Levine et al., Science 1999;283:212-4</text>
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 91; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function pop(id, t, t0, x, y, d = .4, s0 = 1) { const p = eb((t - t0) / d); $(id).setAttribute("opacity", clamp((t - t0) / .15)); $(id).setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p) * s0})`); }
+const fit = (e, w) => { if (e.getComputedTextLength() > w) { e.setAttribute("textLength", w); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+
+// figura de cuerpo entero (trazo) reutilizable
+function fig(parent, color, shirt) { const g = mk("g", {}, parent);
+  const legs = mk("path", { stroke: "#2D3A46", "stroke-width": 16, fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round" }, g);
+  const torso = mk("path", { fill: shirt, stroke: color, "stroke-width": 4 }, g);
+  const arms = mk("path", { stroke: shirt, "stroke-width": 15, fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round" }, g);
+  const head = mk("g", {}, g);
+  mk("circle", { cx: 0, cy: 0, r: 26, fill: "url(#skin)", stroke: "#7A4A33", "stroke-width": 4 }, head);
+  mk("path", { d: "M-26 -4 Q-28 -32 0 -30 Q26 -32 26 -6 Q14 -18 0 -16 Q-14 -20 -26 -4Z", fill: "#C26A2E", stroke: "#7A3A12", "stroke-width": 3 }, head);
+  mk("circle", { cx: 8, cy: 2, r: 3.5, fill: "#22160F" }, head);
+  mk("path", { d: "M4 13 q6 4 12 -1", stroke: "#7A4A33", "stroke-width": 3, fill: "none", "stroke-linecap": "round" }, head);
+  return { g, legs, torso, arms, head }; }
+function pose(f, P) { // P: hip, knees, feet, shoulders, hands, headY
+  const [hx, hy] = P.hip; f.legs.setAttribute("d", `M${hx} ${hy} L${P.k1[0]} ${P.k1[1]} L${P.f1[0]} ${P.f1[1]} M${hx} ${hy} L${P.k2[0]} ${P.k2[1]} L${P.f2[0]} ${P.f2[1]}`);
+  const sy = P.sh[1]; f.torso.setAttribute("d", `M${hx - 22} ${hy + 6} L${P.sh[0] - 26} ${sy} Q${P.sh[0]} ${sy - 12} ${P.sh[0] + 26} ${sy} L${hx + 22} ${hy + 6}Z`);
+  f.arms.setAttribute("d", `M${P.sh[0] - 18} ${sy + 8} L${P.e1[0]} ${P.e1[1]} L${P.h1[0]} ${P.h1[1]} M${P.sh[0] + 18} ${sy + 8} L${P.e2[0]} ${P.e2[1]} L${P.h2[0]} ${P.h2[1]}`);
+  f.head.setAttribute("transform", `translate(${P.sh[0] + (P.hd || 0)} ${sy - 36}) rotate(${P.hr || 0})`); }
+
+// ---------- estáticos ----------
+const FR = []; for (let i = 0; i < 7; i++) FR.push(mk("rect", { x: -40 + i * 13, y: -60, width: 9, height: 70, rx: 3, fill: "#F7C531", stroke: "#B9831A", "stroke-width": 2 }, $("friesSticks")));
+const CR = []; for (let i = 0; i < 8; i++) CR.push({ ph: rnd(), dx: -40 + rnd() * 80, el: mk("circle", { r: 4 + rnd() * 3, fill: "#D68A2E" }, $("crumbs")) });
+// escena 1: 16 personas
+const PPL = []; for (let i = 0; i < 16; i++) { const c = i % 4, r = Math.floor(i / 4); const g = mk("g", {}, $("ppl16"));
+  mk("use", { href: "#pp", transform: "scale(2.2)" }, g); PPL.push({ x: 270 + c * 180, y: 640 + r * 135, el: g }); }
+const FOODS = []; for (let i = 0; i < 10; i++) FOODS.push({ x: 120 + rnd() * 840, ph: rnd(), k: ["#burger", "#pizza", "#donut"][i % 3], el: mk("use", { href: ["#burger", "#pizza", "#donut"][i % 3] }, $("foods1")) });
+const WK = []; for (let i = 0; i < 8; i++) { const g = mk("g", { transform: `translate(${-385 + i * 110} 0)` }, $("weekBoxes"));
+  mk("rect", { x: -46, y: -46, width: 92, height: 92, rx: 16, fill: "#22303D", stroke: "#3A4A5A", "stroke-width": 3 }, g);
+  const f = mk("rect", { x: -46, y: -46, width: 92, height: 92, rx: 16, fill: "#3A86FF", opacity: 0 }, g);
+  const tx = mk("text", { y: 16, "text-anchor": "middle", class: "blk", "font-size": 44, fill: "#FFFFFF" }, g); tx.textContent = i + 1; WK.push(f); }
+// escena 2: dos personas que comen lo mismo
+function sidePerson(parent, cx, shirt, stroke) { const g = mk("g", { transform: `translate(${cx} 820)` }, parent);
+  const belly = mk("ellipse", { cx: 0, cy: 150, rx: 92, ry: 120, fill: shirt, stroke: stroke, "stroke-width": 5 }, g);
+  const fat = mk("ellipse", { cx: 0, cy: 175, rx: 60, ry: 60, fill: "url(#fatG)", opacity: .0 }, g);
+  mk("circle", { cx: 0, cy: -10, r: 62, fill: "url(#skin)", stroke: "#7A4A33", "stroke-width": 5 }, g);
+  mk("path", { d: "M-62 -20 Q-64 -84 0 -80 Q62 -84 62 -24 Q40 -50 0 -48 Q-40 -54 -62 -20Z", fill: "#3B2A22" }, g);
+  mk("circle", { cx: -20, cy: 0, r: 7, fill: "#22160F" }, g); mk("circle", { cx: 20, cy: 0, r: 7, fill: "#22160F" }, g);
+  const m = mk("ellipse", { cx: 0, cy: 30, rx: 14, ry: 10, fill: "#7A2B12" }, g);
+  const plate = mk("g", {}, parent); mk("ellipse", { cx: 0, cy: 0, rx: 110, ry: 26, fill: "#E9F2F8", stroke: "#2D3A46", "stroke-width": 4 }, plate);
+  mk("use", { href: "#burger", transform: "translate(-40 -30) scale(.55)" }, plate); mk("use", { href: "#pizza", transform: "translate(40 -30) rotate(-70) scale(.5)" }, plate);
+  const kc = mk("g", {}, parent); mk("rect", { x: -120, y: -26, width: 240, height: 52, rx: 26, fill: "#FFFFFF" }, kc);
+  const kt = mk("text", { y: 10, "text-anchor": "middle", class: "mono", "font-size": 26, fill: "#1B232B" }, kc); kt.textContent = "+1.000 kcal/día";
+  return { g, belly, fat, m, plate, kc, cx }; }
+const PL = sidePerson($("sL"), 275, "#2A9D8F", "#124B44"), PR = sidePerson($("sR"), 805, "#F7931E", "#A4500A");
+// escena 3: figuras
+const F1 = fig($("fig1"), "#124B44", "#2A9D8F"), F2 = fig($("fig2"), "#1F2F55", "#3A86FF"), F3 = fig($("fig3"), "#A4500A", "#F7931E");
+// escena 4: personitas con sensor
+// chuleta
+const FITS = []; let fitted = false;
+const RULES = [["icoWalk", "Se mueve más sin darse cuenta", "de pie, andando, inquieto (NEAT)"], ["icoTen", "Mismo exceso: hasta 10× más grasa", "según cuánto se activaba ese movimiento"], ["icoChair", "2 h más sentado al día", "≈ 350 kcal/día que no se gastan"], ["icoDna", "No es solo fuerza de voluntad", "el hábito no cambió al subir o bajar de peso"]];
+RULES.forEach((r, i) => { const g = mk("g", { transform: `translate(0 ${545 + i * 168})` }, $("rules"));
+  if (i) mk("line", { x1: 110, y1: -84, x2: 970, y2: -84, stroke: "#E9E1D2", "stroke-width": 3 }, g);
+  mk("use", { href: "#" + r[0], transform: "translate(160 0) scale(1.35)" }, g);
+  const a = mk("text", { x: 240, y: -6, class: "blk", "font-size": 46, fill: "#1B232B" }, g); a.textContent = r[1]; FITS.push([a, 740]);
+  const b = mk("text", { class: "mono", x: 242, y: 44, "font-size": 29, fill: "#4A5561" }, g); b.textContent = r[2]; FITS.push([b, 730]); });
+FITS.push([$("sendTxt"), 840]);
+
+// ---------- karaoke ----------
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+const KEEP = ["NEAT"];
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", class: "blk", "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); ts.textContent = (j ? " " : "") + (KEEP.includes(w[0].replace(/[.,]$/, "")) ? w[0] : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1660 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// ---------- gancho ----------
+const HOOK = window.__HOOK || ["¿TU AMIGO COME", "Y NO *ENGORDA*?"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+window.render = function (t) {
+  if (!fitted) { show("g5", true); FITS.forEach(([e, w]) => fit(e, w)); fitted = true; }
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start;
+  show("world", s === 0); show("vg", s === 0); show("g1", s === 1); show("g2", s === 2); show("g3", s === 3); show("g4", s === 4); show("g5", s === 5);
+  $("srcTxt").setAttribute("opacity", s >= 1 && s <= 4 ? 1 : 0); $("srcTxt").setAttribute("fill", s === 3 ? "#C9D2DB" : "#C9D2DB");
+  $("srcTxt").textContent = s === 4 ? "Fuente: Levine et al., Science 2005;307:584-6" : "Fuente: Levine et al., Science 1999;283:212-4";
+  $("brandTxt").setAttribute("fill", s === 0 || s === 3 ? "#2D3A46" : "#FFFFFF");
+
+  if (s === 0) {
+    const zoom = 1 + .05 * clamp(t / 2.9);
+    $("world").setAttribute("transform", `translate(540 960) scale(${zoom}) translate(-540 -960)`);
+    // el amigo: rebota, mastica, tamborilea
+    const bob = Math.abs(Math.sin(t * 7)) * 8;
+    $("frBody").setAttribute("transform", `translate(${Math.sin(t * 3.5) * 6} ${-bob})`);
+    $("frHead").setAttribute("transform", `rotate(${Math.sin(t * 2.4) * 5} 0 10)`);
+    $("frMouth").setAttribute("ry", 6 + 9 * Math.abs(Math.sin(t * 9)));
+    $("frArm").setAttribute("transform", `rotate(${-6 + Math.sin(t * 4.5) * 7} -60 180)`);
+    $("frHand2").setAttribute("transform", `rotate(${Math.sin(t * 14) * 6} 70 180)`);
+    $("fidget").setAttribute("opacity", .4 + .6 * Math.abs(Math.sin(t * 7)));
+    CR.forEach(c => { const ph = (t * 1.2 + c.ph) % 1; c.el.setAttribute("cx", 650 + c.dx + ph * 20); c.el.setAttribute("cy", 950 + ph * 220); c.el.setAttribute("opacity", 1 - ph); });
+    // yo: miro con envidia
+    $("meHead").setAttribute("transform", `rotate(${4 + Math.sin(t * 1.5) * 3} 0 10)`);
+    $("meEyes").setAttribute("transform", `translate(${3 + Math.sin(t * 2) * 3} 0)`);
+    $("meQ").setAttribute("transform", `translate(0 ${Math.sin(t * 4) * 8}) rotate(${Math.sin(t * 3) * 8} -40 -140)`);
+    $("pz").setAttribute("transform", `translate(-20 ${-40 + Math.sin(t * 3) * 3}) rotate(-80) scale(.8)`);
+    $("dn").setAttribute("transform", `translate(500 1132) rotate(${t * 40})`);
+    FR.forEach((f, i) => f.setAttribute("transform", `translate(0 ${Math.sin(t * 5 + i) * 4})`));
+    $("sun").setAttribute("r", 34 + 3 * Math.sin(t * 2));
+    pop("bubble0", t, -1, 760, 650, .35, 1 + .02 * Math.sin(t * 6));
+    pop("tag0", t, -1, 540, 1340, .35, 1.1);
+  }
+  if (s === 1) {
+    pop("card1", t, L[1].start + .05, 540, 400, .4);
+    PPL.forEach((p, i) => { const ti = L[1].start + .15 + i * .05; const k = eb((t - ti) / .3);
+      const eat = t > W(1, 2) ? Math.sin(t * 8 + i) * 3 : 0;
+      p.el.setAttribute("opacity", clamp((t - ti) / .1)); p.el.setAttribute("transform", `translate(${p.x} ${p.y + eat}) scale(${Math.max(.01, k)})`); });
+    // lluvia de comida a partir de "comieron"
+    FOODS.forEach((f, i) => { const t0 = W(1, 2) - .1 + i * .12; const u = t - t0; const vis = u > 0;
+      const y = 520 + ((u * 260 + f.ph * 100) % 620); f.el.setAttribute("opacity", vis ? .9 : 0);
+      f.el.setAttribute("transform", `translate(${f.x} ${y}) rotate(${u * 90 + i * 30}) scale(.55)`); });
+    pop("kcal1", t, W(1, 3), 540, 1190, .35, 1 + .03 * Math.sin(t * 8));
+    const wk = clamp((t - W(1, 10)) / .9) * 8;
+    WK.forEach((f, i) => f.setAttribute("opacity", i < wk ? 1 : 0));
+    pop("weeks", t, W(1, 9) - .1, 540, 1420, .35);
+  }
+  if (s === 2) {
+    $("vs2").setAttribute("transform", `translate(540 360) scale(${1 + .06 * Math.sin(t * 6)}) rotate(${Math.sin(t * 3) * 6})`);
+    const t0 = L[2].start;
+    [PL, PR].forEach((P, j) => {
+      const eat = Math.abs(Math.sin(t * 8 + j));
+      P.m.setAttribute("ry", 5 + 8 * eat);
+      const pl = eo((t - t0) / .4);
+      P.plate.setAttribute("transform", `translate(${P.cx} ${1100 - (1 - pl) * 80})`); P.plate.setAttribute("opacity", pl);
+      pop2(P.kc, t, t0 + .15, P.cx, 600);
+      const gr = eo((t - W(2, 1)) / 1.6);
+      const big = j === 1 ? gr : gr * .1;
+      P.belly.setAttribute("rx", 92 + 70 * big); P.belly.setAttribute("ry", 120 + 30 * big);
+      P.fat.setAttribute("opacity", .9 * clamp(big * 3)); P.fat.setAttribute("rx", 20 + 80 * big); P.fat.setAttribute("ry", 20 + 70 * big);
+    });
+    const gr = eo((t - W(2, 1)) / 1.6);
+    $("fL").setAttribute("height", 30 * gr); $("fL").setAttribute("y", -30 * gr);
+    $("fR").setAttribute("height", 200 * gr); $("fR").setAttribute("y", -200 * gr);
+    pop("x10", t, W(2, 3), 540, 1250, .35, 1 + .04 * Math.sin(t * 9));
+  }
+  if (s === 3) {
+    pop("neatTitle", t, L[3].start + .05, 540, 330, .4);
+    [["pan1", 9, 200], ["pan2", 11, 540], ["pan3", 12, 880]].forEach(([id, k, x], i) => {
+      const tg = L[3].start + .25 + i * .12; const p = eb((t - tg) / .35); const lit = clamp((t - W(3, k) + .1) / .2);
+      const bump = 1 + .12 * Math.sin(Math.PI * clamp((t - W(3, k) + .1) / .35));
+      $(id).setAttribute("opacity", clamp((t - tg) / .15) * (.35 + .65 * lit));
+      $(id).setAttribute("transform", `translate(${x} 760) scale(${Math.max(.01, p) * (lit > 0 && lit < 1 ? bump : (t > W(3, k) + .25 ? 1 : 1))})`); });
+    // 1: de pie, cambiando el peso, golpeando el pie
+    const a = Math.sin(t * 6);
+    pose(F1, { hip: [0, 0], k1: [-14, 50], f1: [-18 + 6 * Math.max(0, a), 100 - 8 * Math.max(0, a)], k2: [14, 50], f2: [18, 100], sh: [a * 3, -90], e1: [-34, -50], h1: [-20, -14], e2: [34, -50], h2: [40, -20 + a * 8], hr: a * 4 });
+    F1.g.setAttribute("transform", "translate(0 0) scale(1.1)");
+    // 2: andando
+    const b = Math.sin(t * 8);
+    pose(F2, { hip: [0, 0], k1: [18 * b, 50], f1: [30 * b - 6, 100], k2: [-18 * b, 50], f2: [-30 * b - 6, 100], sh: [6, -90], e1: [-22 * b, -46], h1: [-30 * b + 10, -8], e2: [22 * b, -46], h2: [30 * b + 10, -8], hd: 4 });
+    F2.g.setAttribute("transform", `translate(${((t * 50) % 120) - 60} ${-Math.abs(b) * 6}) scale(1.1)`);
+    $("road").setAttribute("stroke-dashoffset", t * 120);
+    // 3: sentado y moviendo la pierna
+    const c = Math.sin(t * 16);
+    pose(F3, { hip: [-6, 80], k1: [44, 80 - 4 * c], f1: [44, 140 + 6 * c], k2: [40, 84], f2: [44, 140], sh: [-14, -10], e1: [-40, 30], h1: [0, 56], e2: [24, 30], h2: [50, 60 + 4 * c], hr: c * 2 });
+    F3.g.setAttribute("transform", "translate(0 -40)");
+    $("shake").setAttribute("opacity", .3 + .7 * Math.abs(c));
+    ["fl1", "fl2", "fl3"].forEach((id, i) => $(id).setAttribute("transform", `translate(${100} ${-190}) scale(${.9 + .12 * Math.sin(t * 10 + i * 2)}, ${1 + .15 * Math.sin(t * 12 + i)})`));
+    pop("noGym", t, W(3, 6), 540, 1100, .35);
+    pop("gauge", t, W(3, 12) + .2, 540, 1290, .35);
+    const gn = Math.round(692 * eo((t - W(3, 12) - .2) / 1.4));
+    $("gNum").textContent = "+" + gn + " kcal/día"; $("gNum").setAttribute("font-size", 80);
+  }
+  if (s === 4) {
+    pop("card4", t, L[4].start + .05, 540, 400, .4);
+    pop("dayA", t, W(4, 4) - .2, 540, 760, .35);
+    pop("dayB", t, W(4, 6) - .1, 540, 960, .35);
+    const pa = eo((t - W(4, 4)) / .8);
+    $("sitA").setAttribute("width", 380 * pa);
+    $("sitB").setAttribute("width", 380 * eo((t - W(4, 6)) / .8));
+    const p2 = eo((t - W(4, 9)) / .8);
+    $("sitB2").setAttribute("x", -440 + 380 - 20); $("sitB2").setAttribute("width", 20 + 110 * p2); $("sitB2").setAttribute("opacity", p2 > 0 ? 1 : 0);
+    $("legend4").setAttribute("opacity", clamp((t - W(4, 4)) / .3));
+    pop("plus2", t, W(4, 9), 540, 1240, .35, 1 + .03 * Math.sin(t * 8));
+    pop("kcal350", t, W(4, 12) + .1, 540, 1430, .35);
+    if (t < W(4, 12) + .1) $("kcal350").setAttribute("opacity", 0);
+  }
+  if (s === 5) {
+    const p = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p) * 120})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .3));
+    $("sendStrip").setAttribute("opacity", clamp((t - L[5].start - .2) / .3));
+    $("ctaC").setAttribute("opacity", clamp((t - W(5, 8) + .1) / .3));
+  }
+  const cut = (s > 0 && lt < .12);
+  $("flash").setAttribute("opacity", (cut && s !== 5 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  if (s === 5) $("cap").innerHTML = ""; else caption(t);
+};
+function pop2(el, t, t0, x, y) { const p = eb((t - t0) / .35); el.setAttribute("opacity", clamp((t - t0) / .15)); el.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p)})`); }
+</script>
+</body></html>
