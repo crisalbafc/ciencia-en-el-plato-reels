@@ -126,3 +126,12 @@ Seguidores: 5 · Siguiendo: 21 · Publicaciones: 26
 | huevos (10/12, 29 s) | 121 | 22 % | 49 % | 0 | 0 |
 | resaca (9/12) | 562 | 54 % | 37 % | 0 | 2 |
 | espinacas (9/12) | 863 | 31 % | 40 % | 0 | 6 |
+
+## 12/12 (22:15)
+Seguidores: 6 · Siguiendo: 21 · Publicaciones: 28
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| harina (12/12 17:17, 29 s) | 1.253 | 40 % | 33 % | 1 | 1 |
+| cava (12/12 20:01, 29 s, 2 h) | 146 | 37 % | 45 % | 0 | 0 |
+| huevos (10/12) | 122 | 22 % | 49 % | 0 | 0 |
+| anisakis (10/12) | 1.260 | 39 % | 26 % | 0 | 0 |
