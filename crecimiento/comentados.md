@@ -43,3 +43,7 @@
 ## 2026-12-11
 - https://www.instagram.com/reel/DgwkZnSsITO/ (elcomidista, vuelven los huevos rellenos: dos versiones en bares)
 - https://www.instagram.com/reel/Dgyg2voDeNh/ (soyrafacarbajal, compuestos bioactivos de la cáscara de nuez pecana con un hongo)
+
+## 2026-12-12
+- https://www.instagram.com/reel/Dg0SmzMhz7y/ (cienciadelcampo, 400-500 litros de sangre por cada litro de leche)
+- https://www.instagram.com/reel/Dg0yYZ9RCgB/ (elnutridice, una taza de arándanos al día y el flujo sanguíneo cerebral)

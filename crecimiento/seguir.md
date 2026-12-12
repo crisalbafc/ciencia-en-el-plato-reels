@@ -55,7 +55,12 @@
 ## 2026-12-11 (1)
 - soycelichines (Kevin García, Madrid; celiaquía y sin gluten: obradores, etiquetas y sitios seguros; mediana, verificado, publica casi a diario)
 
+## 2026-12-12 (2)
+- cienciadelcampo (ciencia de los alimentos desde el campo: leche, huevos, almendras, cebolla; mediana, publica a diario)
+- elnutridice (Juan Mesa, nutricionista, Colombia; explica estudios recientes con sus limitaciones; mediana, verificado)
+
 ## Vistas pero no propuestas aún (revisar antes)
+- (12/12: "mitos de alimentación" (2K-50K) y "tecnología de alimentos divulgación" solo dieron 2 cuentas nuevas útiles; quedan 13 huecos hasta 50. Probar handles concretos de España)
 - (11/12: "alergias e intolerancias" y "dietista-nutricionista divulgación mitos" (2K-50K) solo dieron 1 cuenta nueva útil; probar handles concretos de España. drborjabandera, ocu_org y pabloojedanutricion no existen con ese usuario)
 - dra.lauraraquira (médica, obesidad y pérdida de peso; activa, contenido sobre mitos razonable, pero muchas llamadas a "sígueme" y enfoque en adelgazar: dudosa)
 - lavecinaceliaca (Pilar, asociación Viviendo Sin Gluten; activa pero más vida social y sorteos que divulgación: dudosa)
@@ -69,4 +74,4 @@
 - tatsquezada (México, seguridad de utensilios y materiales en contacto con alimentos; activa, pero tono algo alarmista con los "tóxicos": dudosa)
 - (5/12: el descubrimiento de vidIQ ya solo devuelve cuentas seguidas o descartadas; probar temas nuevos o handles concretos)
 - victor_sanchego_jamon (cortador de jamón, España, muy grande; cultura gastronómica más que ciencia)
-- Descartadas: nutjavieravaldivieso (publis de suplementos), garcesphillips (remedios "salud natural"), biancabor_ (inactiva desde 4/11), toniiglesiasmetabolico, drwillisofficial (ciencia general, México), juanrevenga (inactivo en IG), jmmulet (inactivo en IG desde 8/2026), marcosbodoque_ / dr.fontanals / helena.nutriviva / soniasanchezcoach / anacascancoach (gurús, detox o mensajes alarmistas), pablozumaquero (perfil privado), griseldaherrero y malditaes (sin reels), sugarfree_org (titulares alarmistas sobre diabetes), coachyaralyb (coach de pérdida de peso), chef.explains (en inglés; vuelve a salir 8/12), brioxencasa (panadería comercial), carloscasabona (inactivo desde 9/2026), healthyhabitat.angie ("hogar saludable", poco basada en evidencia), claufitcarnivora (dieta carnívora), raquelbernacer (no existe ese usuario), nutricion.cestaro (embudo "comenta PLAN", coach de pérdida de grasa), yummy_babyrecipes (en inglés), doktorkapotravin (en checo), gaby.nutre (fitness, interacción rara)
+- Descartadas: nutjavieravaldivieso (publis de suplementos), garcesphillips (remedios "salud natural"), biancabor_ (inactiva desde 4/11), toniiglesiasmetabolico, drwillisofficial (ciencia general, México), juanrevenga (inactivo en IG), jmmulet (inactivo en IG desde 8/2026), marcosbodoque_ / dr.fontanals / helena.nutriviva / soniasanchezcoach / anacascancoach (gurús, detox o mensajes alarmistas), pablozumaquero (perfil privado), griseldaherrero y malditaes (sin reels), sugarfree_org (titulares alarmistas sobre diabetes), coachyaralyb (coach de pérdida de peso), chef.explains (en inglés; vuelve a salir 8/12), brioxencasa (panadería comercial), carloscasabona (inactivo desde 9/2026), healthyhabitat.angie ("hogar saludable", poco basada en evidencia), claufitcarnivora (dieta carnívora), raquelbernacer (no existe ese usuario), nutricion.cestaro (embudo "comenta PLAN", coach de pérdida de grasa), yummy_babyrecipes (en inglés), doktorkapotravin (en checo), gaby.nutre (fitness, interacción rara), sandrienforma (coach de pérdida de grasa), angelesbienestar (coach de bienestar)
