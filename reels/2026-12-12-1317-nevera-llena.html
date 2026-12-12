@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="fridgeG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DDE3EA"/><stop offset=".3" stop-color="#FAFCFE"/><stop offset="1" stop-color="#C6CED8"/></linearGradient>
+  <linearGradient id="doorG" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#C6CED8"/><stop offset=".5" stop-color="#EEF2F6"/><stop offset="1" stop-color="#B3BCC7"/></linearGradient>
+  <linearGradient id="fridgeIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF6FF"/><stop offset="1" stop-color="#C7E1F5"/></linearGradient>
+  <linearGradient id="hotIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB199"/><stop offset="1" stop-color="#FF6A4D"/></linearGradient>
+  <linearGradient id="bacG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B6F08A"/><stop offset=".55" stop-color="#6CCB4E"/><stop offset="1" stop-color="#3E9A3A"/></linearGradient>
+  <linearGradient id="tupG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4FAFF" stop-opacity=".95"/><stop offset="1" stop-color="#CFE3F3" stop-opacity=".95"/></linearGradient>
+  <linearGradient id="roastG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9A04F"/><stop offset="1" stop-color="#A8591F"/></linearGradient>
+  <linearGradient id="plateG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D7DEE6"/><stop offset=".4" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C3CCD6"/></linearGradient>
+  <radialGradient id="glowR" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF5A4A" stop-opacity=".9"/><stop offset="1" stop-color="#FF5A4A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8BFF5A" stop-opacity=".7"/><stop offset="1" stop-color="#8BFF5A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9FD8FF" stop-opacity=".7"/><stop offset="1" stop-color="#9FD8FF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <!-- bacteria -->
+  <g id="bac">
+    <rect x="-38" y="-15" width="76" height="30" rx="15" fill="url(#bacG)" stroke="#23402A" stroke-width="3.5"/>
+    <rect x="-28" y="-10" width="34" height="7" rx="3.5" fill="#E8FFD6" opacity=".8"/>
+    <circle cx="10" cy="-1" r="3.6" fill="#1E2B22"/><circle cx="22" cy="-1" r="3.6" fill="#1E2B22"/>
+    <path d="M12 6 Q16 10 20 6" stroke="#1E2B22" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M-38 0 q-10 -6 -16 2 M-38 6 q-12 2 -14 10" stroke="#3E9A3A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- táper -->
+  <g id="tup">
+    <rect x="-110" y="-26" width="220" height="62" rx="14" fill="url(#tupG)" stroke="#2D3A46" stroke-width="5"/>
+    <rect x="-96" y="-10" width="192" height="34" rx="8" fill="#F3C98B"/>
+    <g fill="#D99A4E"><ellipse cx="-60" cy="6" rx="12" ry="5"/><ellipse cx="-20" cy="10" rx="12" ry="5"/><ellipse cx="25" cy="4" rx="12" ry="5"/><ellipse cx="62" cy="10" rx="12" ry="5"/></g>
+    <rect x="-118" y="-40" width="236" height="20" rx="9" fill="#3A86FF" stroke="#2D3A46" stroke-width="5"/>
+  </g>
+  <!-- botella de cava -->
+  <g id="cava">
+    <path d="M-12 -74 H12 V-44 Q34 -30 34 0 V96 Q34 108 22 108 H-22 Q-34 108 -34 96 V0 Q-34 -30 -12 -44Z" fill="#2E6B3A" stroke="#143820" stroke-width="4"/>
+    <rect x="-15" y="-86" width="30" height="26" rx="5" fill="#E9C46A" stroke="#9C7A1E" stroke-width="3"/>
+    <rect x="-26" y="18" width="52" height="46" rx="6" fill="#F4EFE6"/><rect x="-18" y="30" width="36" height="6" rx="3" fill="#C9A227"/><rect x="-14" y="44" width="28" height="5" rx="2" fill="#2E6B3A"/>
+    <path d="M-22 -4 Q-24 40 -22 90" stroke="#FFFFFF" stroke-width="5" opacity=".35" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- bandeja de langostinos -->
+  <g id="prawns">
+    <rect x="-90" y="-10" width="180" height="40" rx="10" fill="#FFFFFF" stroke="#2D3A46" stroke-width="4"/>
+    <g id="prawn1"><path d="M-26 6 Q-28 -22 2 -24 Q28 -22 28 4 Q16 -10 2 -10 Q-12 -10 -14 8Z" fill="#FF7A4D" stroke="#A8391B" stroke-width="3"/><path d="M28 4 l8 12 M27 2 l14 4" stroke="#A8391B" stroke-width="3" stroke-linecap="round"/><circle cx="-18" cy="-6" r="3" fill="#1E2B22"/></g>
+    <use href="#prawn1" x="-52" y="4"/><use href="#prawn1" x="50" y="4"/><use href="#prawn1" x="0" y="-8"/>
+  </g>
+  <!-- turrón -->
+  <g id="turron">
+    <rect x="-60" y="-24" width="120" height="48" rx="6" fill="#E8C48A" stroke="#7A4A12" stroke-width="4"/>
+    <g fill="#B8793A"><ellipse cx="-36" cy="-6" rx="9" ry="6"/><ellipse cx="-8" cy="8" rx="9" ry="6"/><ellipse cx="22" cy="-8" rx="9" ry="6"/><ellipse cx="40" cy="10" rx="9" ry="6"/></g>
+    <rect x="-60" y="-24" width="120" height="10" rx="4" fill="#FFF3D9" opacity=".7"/>
+  </g>
+  <!-- queso -->
+  <g id="cheese"><path d="M-50 24 L50 24 L50 -6 L-50 -24Z" fill="#FFD35A" stroke="#B9831A" stroke-width="4"/><circle cx="-10" cy="6" r="6" fill="#E9B530"/><circle cx="24" cy="12" r="5" fill="#E9B530"/></g>
+  <!-- mini nevera -->
+  <g id="mini"><rect x="-24" y="-40" width="48" height="80" rx="9" fill="#F4F7FA" stroke="#9AA6B2" stroke-width="3"/><rect x="-24" y="-12" width="48" height="3" fill="#9AA6B2"/><rect x="14" y="-34" width="4" height="16" rx="2" fill="#9AA6B2"/><rect x="14" y="-4" width="4" height="22" rx="2" fill="#9AA6B2"/></g>
+  <!-- iconos chuleta -->
+  <g id="icoTherm"><circle r="34" fill="#3A86FF"/><rect x="-6" y="-22" width="12" height="32" rx="6" fill="#FFFFFF"/><circle cy="14" r="10" fill="#FFFFFF"/><rect x="-2" y="-6" width="4" height="18" fill="#E2483D"/><circle cy="14" r="6" fill="#E2483D"/></g>
+  <g id="icoFull"><circle r="34" fill="#E2483D"/><rect x="-16" y="-22" width="32" height="44" rx="6" fill="#FFFFFF"/><rect x="-12" y="-16" width="24" height="10" fill="#F7931E"/><rect x="-12" y="-4" width="24" height="10" fill="#F7931E"/><rect x="-12" y="8" width="24" height="10" fill="#F7931E"/></g>
+  <g id="icoClock"><circle r="34" fill="#F7931E"/><circle r="20" fill="#FFFFFF"/><path d="M0 -12 V0 L9 6" stroke="#1B232B" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+  <g id="icoCal"><circle r="34" fill="#2A9D8F"/><rect x="-18" y="-16" width="36" height="34" rx="5" fill="#FFFFFF"/><rect x="-18" y="-16" width="36" height="10" fill="#E2483D"/><text x="0" y="14" text-anchor="middle" class="blk" font-size="16" fill="#1B232B">2</text></g>
+</defs>
+
+<!-- ===== escena 0: nevera a reventar ===== -->
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <rect x="0" y="640" width="1080" height="540" fill="url(#tiles)"/>
+  <rect x="0" y="640" width="1080" height="540" fill="url(#wall)" opacity=".25"/>
+  <!-- guirnalda -->
+  <path d="M640 600 Q760 660 880 610 Q960 580 1080 620" stroke="#2E6B3A" stroke-width="10" fill="none"/>
+  <g id="lights0"></g>
+  <!-- nevera -->
+  <ellipse cx="390" cy="1190" rx="270" ry="20" fill="#000" opacity=".25" filter="url(#soft)"/>
+  <g id="fridge0">
+    <rect x="170" y="490" width="440" height="700" rx="30" fill="url(#fridgeG)" stroke="#2D3A46" stroke-width="6"/>
+    <rect id="in0" x="196" y="516" width="388" height="650" rx="16" fill="url(#fridgeIn)"/>
+    <rect id="hot0" x="196" y="516" width="388" height="650" rx="16" fill="url(#hotIn)" opacity="0"/>
+    <g fill="#FFFFFF" stroke="#9AB6CC" stroke-width="3"><rect x="196" y="680" width="388" height="10"/><rect x="196" y="840" width="388" height="10"/><rect x="196" y="1000" width="388" height="10"/></g>
+    <!-- balda 1 -->
+    <use href="#cava" transform="translate(240 602) scale(.62) rotate(-6)"/>
+    <use href="#cava" transform="translate(298 600) scale(.62)"/>
+    <use href="#cava" transform="translate(356 604) scale(.62) rotate(5)"/>
+    <use href="#turron" transform="translate(470 640) scale(.85)"/>
+    <use href="#turron" transform="translate(478 596) scale(.8) rotate(-8)"/>
+    <use href="#cheese" transform="translate(548 560) scale(.6) rotate(10)"/>
+    <!-- balda 2 -->
+    <use href="#prawns" transform="translate(300 800) scale(1)"/>
+    <use href="#prawns" transform="translate(310 750) scale(.9) rotate(-4)"/>
+    <use href="#tup" transform="translate(495 812) scale(.62)"/>
+    <use href="#tup" transform="translate(500 770) scale(.58) rotate(4)"/>
+    <use href="#tup" transform="translate(492 730) scale(.54) rotate(-5)"/>
+    <!-- balda 3 -->
+    <use href="#tup" transform="translate(300 970) scale(.75)"/>
+    <use href="#tup" transform="translate(306 920) scale(.7) rotate(-3)"/>
+    <use href="#cheese" transform="translate(470 968) scale(.9)"/>
+    <use href="#turron" transform="translate(520 920) scale(.7) rotate(12)"/>
+    <!-- cajón -->
+    <rect x="212" y="1030" width="356" height="120" rx="14" fill="#DDEFFC" stroke="#9AB6CC" stroke-width="4"/>
+    <g><circle cx="270" cy="1080" r="28" fill="#E2483D"/><circle cx="330" cy="1086" r="28" fill="#F7931E"/><ellipse cx="410" cy="1084" rx="40" ry="26" fill="#6CCB4E"/><circle cx="490" cy="1080" r="30" fill="#E2483D"/></g>
+    <rect x="212" y="1030" width="356" height="40" rx="14" fill="#FFFFFF" opacity=".35"/>
+    <g id="bac0"></g>
+  </g>
+  <!-- puerta abierta -->
+  <path d="M170 490 L60 540 L60 1150 L170 1190Z" fill="url(#doorG)" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+  <g id="therm0" transform="translate(112 700)">
+    <rect x="-24" y="-130" width="48" height="300" rx="24" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5"/>
+    <circle cx="0" cy="190" r="36" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5"/>
+    <rect id="merc0" x="-10" y="40" width="20" height="150" rx="10" fill="#3A86FF"/>
+    <circle id="bulb0" cx="0" cy="190" r="24" fill="#3A86FF"/>
+    <line x1="-24" y1="0" x2="24" y2="0" stroke="#E2483D" stroke-width="5"/>
+    <text class="mono" x="0" y="-150" text-anchor="middle" font-size="24" fill="#E2483D">5°</text>
+  </g>
+  <!-- el chico metiendo un táper más -->
+  <g id="person" transform="translate(860 900)">
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-60 140 Q0 175 60 140" stroke="#2A4E9F" stroke-width="6" fill="none"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <!-- ojos apretados de esfuerzo -->
+      <path d="M-44 14 l18 8 l-18 8" stroke="#22160F" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M10 14 l-18 8 l18 8" stroke="#22160F" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(30 0)"/>
+      <ellipse cx="-36" cy="50" rx="13" ry="7" fill="#F08E86" opacity=".7"/><ellipse cx="38" cy="50" rx="13" ry="7" fill="#F08E86" opacity=".7"/>
+      <rect id="mouth0" x="-16" y="48" width="32" height="16" rx="6" fill="#FFFFFF" stroke="#7A4A33" stroke-width="4"/>
+      <path id="sweat" d="M70 -40 Q80 -20 70 -12 Q60 -20 70 -40Z" fill="#8FD0FF" stroke="#3A86FF" stroke-width="2"/>
+    </g>
+    <g id="arm0">
+      <path d="M-80 160 Q-170 150 -250 60" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+      <use href="#tup" transform="translate(-300 40) scale(.7) rotate(-8)"/>
+      <circle cx="-252" cy="58" r="22" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+    </g>
+  </g>
+  <g id="bubble0">
+    <rect x="-200" y="-56" width="400" height="104" rx="34" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5" filter="url(#drop)"/>
+    <path d="M60 46 L96 92 L100 46Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5" stroke-linejoin="round"/><rect x="56" y="38" width="48" height="12" fill="#FFFFFF"/>
+    <text x="0" y="16" text-anchor="middle" class="blk" font-size="44" fill="#1B232B">¡CABE UNO MÁS!</text>
+  </g>
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <g id="tag0">
+    <rect x="-250" y="-38" width="500" height="76" rx="38" fill="#FFFFFF" stroke="#3A86FF" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="12" text-anchor="middle" font-size="34" fill="#2A5FC4" letter-spacing="2">¿Y EL FRÍO?</text>
+  </g>
+</g>
+<rect id="vg" width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- ===== escena 1: se calienta y crecen bacterias → 3 errores ===== -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="g1a">
+    <g id="pill1"><rect x="-230" y="-44" width="460" height="88" rx="44" fill="#E2483D"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF" letter-spacing="2">NEVERA A TOPE</text></g>
+    <g id="therm1" transform="translate(270 860)">
+      <circle cx="0" cy="0" r="230" fill="url(#glowR)" id="tglow1" opacity="0"/>
+      <rect x="-50" y="-380" width="100" height="620" rx="50" fill="#1B2733" stroke="#FFFFFF" stroke-width="8"/>
+      <circle cx="0" cy="300" r="80" fill="#1B2733" stroke="#FFFFFF" stroke-width="8"/>
+      <rect id="merc1" x="-24" y="0" width="48" height="300" rx="24" fill="#3A86FF"/>
+      <circle id="bulb1" cx="0" cy="300" r="58" fill="#3A86FF"/>
+      <g id="ticks1"></g>
+      <line x1="-80" y1="-60" x2="80" y2="-60" stroke="#E2483D" stroke-width="8" stroke-dasharray="14 10"/>
+      <text class="mono" x="96" y="-48" font-size="36" fill="#FF8A7E">5 °C</text>
+      <text class="mono" x="96" y="-12" font-size="24" fill="#8A9AAB">MÁXIMO</text>
+    </g>
+    <g id="dish1" transform="translate(760 860)">
+      <circle r="230" fill="#16222E" stroke="#6CCB4E" stroke-width="6"/>
+      <circle r="210" fill="none" stroke="#2A3A28" stroke-width="3"/>
+      <g id="bacs1"></g>
+    </g>
+    <g id="grow1"><rect x="-200" y="-40" width="400" height="80" rx="40" fill="#6CCB4E"/><text x="0" y="15" text-anchor="middle" class="blk" font-size="40" fill="#0E1620" letter-spacing="2">CRECEN</text></g>
+  </g>
+  <g id="g1b">
+    <g id="lights1"></g>
+    <path d="M0 330 Q270 420 540 350 Q810 280 1080 370" stroke="#2E6B3A" stroke-width="10" fill="none"/>
+    <g id="snow1"></g>
+    <text id="big3" x="540" y="830" text-anchor="middle" class="blk" font-size="300" fill="#FFC23D">3</text>
+    <text x="540" y="960" text-anchor="middle" class="blk" font-size="110" fill="#FFFFFF" id="errW">ERRORES</text>
+    <text x="540" y="1050" text-anchor="middle" class="mono" font-size="40" fill="#C9D2DB" letter-spacing="3" id="errSub">CON LA NEVERA EN NAVIDAD</text>
+    <g id="slots1"></g>
+  </g>
+</g>
+
+<!-- ===== escena 2: error 3, no mirar la temperatura (65 neveras) ===== -->
+<g id="g2">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="g2a">
+    <g id="fr2" transform="translate(540 820)">
+      <rect x="-200" y="-300" width="400" height="600" rx="34" fill="url(#fridgeG)" stroke="#FFFFFF" stroke-width="6"/>
+      <rect x="-200" y="-90" width="400" height="8" fill="#9AA6B2"/>
+      <rect x="140" y="-260" width="16" height="120" rx="8" fill="#9AA6B2"/><rect x="140" y="-50" width="16" height="160" rx="8" fill="#9AA6B2"/>
+      <g id="dial2" transform="translate(-40 -190)"><circle r="70" fill="#1B2733" stroke="#3A86FF" stroke-width="6"/><text id="q2" x="0" y="34" text-anchor="middle" class="blk" font-size="100" fill="#FFC23D">?</text></g>
+      <g id="eyeNo" transform="translate(-20 120)"><ellipse rx="90" ry="46" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6"/><circle r="26" fill="#2D3A46"/><line x1="-100" y1="56" x2="100" y2="-56" stroke="#E2483D" stroke-width="14" stroke-linecap="round"/></g>
+    </g>
+    <g id="noLook"><rect x="-360" y="-46" width="720" height="92" rx="46" fill="#FFFFFF"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="44" fill="#1B232B">NO MIRAR LA TEMPERATURA</text></g>
+  </g>
+  <g id="g2b">
+    <g id="study2"><rect x="-400" y="-60" width="800" height="120" rx="28" fill="#FFFFFF"/>
+      <text x="0" y="-8" text-anchor="middle" class="blk" font-size="40" fill="#1B232B">ESTUDIO FSA · REINO UNIDO</text>
+      <text class="mono" x="0" y="34" text-anchor="middle" font-size="26" fill="#4A5561">TERMÓMETROS EN 65 NEVERAS DE CASA</text></g>
+    <g id="grid2"></g>
+    <g id="res2"><rect x="-380" y="-110" width="760" height="220" rx="40" fill="#E2483D" stroke="#FFFFFF" stroke-width="6"/>
+      <text id="n34" x="-120" y="40" text-anchor="middle" class="blk" font-size="130" fill="#FFFFFF">34</text>
+      <text x="110" y="-6" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">DE 65</text>
+      <text class="mono" x="110" y="46" text-anchor="middle" font-size="32" fill="#FFE1DC">A MÁS DE 5 °C</text></g>
+  </g>
+</g>
+
+<!-- ===== escena 3: error 2, sobras fuera ===== -->
+<g id="g3">
+  <rect width="1080" height="1920" fill="url(#wall)"/>
+  <rect y="1120" width="1080" height="800" fill="url(#cab)"/>
+  <rect y="1080" width="1080" height="54" fill="url(#counter)"/>
+  <g id="clock3" transform="translate(540 600)">
+    <circle r="190" fill="#2D3A46" filter="url(#drop)"/><circle r="170" fill="#FFFDF8"/>
+    <path id="arc3" fill="#FFB199" opacity=".8"/>
+    <g id="ticks3"></g>
+    <rect id="hH3" x="-8" y="-90" width="16" height="100" rx="8" fill="#2D3A46"/>
+    <rect id="hM3" x="-5" y="-140" width="10" height="150" rx="5" fill="#E2483D"/>
+    <circle r="14" fill="#2D3A46"/>
+  </g>
+  <g id="hrs3"><rect x="-170" y="-40" width="340" height="80" rx="40" fill="#1B232B"/><text id="hrsT" x="0" y="15" text-anchor="middle" class="mono" font-size="40" fill="#FFC23D">0 H FUERA</text></g>
+  <!-- fuente de sobras -->
+  <g id="plate3" transform="translate(540 1030)">
+    <ellipse cx="0" cy="40" rx="300" ry="30" fill="#000" opacity=".2" filter="url(#soft)"/>
+    <ellipse cx="0" cy="20" rx="280" ry="56" fill="url(#plateG)" stroke="#2D3A46" stroke-width="5"/>
+    <path d="M-170 10 Q-180 -110 -40 -120 Q60 -140 150 -80 Q200 -40 170 10 Q0 40 -170 10Z" fill="url(#roastG)" stroke="#6E3510" stroke-width="5"/>
+    <path d="M-120 -50 Q-40 -100 80 -80" stroke="#FFD9A0" stroke-width="10" fill="none" stroke-linecap="round" opacity=".6"/>
+    <g fill="#7FB07A"><ellipse cx="-220" cy="10" rx="30" ry="12"/><ellipse cx="220" cy="12" rx="30" ry="12"/></g>
+    <g fill="#F2C14E"><circle cx="-200" cy="-6" r="16"/><circle cx="200" cy="-4" r="16"/><circle cx="236" cy="0" r="14"/></g>
+    <g id="steam3" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" fill="none" opacity=".7"></g>
+    <g id="bacs3"></g>
+  </g>
+  <g id="max3"><rect x="-260" y="-56" width="520" height="112" rx="30" fill="#E2483D" stroke="#FFFFFF" stroke-width="6"/><text x="0" y="20" text-anchor="middle" class="blk" font-size="60" fill="#FFFFFF">MÁX. 2 H</text></g>
+  <g id="toFr3"><path d="M-110 0 H60 M30 -26 L60 0 L30 26" stroke="#FFC23D" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/><use href="#mini" transform="translate(130 0) scale(1.4)"/></g>
+</g>
+
+<!-- ===== escena 4: error 1, llenarla hasta arriba ===== -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="url(#wall)"/>
+  <rect y="1240" width="1080" height="680" fill="url(#cab)"/>
+  <rect y="1220" width="1080" height="40" fill="url(#counter)"/>
+  <g id="worst4"><rect x="-300" y="-48" width="600" height="96" rx="48" fill="#E2483D"/><text x="0" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">ERROR 1 · EL PEOR</text></g>
+  <ellipse cx="480" cy="1225" rx="280" ry="18" fill="#000" opacity=".25" filter="url(#soft)"/>
+  <g id="fridge4">
+    <rect x="230" y="420" width="500" height="800" rx="34" fill="url(#fridgeG)" stroke="#2D3A46" stroke-width="6"/>
+    <rect x="258" y="448" width="444" height="744" rx="18" fill="url(#fridgeIn)"/>
+    <rect id="hot4" x="258" y="448" width="444" height="744" rx="18" fill="url(#hotIn)" opacity="0"/>
+    <g fill="#FFFFFF" stroke="#9AB6CC" stroke-width="3"><rect x="258" y="640" width="444" height="10"/><rect x="258" y="830" width="444" height="10"/><rect x="258" y="1020" width="444" height="10"/></g>
+    <g id="items4"></g>
+    <g id="bac4"></g>
+  </g>
+  <path d="M230 420 L130 470 L130 1170 L230 1220Z" fill="url(#doorG)" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+  <g id="therm4" transform="translate(890 780)">
+    <circle r="200" fill="url(#glowR)" id="tglow4" opacity="0"/>
+    <rect x="-40" y="-300" width="80" height="500" rx="40" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6"/>
+    <circle cx="0" cy="250" r="64" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6"/>
+    <rect id="merc4" x="-20" y="0" width="40" height="250" rx="20" fill="#3A86FF"/>
+    <circle id="bulb4" cx="0" cy="250" r="46" fill="#3A86FF"/>
+    <line x1="-60" y1="-60" x2="60" y2="-60" stroke="#E2483D" stroke-width="7" stroke-dasharray="12 8"/>
+    <text class="mono" x="0" y="-320" text-anchor="middle" font-size="32" fill="#E2483D">5 °C</text>
+  </g>
+  <g id="cal4">
+    <rect x="-260" y="-70" width="520" height="140" rx="24" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5" filter="url(#drop)"/>
+    <rect x="-260" y="-70" width="520" height="44" rx="20" fill="#E2483D"/><rect x="-260" y="-40" width="520" height="14" fill="#E2483D"/>
+    <text class="mono" x="0" y="-38" text-anchor="middle" font-size="26" fill="#FFFFFF" letter-spacing="2">DICIEMBRE</text>
+    <text x="-175" y="50" text-anchor="middle" class="blk" font-size="70" fill="#1B232B">24</text>
+    <text x="55" y="44" text-anchor="middle" class="blk" font-size="38" fill="#E2483D">NOCHEBUENA</text>
+  </g>
+</g>
+
+<!-- ===== escena 5: chuleta ===== -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="930" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#FFC23D"/><rect x="60" y="400" width="960" height="50" fill="#FFC23D"/>
+    <text id="chTitle" x="540" y="375" text-anchor="middle" class="blk" font-size="60" fill="#1B232B">NEVERA EN NAVIDAD</text>
+    <text class="mono" x="540" y="425" text-anchor="middle" font-size="30" fill="#7A2B12" letter-spacing="3">LO QUE DICE LA CIENCIA</text>
+    <g id="rules"></g>
+    <text class="mono" x="540" y="1190" text-anchor="middle" font-size="22" fill="#6B7682">*Food Standards Scotland y FSA · divulgación, no consejo médico</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1270" width="960" height="120" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1330)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text id="sendTxt" x="595" y="1348" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">MÁNDASELO A MAMÁ, LA DE LA NEVERA A TOPE</text>
+  </g>
+  <g id="ctaC">
+    <rect x="190" y="1430" width="700" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1505" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">COMENTA "NEVERA"</text>
+    <text class="mono" x="540" y="1600" text-anchor="middle" font-size="28" fill="#FFFFFF" letter-spacing="1">GUÍA GRATIS: GUARDA LAS SOBRAS SIN RIESGOS</text>
+    <text class="mono" x="540" y="1700" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">SÍGUEME · CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<!-- insignia de error (escenas 2 y 3) -->
+<g id="errBadge">
+  <rect x="-230" y="-48" width="460" height="96" rx="48" fill="#FFC23D"/>
+  <text id="errTxt" x="-30" y="18" text-anchor="middle" class="blk" font-size="50" fill="#1B232B" letter-spacing="2">ERROR 3</text>
+  <g id="dots"><circle cx="130" cy="0" r="12"/><circle cx="162" cy="0" r="12"/><circle cx="194" cy="0" r="12"/></g>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(915 101)"><rect x="-115" y="-26" width="230" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="4">NEVERA</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0">Fuente: Food Standards Agency (Kitchen Life 2) · Food Standards Scotland</text>
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 41; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function pop(id, t, t0, x, y, d = .4, s0 = 1) { const e = typeof id === "string" ? $(id) : id; const p = eb((t - t0) / d); e.setAttribute("opacity", clamp((t - t0) / .15)); e.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p) * s0})`); }
+const fit = (e, w) => { if (e.getComputedTextLength() > w) { e.setAttribute("textLength", w); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+const BULB = ["#E2483D", "#FFC23D", "#3A86FF", "#6CCB4E"];
+
+// ---------- estáticos ----------
+// escena 0: luces de la guirnalda y bacterias asomando
+const LI0 = []; for (let i = 0; i < 8; i++) { const x = 660 + i * 56; const y = 612 + 28 * Math.sin((x - 640) / 440 * Math.PI) - (x > 880 ? 10 : 0); LI0.push(mk("circle", { cx: x, cy: y + 14, r: 11, fill: BULB[i % 4] }, $("lights0"))); }
+const B0 = [[250, 660, -10], [420, 700, 15], [560, 740, -20], [240, 880, 10], [400, 900, -5], [560, 960, 20], [380, 640, 5], [540, 870, -12]].map(([x, y, r], i) => {
+  const g = mk("g", {}, $("bac0")); mk("circle", { r: 46, fill: "url(#glowG)" }, g); mk("use", { href: "#bac", transform: `rotate(${r}) scale(.7)` }, g); return { g, x, y, ph: rnd() }; });
+// escena 1: marcas del termómetro, bacterias de la placa, luces, nieve, huecos 3-2-1
+for (let i = 0; i < 9; i++) mk("rect", { x: 30, y: -340 + i * 64, width: 22, height: 5, rx: 2, fill: "#8A9AAB" }, $("ticks1"));
+const B1 = []; for (let i = 0; i < 32; i++) { const a = rnd() * Math.PI * 2, r = 30 + Math.sqrt(rnd()) * 160;
+  const g = mk("g", {}, $("bacs1")); mk("circle", { r: 34, fill: "url(#glowG)" }, g); mk("use", { href: "#bac", transform: `rotate(${rnd() * 360}) scale(.55)` }, g); B1.push({ g, x: Math.cos(a) * r, y: Math.sin(a) * r, ph: rnd() }); }
+const LI1 = []; for (let i = 0; i < 12; i++) { const x = 45 + i * 90; const y = 370 - 40 * Math.sin(x / 1080 * Math.PI * 2) * .9 + 18; LI1.push(mk("circle", { cx: x, cy: y, r: 14, fill: BULB[i % 4] }, $("lights1"))); }
+const SN = []; for (let i = 0; i < 26; i++) SN.push({ x: rnd() * 1080, y: rnd() * 1920, s: .5 + rnd(), el: mk("circle", { r: 4 + rnd() * 5, fill: "#FFFFFF", opacity: .5 }, $("snow1")) });
+const SL = [3, 2, 1].map((n, i) => { const g = mk("g", {}, $("slots1")); mk("circle", { r: 70, fill: i === 2 ? "#E2483D" : "#22303D", stroke: "#FFFFFF", "stroke-width": 5 }, g);
+  const tx = mk("text", { y: 28, "text-anchor": "middle", class: "blk", "font-size": 80, fill: "#FFFFFF" }, g); tx.textContent = n; return g; });
+// escena 2: rejilla de 65 neveras (13 x 5), 34 en rojo
+const G2 = []; const order = []; for (let i = 0; i < 65; i++) order.push(i);
+for (let i = 64; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+const redRank = {}; order.slice(0, 34).forEach((k, r) => redRank[k] = r);
+for (let i = 0; i < 65; i++) { const c = i % 13, r = Math.floor(i / 13); const g = mk("g", {}, $("grid2"));
+  const body = mk("rect", { x: -26, y: -42, width: 52, height: 84, rx: 10, fill: "#F4F7FA", stroke: "#9AA6B2", "stroke-width": 3 }, g);
+  mk("rect", { x: -26, y: -12, width: 52, height: 3, fill: "#9AA6B2" }, g); mk("rect", { x: 14, y: -36, width: 4, height: 16, rx: 2, fill: "#9AA6B2" }, g);
+  const th = mk("rect", { x: -14, y: 4, width: 8, height: 28, rx: 4, fill: "#3A86FF" }, g);
+  G2.push({ g, body, th, x: 78 + c * 77, y: 640 + r * 104, red: redRank[i] }); }
+// escena 3: marcas del reloj, vapor, bacterias
+for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; mk("rect", { x: -4, y: -160, width: 8, height: i % 3 ? 14 : 26, rx: 3, fill: "#2D3A46", transform: `rotate(${i * 30})` }, $("ticks3")); }
+const ST3 = []; for (let i = 0; i < 4; i++) ST3.push({ x: -120 + i * 80, el: mk("path", {}, $("steam3")) });
+const B3 = []; for (let i = 0; i < 18; i++) { const g = mk("g", {}, $("bacs3")); mk("circle", { r: 30, fill: "url(#glowG)" }, g); mk("use", { href: "#bac", transform: `rotate(${rnd() * 360}) scale(.45)` }, g);
+  B3.push({ g, x: -150 + rnd() * 300, y: -100 + rnd() * 100, ph: rnd() }); }
+// escena 4: comida que entra volando
+const IT4 = [["cava", 320, 560, .7], ["cava", 390, 560, .7], ["turron", 520, 600, .9], ["cheese", 640, 600, .7], ["prawns", 380, 790, 1.1], ["tup", 590, 795, .7], ["tup", 590, 745, .65], ["prawns", 390, 735, 1], ["tup", 380, 985, .8], ["turron", 600, 980, .9], ["tup", 390, 935, .75], ["cheese", 600, 930, .8], ["cava", 460, 560, .7], ["turron", 560, 560, .8], ["tup", 480, 1120, .8], ["prawns", 480, 1070, 1]];
+const I4 = IT4.map(([d, x, y, s], i) => ({ el: mk("use", { href: "#" + d }, $("items4")), x, y, s, from: i % 2 ? 1200 : -200, rot: (rnd() - .5) * 16 }));
+const B4 = []; for (let i = 0; i < 10; i++) { const g = mk("g", {}, $("bac4")); mk("circle", { r: 44, fill: "url(#glowG)" }, g); mk("use", { href: "#bac", transform: `rotate(${rnd() * 360}) scale(.6)` }, g);
+  B4.push({ g, x: 290 + rnd() * 380, y: 500 + rnd() * 640, ph: rnd() }); }
+// chuleta
+const FITS = []; let fitted = false;
+const RULES = [["icoTherm", "Entre 0 y 5 °C", "ponle un termómetro y míralo"], ["icoFull", "No la llenes hasta arriba", "llena, su temperatura puede subir"], ["icoClock", "Sobras a la nevera antes de 2 h", "no las dejes toda la tarde fuera"], ["icoCal", "Cómelas en 2 días", "o congélalas"]];
+RULES.forEach((r, i) => { const g = mk("g", { transform: `translate(0 ${545 + i * 168})` }, $("rules"));
+  if (i) mk("line", { x1: 110, y1: -84, x2: 970, y2: -84, stroke: "#E9E1D2", "stroke-width": 3 }, g);
+  mk("use", { href: "#" + r[0], transform: "translate(160 0) scale(1.35)" }, g);
+  const a = mk("text", { x: 240, y: -6, class: "blk", "font-size": 50, fill: "#1B232B" }, g); a.textContent = r[1]; FITS.push([a, 740]);
+  const b = mk("text", { class: "mono", x: 242, y: 44, "font-size": 29, fill: "#4A5561" }, g); b.textContent = r[2]; FITS.push([b, 730]); });
+FITS.push([$("sendTxt"), 790]);
+
+// ---------- karaoke ----------
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+const KEEP = ["NEVERA"];
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", class: "blk", "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); ts.textContent = (j ? " " : "") + (KEEP.includes(w[0].replace(/[.,:]$/, "")) ? w[0] : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1660 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// ---------- gancho ----------
+const HOOK = window.__HOOK || ["TU NEVERA A TOPE", "SE *CALIENTA*"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+// termómetro: nivel 0..1 (0.6 = la raya de 5 °C), top y alto del tubo
+function merc(id, bulb, lv, top, h, glow) { const y = top + h * (1 - lv); const e = $(id); e.setAttribute("y", y); e.setAttribute("height", top + h - y + 20);
+  const hot = lv > .6; const col = hot ? "#E2483D" : "#3A86FF"; e.setAttribute("fill", col); $(bulb).setAttribute("fill", col); if (glow) $(glow).setAttribute("opacity", hot ? .75 : 0); }
+function badge(n, t, t0) { show("errBadge", true); $("errTxt").textContent = "ERROR " + n; pop("errBadge", t, t0, 540, 250, .35);
+  [...$("dots").children].forEach((c, i) => c.setAttribute("fill", (3 - i) >= n ? "#1B232B" : "#FFFFFF")); }
+
+window.render = function (t) {
+  if (!fitted) { show("g5", true); FITS.forEach(([e, w]) => fit(e, w)); fitted = true; }
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start;
+  show("world", s === 0); show("vg", s === 0); show("g1", s === 1); show("g2", s === 2); show("g3", s === 3); show("g4", s === 4); show("g5", s === 5);
+  show("errBadge", false);
+  $("srcTxt").setAttribute("opacity", s >= 2 && s <= 4 ? 1 : 0);
+  $("srcTxt").setAttribute("fill", s >= 3 ? "#C9D2DB" : "#C9D2DB");
+  $("brandTxt").setAttribute("fill", s === 0 || s === 3 || s === 4 ? "#2D3A46" : "#FFFFFF");
+
+  if (s === 0) {
+    const zoom = 1 + .05 * clamp(t / 2.6);
+    $("world").setAttribute("transform", `translate(540 900) scale(${zoom}) translate(-540 -900)`);
+    // empuja el táper con esfuerzo
+    const push = Math.sin(t * 7);
+    $("arm0").setAttribute("transform", `translate(${-6 * Math.max(0, push)} ${2 * push})`);
+    $("person").setAttribute("transform", `translate(${860 - 5 * Math.max(0, push)} ${900 + Math.abs(Math.sin(t * 3.5)) * -5})`);
+    $("head").setAttribute("transform", `rotate(${-4 + Math.sin(t * 7) * 2} 0 10)`);
+    $("mouth0").setAttribute("height", 14 + 4 * Math.abs(push));
+    $("sweat").setAttribute("transform", `translate(0 ${((t * 1.4) % 1) * 40})`); $("sweat").setAttribute("opacity", 1 - ((t * 1.4) % 1));
+    // la nevera tiembla, se calienta
+    $("fridge0").setAttribute("transform", `translate(${Math.sin(t * 40) * 1.5 * clamp(t / 1)} 0)`);
+    $("hot0").setAttribute("opacity", .45 * eo((t - .3) / 2.2));
+    merc("merc0", "bulb0", .32 + .5 * eo((t - .1) / 2.0), -130, 320);
+    B0.forEach((b, i) => { const on = clamp((t - .2 - i * .18) / .3); const sc = (.6 + .5 * on) * (1 + .08 * Math.sin(t * 6 + i));
+      b.g.setAttribute("transform", `translate(${b.x + Math.sin(t * 2 + i) * 6} ${b.y + Math.cos(t * 2.3 + i) * 5}) scale(${sc})`); b.g.setAttribute("opacity", on); });
+    LI0.forEach((c, i) => c.setAttribute("opacity", .5 + .5 * Math.sin(t * 6 + i * 1.7)));
+    pop("bubble0", t, -1, 800, 690 + Math.sin(t * 5) * 4, .35, 1);
+    pop("tag0", t, -1, 540, 1330, .35, 1.1 + .02 * Math.sin(t * 6));
+  }
+  if (s === 1) {
+    const tb = W(1, 5) - .12;               // "Tres errores"
+    const outA = eo((t - tb) / .3);
+    show("g1a", outA < 1); show("g1b", t > tb);
+    $("g1a").setAttribute("opacity", 1 - outA);
+    pop("pill1", t, L[1].start + .02, 540, 260, .35);
+    $("therm1").setAttribute("transform", `translate(${270 - 40 * (1 - eo(lt / .4))} 880)`);
+    const lv = .45 + .4 * eo((t - L[1].start) / 1.3) + .02 * Math.sin(t * 9);
+    merc("merc1", "bulb1", lv, -380, 620, "tglow1");
+    pop("dish1", t, L[1].start + .1, 760, 880, .4);
+    const nB = Math.min(32, Math.floor(2 * Math.pow(2, (t - W(1, 2)) / .28)));
+    B1.forEach((b, i) => { const on = i < nB; b.g.setAttribute("opacity", on ? 1 : 0);
+      b.g.setAttribute("transform", `translate(${b.x + Math.sin(t * 3 + i) * 5} ${b.y + Math.cos(t * 2.5 + i) * 5}) scale(${1 + .1 * Math.sin(t * 7 + i)})`); });
+    pop("grow1", t, W(1, 2) - .05, 760, 1180, .35, 1 + .03 * Math.sin(t * 8));
+    // 3 errores
+    if (t > tb) {
+      pop("big3", t, tb, 540, 0, .4); $("big3").setAttribute("transform", `translate(540 ${0}) scale(${eb((t - tb) / .4)}) translate(-540 0)`);
+      $("big3").setAttribute("transform", `translate(540 830) scale(${Math.max(.01, eb((t - tb) / .4)) * (1 + .03 * Math.sin(t * 6))}) translate(-540 -830)`);
+      $("errW").setAttribute("opacity", clamp((t - W(1, 6)) / .2)); $("errSub").setAttribute("opacity", clamp((t - W(1, 9)) / .25));
+      SL.forEach((g, i) => pop(g, t, W(1, 7) + i * .25, 300 + i * 240, 1240, .35, 1 + (i === 2 ? .06 * Math.sin(t * 8) : 0)));
+      LI1.forEach((c, i) => c.setAttribute("opacity", .4 + .6 * Math.abs(Math.sin(t * 4 + i * 1.3))));
+      SN.forEach(n => { n.el.setAttribute("cx", n.x + Math.sin(t + n.y) * 20); n.el.setAttribute("cy", (n.y + t * 90 * n.s) % 1920); });
+    }
+  }
+  if (s === 2) {
+    badge(3, t, L[2].start);
+    const tb = W(2, 5) - .1;   // "Un estudio"
+    const outA = eo((t - tb) / .3);
+    show("g2a", outA < 1); show("g2b", t > tb - .05); $("g2a").setAttribute("opacity", 1 - outA);
+    pop("fr2", t, L[2].start + .05, 540, 820, .4, 1 + .01 * Math.sin(t * 4));
+    $("dial2").setAttribute("transform", `translate(-40 -190) rotate(${Math.sin(t * 5) * 12})`);
+    $("q2").setAttribute("transform", `scale(${1 + .1 * Math.sin(t * 8)})`);
+    const ey = eo((t - W(2, 2)) / .3); $("eyeNo").setAttribute("transform", `translate(-20 120) scale(${Math.max(.01, ey)})`);
+    pop("noLook", t, W(2, 2) - .05, 540, 1250, .35);
+    if (t > tb - .05) {
+      pop("study2", t, tb, 540, 470, .4);
+      const tr = W(2, 12) - .05;       // "más de la mitad"
+      const nRed = Math.floor(34 * clamp((t - tr) / 1.7));
+      G2.forEach((c, i) => { const t0 = W(2, 8) - .3 + i * .012; pop(c.g, t, t0, c.x, c.y + Math.sin(t * 3 + i * .5) * 2, .25);
+        const red = c.red !== undefined && c.red < nRed; c.body.setAttribute("fill", red ? "#FF8A7E" : "#F4F7FA"); c.body.setAttribute("stroke", red ? "#E2483D" : "#9AA6B2");
+        c.th.setAttribute("fill", red ? "#E2483D" : "#3A86FF"); c.th.setAttribute("height", red ? 34 : 18); c.th.setAttribute("y", red ? -2 : 14); });
+      pop("res2", t, tr, 540, 1290, .4, 1 + .02 * Math.sin(t * 7));
+      $("n34").textContent = Math.max(1, nRed);
+    }
+  }
+  if (s === 3) {
+    badge(2, t, L[3].start);
+    pop("clock3", t, L[3].start + .05, 540, 610, .4);
+    const hp = eo((t - W(3, 4)) / 2.2);   // desde "fuera" hasta "horas"
+    $("hM3").setAttribute("transform", `rotate(${hp * 720})`); $("hH3").setAttribute("transform", `rotate(${hp * 60})`);
+    const a1 = hp * 60 * Math.PI / 180; const R = 168;
+    $("arc3").setAttribute("d", hp > 0.001 ? `M0 0 L0 ${-R} A${R} ${R} 0 0 1 ${R * Math.sin(a1)} ${-R * Math.cos(a1)}Z` : "");
+    pop("hrs3", t, W(3, 4) - .1, 540, 860, .3);
+    $("hrsT").textContent = (hp < .5 ? "1" : "2") + " H FUERA"; if (hp < .02) $("hrsT").textContent = "0 H FUERA";
+    pop("plate3", t, L[3].start + .1, 540, 1030, .4);
+    ST3.forEach((s3, i) => { const ph = (t * .8 + i / 4) % 1; s3.el.setAttribute("d", `M${s3.x} ${-90 - ph * 120} q20 -30 0 -60 q-20 -30 0 -60`); s3.el.setAttribute("opacity", (1 - ph) * (1 - hp * .8)); });
+    const nB = Math.floor(18 * hp);
+    B3.forEach((b, i) => { b.g.setAttribute("opacity", i < nB ? 1 : 0); b.g.setAttribute("transform", `translate(${b.x + Math.sin(t * 3 + i) * 4} ${b.y + Math.cos(t * 2 + i) * 4}) scale(${1 + .1 * Math.sin(t * 6 + i)})`); });
+    pop("max3", t, W(3, 7) - .05, 300, 1300, .35, 1 + .03 * Math.sin(t * 8));
+    pop("toFr3", t, W(3, 7) + .2, 760, 1300, .35);
+  }
+  if (s === 4) {
+    pop("worst4", t, L[4].start + .02, 540, 250, .35, 1 + .02 * Math.sin(t * 8));
+    const ti = W(4, 3) - .25;   // "llenarla"
+    I4.forEach((it, i) => { const t0 = ti + i * .16; const p = eo((t - t0) / .35);
+      const x = it.from + (it.x - it.from) * p, y = it.y - 160 * Math.sin(p * Math.PI) * (1 - p * .3);
+      it.el.setAttribute("opacity", t > t0 ? 1 : 0); it.el.setAttribute("transform", `translate(${x} ${y}) rotate(${it.rot * (1 - p) * 4 + it.rot}) scale(${it.s})`); });
+    const full = clamp((t - ti) / (I4.length * .16 + .3));
+    $("hot4").setAttribute("opacity", .55 * full);
+    $("fridge4").setAttribute("transform", `translate(${Math.sin(t * 45) * 2.5 * full} 0)`);
+    merc("merc4", "bulb4", .35 + .5 * full + .015 * Math.sin(t * 10), -300, 500, "tglow4");
+    B4.forEach((b, i) => { const on = clamp((t - ti - .8 - i * .15) / .3); b.g.setAttribute("opacity", on);
+      b.g.setAttribute("transform", `translate(${b.x + Math.sin(t * 3 + i) * 6} ${b.y + Math.cos(t * 2 + i) * 6}) scale(${.8 + .15 * Math.sin(t * 6 + i)})`); });
+    pop("cal4", t, W(4, 8) - .1, 540, 1400, .4, 1 + .02 * Math.sin(t * 6));
+  }
+  if (s === 5) {
+    const p = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p) * 120})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .3));
+    $("sendStrip").setAttribute("opacity", clamp((t - L[5].start - .2) / .3));
+    $("ctaC").setAttribute("opacity", clamp((t - W(5, 3) + .1) / .3));
+  }
+  const cut = (s > 0 && lt < .12);
+  $("flash").setAttribute("opacity", (cut && s !== 5 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  if (s === 5) $("cap").innerHTML = ""; else caption(t);
+};
+</script>
+</body></html>
