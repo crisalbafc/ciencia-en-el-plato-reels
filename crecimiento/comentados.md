@@ -47,3 +47,7 @@
 ## 2026-12-12
 - https://www.instagram.com/reel/Dg0SmzMhz7y/ (cienciadelcampo, 400-500 litros de sangre por cada litro de leche)
 - https://www.instagram.com/reel/Dg0yYZ9RCgB/ (elnutridice, una taza de arándanos al día y el flujo sanguíneo cerebral)
+
+## 2026-12-13
+- https://www.instagram.com/reel/Dg1Wbcipu5b/ (soyrafacarbajal, tamales, pib y destilación ya existían antes de la conquista)
+- https://www.instagram.com/reel/Dg4kjrLo01H/ (beatrizcalidad, el bolso de Balenciaga con forma de bolsa de patatas fritas)
