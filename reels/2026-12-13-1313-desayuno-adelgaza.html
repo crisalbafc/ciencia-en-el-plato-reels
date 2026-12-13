@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6C7FB8"/><stop offset=".55" stop-color="#F6A97A"/><stop offset="1" stop-color="#FFD9A0"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="cardi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F08AB4"/><stop offset="1" stop-color="#C24C7E"/></linearGradient>
+  <linearGradient id="toastG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2C27A"/><stop offset="1" stop-color="#C98A3E"/></linearGradient>
+  <linearGradient id="plateG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D8DEE5"/></linearGradient>
+  <linearGradient id="stewG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9822B"/><stop offset="1" stop-color="#9C4F14"/></linearGradient>
+  <linearGradient id="noonBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4E0"/><stop offset="1" stop-color="#FBD9A6"/></linearGradient>
+  <linearGradient id="nightBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1730"/><stop offset="1" stop-color="#1D2C52"/></linearGradient>
+  <linearGradient id="barW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD27A"/><stop offset="1" stop-color="#E9A23B"/></linearGradient>
+  <linearGradient id="barB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FC1FF"/><stop offset="1" stop-color="#3A86FF"/></linearGradient>
+  <linearGradient id="barR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7A6E"/><stop offset="1" stop-color="#E2483D"/></linearGradient>
+  <linearGradient id="scaleG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F9FB"/><stop offset="1" stop-color="#BFC8D2"/></linearGradient>
+  <linearGradient id="goldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE38A"/><stop offset=".5" stop-color="#FFC23D"/><stop offset="1" stop-color="#C98A12"/></linearGradient>
+  <linearGradient id="cardG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E7ECF2"/></linearGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <radialGradient id="sunGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF3B0" stop-opacity=".95"/><stop offset="1" stop-color="#FFB35C" stop-opacity="0"/></radialGradient>
+  <radialGradient id="spot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".18"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <!-- tostada -->
+  <g id="toast">
+    <path d="M-70 40 L-70 -20 Q-90 -40 -78 -62 Q-60 -86 0 -86 Q60 -86 78 -62 Q90 -40 70 -20 L70 40Z" fill="url(#toastG)" stroke="#7A4A1C" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M-54 30 L-54 -16 Q-70 -32 -60 -50 Q-46 -70 0 -70 Q46 -70 60 -50 Q70 -32 54 -16 L54 30Z" fill="#F8DDA8"/>
+    <path d="M-34 -30 Q0 -48 34 -30 Q40 0 0 6 Q-40 0 -34 -30Z" fill="#FFE27A" stroke="#E9A23B" stroke-width="4"/>
+  </g>
+  <!-- plato -->
+  <g id="plate"><ellipse cx="0" cy="0" rx="150" ry="46" fill="url(#plateG)" stroke="#5C6773" stroke-width="6"/><ellipse cx="0" cy="-4" rx="100" ry="28" fill="none" stroke="#C3CBD4" stroke-width="4"/></g>
+  <!-- iconos chuleta -->
+  <g id="icoGauge"><circle r="34" fill="#3A86FF"/><path d="M-20 10 A22 22 0 0 1 20 10" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M0 10 L0 -14" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/><circle cy="10" r="5" fill="#FFFFFF"/></g>
+  <g id="icoPlate"><circle r="34" fill="#2A9D8F"/><ellipse cy="4" rx="22" ry="10" fill="#FFFFFF"/><path d="M-12 -2 Q0 -18 12 -2" fill="#FFE27A"/><path d="M-26 -22 L26 22" stroke="#1B232B" stroke-width="5" stroke-linecap="round" opacity="0"/></g>
+  <g id="icoScale"><circle r="34" fill="#F7931E"/><rect x="-20" y="-16" width="40" height="34" rx="8" fill="#FFFFFF"/><path d="M-10 -4 A10 10 0 0 1 10 -4" stroke="#F7931E" stroke-width="4" fill="none"/><path d="M0 -4 L6 -12" stroke="#E2483D" stroke-width="3" stroke-linecap="round"/></g>
+  <g id="icoInfo"><circle r="34" fill="#E2483D"/><path d="M0 -22 L22 16 L-22 16Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/><rect x="-3" y="-8" width="6" height="14" rx="3" fill="#E2483D"/><circle cy="11" r="3" fill="#E2483D"/></g>
+</defs>
+
+<!-- ===== escena 0: mamá y el desayuno ===== -->
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <g filter="url(#drop)">
+    <rect x="610" y="190" width="400" height="400" rx="18" fill="#FFFFFF"/>
+    <rect x="628" y="208" width="364" height="364" rx="10" fill="url(#dawn)"/>
+    <g id="sunWin"><circle r="110" fill="url(#sunGlow)"/><circle r="46" fill="#FFE27A" stroke="#FFB35C" stroke-width="6"/></g>
+    <path d="M628 520 Q720 470 810 500 T992 490 V572 H628Z" fill="#6E8B5A"/>
+    <rect x="806" y="208" width="10" height="364" fill="#FFFFFF"/><rect x="628" y="384" width="364" height="10" fill="#FFFFFF"/>
+    <rect x="592" y="590" width="436" height="22" rx="8" fill="#FFFFFF"/>
+  </g>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#tiles)"/>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#wall)" opacity=".25"/>
+
+  <!-- mamá -->
+  <g id="mom" transform="translate(860 905)">
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#cardi)" stroke="#7A2850" stroke-width="5"/>
+    <path d="M-50 150 L50 150 L60 280 L-60 280Z" fill="#FFFFFF" stroke="#C9D2DB" stroke-width="4"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="momHead">
+      <circle cx="0" cy="-92" r="34" fill="#A7ACB5" stroke="#6E737C" stroke-width="5"/>
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-82 14 Q-92 -78 0 -80 Q90 -80 82 14 Q70 -30 30 -40 Q0 -20 -30 -40 Q-70 -30 -82 14Z" fill="#B9BEC6" stroke="#6E737C" stroke-width="4"/>
+      <g fill="none" stroke="#7A2850" stroke-width="5"><circle cx="-26" cy="20" r="20"/><circle cx="26" cy="20" r="20"/><path d="M-6 20 H6"/></g>
+      <path d="M-36 20 q10 -10 20 0 M16 20 q10 -10 20 0" stroke="#22160F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M-44 -8 L-10 -2 M44 -8 L10 -2" stroke="#6E737C" stroke-width="6" stroke-linecap="round"/>
+      <ellipse cx="-34" cy="48" rx="13" ry="7" fill="#F08E86" opacity=".6"/><ellipse cx="34" cy="48" rx="13" ry="7" fill="#F08E86" opacity=".6"/>
+      <ellipse id="momMouth" cx="0" cy="56" rx="16" ry="12" fill="#7A2E1C" stroke="#5A2A1C" stroke-width="3"/>
+    </g>
+    <g id="momArm">
+      <path d="M-80 170 Q-150 200 -215 228" stroke="#C24C7E" stroke-width="44" fill="none" stroke-linecap="round"/>
+      <circle cx="-228" cy="232" r="22" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- encimera y muebles -->
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <rect x="470" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/><rect x="596" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/>
+
+  <!-- desayuno que empuja mamá -->
+  <g id="bfast">
+    <ellipse cx="0" cy="40" rx="180" ry="18" fill="#000" opacity=".25" filter="url(#soft)"/>
+    <use href="#plate" transform="translate(0 20)"/>
+    <use href="#toast" transform="translate(-45 -10) rotate(-8) scale(.6)"/>
+    <use href="#toast" transform="translate(40 -6) rotate(10) scale(.6)"/>
+    <g id="steam0" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity=".8"></g>
+    <!-- taza -->
+    <g transform="translate(150 -20)">
+      <path d="M-34 -40 H34 L28 30 Q0 42 -28 30Z" fill="#E2483D" stroke="#7A2B12" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M32 -22 Q56 -20 52 4 Q48 20 28 18" stroke="#7A2B12" stroke-width="7" fill="none"/>
+      <ellipse cx="0" cy="-40" rx="34" ry="8" fill="#6B3A1E" stroke="#7A2B12" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- chico (mirando a la derecha) -->
+  <g id="person" transform="translate(230 905) scale(-1 1)">
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-60 140 Q0 175 60 140" stroke="#2A4E9F" stroke-width="6" fill="none"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <g>
+        <circle cx="-26" cy="20" r="11" fill="#FFFFFF" stroke="#22160F" stroke-width="3"/><circle cx="26" cy="20" r="11" fill="#FFFFFF" stroke="#22160F" stroke-width="3"/>
+        <circle id="pupL" cx="-30" cy="22" r="6" fill="#22160F"/><circle id="pupR" cx="22" cy="22" r="6" fill="#22160F"/>
+      </g>
+      <path id="brow" d="M-40 -4 L-14 -10 M14 -14 L40 -2" stroke="#22160F" stroke-width="6" stroke-linecap="round"/>
+      <ellipse cx="-30" cy="46" rx="13" ry="7" fill="#F08E86" opacity=".5"/><ellipse cx="36" cy="46" rx="13" ry="7" fill="#F08E86" opacity=".5"/>
+      <path d="M-16 56 q16 -8 32 0" stroke="#7A4A33" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="arm">
+      <path d="M-80 170 Q-170 170 -190 100" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+      <circle cx="-196" cy="86" r="22" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <path d="M-206 70 L-226 40 M-196 66 L-204 32 M-184 68 L-182 36" stroke="#E2A57D" stroke-width="12" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="bubble0">
+    <rect x="-280" y="-80" width="560" height="150" rx="40" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+    <path d="M150 60 L210 130 L90 66Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="94" y="50" width="110" height="16" fill="#FFFFFF"/>
+    <text class="blk" x="0" y="-16" text-anchor="middle" font-size="42" fill="#1B232B">¡DESAYUNA, QUE ES</text>
+    <text class="blk" x="0" y="38" text-anchor="middle" font-size="42" fill="#E2483D">LO MÁS IMPORTANTE!</text>
+  </g>
+</g>
+<rect id="vignR" width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- ===== escena 1: 13 ensayos ===== -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <circle cx="540" cy="860" r="620" fill="url(#spot)"/>
+  <g id="cards1"></g>
+  <g id="cnt1" transform="translate(540 1330)">
+    <text id="cntTxt" x="0" y="40" text-anchor="middle" class="blk" font-size="170" fill="#FFC23D">0</text>
+    <text x="0" y="110" text-anchor="middle" class="mono" font-size="34" fill="#FFFFFF" letter-spacing="3">ENSAYOS ALEATORIZADOS</text>
+  </g>
+  <!-- despertador -->
+  <g id="alarm">
+    <g id="ring" stroke="#FFC23D" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-230 -120 Q-260 -60 -230 0"/><path d="M-270 -150 Q-310 -60 -270 30"/><path d="M230 -120 Q260 -60 230 0"/><path d="M270 -150 Q310 -60 270 30"/></g>
+    <circle cx="-110" cy="-150" r="56" fill="#FFC23D" stroke="#7A5208" stroke-width="8"/><circle cx="110" cy="-150" r="56" fill="#FFC23D" stroke="#7A5208" stroke-width="8"/>
+    <path d="M-110 150 L-150 220 M110 150 L150 220" stroke="#2D3A46" stroke-width="18" stroke-linecap="round"/>
+    <circle r="190" fill="#E2483D" stroke="#7A2B12" stroke-width="10"/>
+    <circle r="158" fill="#FFFDF8" stroke="#7A2B12" stroke-width="6"/>
+    <g id="ticks"></g>
+    <path id="hHand" d="M0 0 L0 -80" stroke="#1B232B" stroke-width="16" stroke-linecap="round"/>
+    <path id="mHand" d="M0 0 L0 -120" stroke="#1B232B" stroke-width="10" stroke-linecap="round"/>
+    <circle r="14" fill="#E2483D"/>
+  </g>
+</g>
+
+<!-- ===== escenas 2-3-4: la línea del día ===== -->
+<g id="gDay">
+  <rect id="bgNoon" width="1080" height="1920" fill="url(#noonBg)"/>
+  <rect id="bgNight" width="1080" height="1920" fill="url(#nightBg)" opacity="0"/>
+  <g id="stars"></g>
+  <!-- línea de tiempo -->
+  <g id="tl">
+    <rect x="130" y="276" width="820" height="16" rx="8" fill="#2D3A46" opacity=".25"/>
+    <rect id="tlFill" x="130" y="276" width="0" height="16" rx="8" fill="#FFC23D"/>
+    <g id="stops"></g>
+    <g id="tlMark"><circle r="46" fill="url(#sunGlow)"/><circle id="tlSun" r="28" fill="#FFE27A" stroke="#E9A23B" stroke-width="6"/><path id="tlMoon" d="M10 -28 A28 28 0 1 0 10 28 A22 22 0 1 1 10 -28Z" fill="#F4F1D0" stroke="#C9C39A" stroke-width="4" opacity="0"/></g>
+  </g>
+  <!-- velocímetro del metabolismo -->
+  <g id="gauge" transform="translate(540 1000)">
+    <path d="M-300 0 A300 300 0 0 1 300 0" stroke="#2D3A46" stroke-width="70" fill="none" opacity=".12"/>
+    <path d="M-300 0 A300 300 0 0 1 -150 -260" stroke="#3A86FF" stroke-width="56" fill="none"/>
+    <path d="M-150 -260 A300 300 0 0 1 150 -260" stroke="#2A9D8F" stroke-width="56" fill="none"/>
+    <path d="M150 -260 A300 300 0 0 1 300 0" stroke="#E2483D" stroke-width="56" fill="none"/>
+    <text class="mono" x="-300" y="60" text-anchor="middle" font-size="30" fill="#1F5FCC">LENTO</text>
+    <text class="mono" x="300" y="60" text-anchor="middle" font-size="30" fill="#B0342B">RÁPIDO</text>
+    <g id="needle"><path d="M-16 0 L0 -250 L16 0Z" fill="#1B232B"/><circle r="34" fill="#1B232B"/><circle r="14" fill="#FFC23D"/></g>
+    <text x="0" y="130" text-anchor="middle" class="blk" font-size="72" fill="#1B232B">METABOLISMO</text>
+  </g>
+  <!-- la comida de mediodía -->
+  <g id="lunch">
+    <g id="ghost" opacity=".5" transform="translate(0 -250)">
+      <ellipse rx="230" ry="70" fill="none" stroke="#E2483D" stroke-width="7" stroke-dasharray="22 14"/>
+      <text y="-90" text-anchor="middle" class="blk" font-size="44" fill="#E2483D">¿DOBLE RACIÓN?</text>
+    </g>
+    <g id="lunchPlate">
+      <ellipse cx="0" cy="50" rx="270" ry="40" fill="#000" opacity=".2" filter="url(#soft)"/>
+      <ellipse rx="250" ry="78" fill="url(#plateG)" stroke="#5C6773" stroke-width="7"/>
+      <ellipse cy="-6" rx="170" ry="48" fill="url(#stewG)" stroke="#7A3A0E" stroke-width="5"/>
+      <circle cx="-60" cy="-16" r="18" fill="#E9A23B"/><circle cx="30" cy="-24" r="16" fill="#6E8B5A"/><circle cx="80" cy="-4" r="14" fill="#E9A23B"/><circle cx="-10" cy="4" r="15" fill="#B33A1F"/>
+      <g id="steam2" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity=".9"></g>
+    </g>
+    <g id="xGhost"><path d="M-60 -60 L60 60 M60 -60 L-60 60" stroke="#E2483D" stroke-width="22" stroke-linecap="round"/></g>
+  </g>
+  <!-- al final del día: barras -->
+  <g id="bars3">
+    <g transform="translate(300 470)"><use href="#plate" transform="translate(0 30) scale(.5)"/><use href="#toast" transform="translate(0 0) scale(.45)"/><text y="110" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">DESAYUNAN</text></g>
+    <g transform="translate(780 470)"><use href="#plate" transform="translate(0 30) scale(.5)"/><text y="110" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">NO DESAYUNAN</text></g>
+    <rect id="bL" x="200" y="1250" width="200" height="0" rx="16" fill="url(#barW)"/>
+    <rect id="bLx" x="200" y="1250" width="200" height="0" rx="16" fill="url(#barR)"/>
+    <rect id="bR" x="680" y="1250" width="200" height="0" rx="16" fill="url(#barB)"/>
+    <rect x="140" y="1250" width="800" height="10" rx="5" fill="#FFFFFF" opacity=".6"/>
+    <text id="kcal" x="300" y="0" text-anchor="middle" class="blk" font-size="76" fill="#FF7A6E">+0</text>
+    <text class="mono" x="540" y="1310" text-anchor="middle" font-size="28" fill="#C9D2DB" letter-spacing="3">CALORÍAS AL DÍA</text>
+  </g>
+  <!-- básculas -->
+  <g id="scales3"></g>
+  <!-- ojo: ensayos cortos -->
+  <g id="warn4">
+    <g id="tri"><path d="M0 -150 L170 140 L-170 140Z" fill="#FFC23D" stroke="#FFFFFF" stroke-width="12" stroke-linejoin="round"/><text y="110" text-anchor="middle" class="blk" font-size="190" fill="#1B232B">!</text></g>
+    <g id="cal4">
+      <rect x="-170" y="-150" width="340" height="300" rx="24" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6"/>
+      <rect x="-170" y="-150" width="340" height="80" rx="24" fill="#E2483D"/><rect x="-170" y="-100" width="340" height="30" fill="#E2483D"/>
+      <circle cx="-90" cy="-150" r="14" fill="#2D3A46"/><circle cx="90" cy="-150" r="14" fill="#2D3A46"/>
+      <text x="0" y="-92" text-anchor="middle" class="mono" font-size="34" fill="#FFFFFF" letter-spacing="4">SEMANA</text>
+      <text id="calN" x="0" y="80" text-anchor="middle" class="blk" font-size="150" fill="#1B232B">1</text>
+      <path id="flip" fill="#F1ECE2" stroke="#2D3A46" stroke-width="4"/>
+    </g>
+  </g>
+  <g id="cards4">
+    <g id="cOk"><rect x="-210" y="-190" width="420" height="380" rx="34" fill="url(#cardG)" stroke="#2A9D8F" stroke-width="8" filter="url(#drop)"/>
+      <use href="#plate" transform="translate(0 0) scale(.75)"/><use href="#toast" transform="translate(0 -30) scale(.7)"/>
+      <text y="130" text-anchor="middle" class="blk" font-size="44" fill="#1F7A6F">NO ES MALO</text></g>
+    <g id="cNo"><rect x="-210" y="-190" width="420" height="380" rx="34" fill="url(#cardG)" stroke="#E2483D" stroke-width="8" filter="url(#drop)"/>
+      <g transform="translate(0 -20) scale(.75)"><rect x="-120" y="-90" width="240" height="180" rx="40" fill="url(#scaleG)" stroke="#2D3A46" stroke-width="7"/><path d="M-60 -20 A60 60 0 0 1 60 -20" stroke="#2D3A46" stroke-width="7" fill="none"/><path d="M0 -20 L30 -66" stroke="#E2483D" stroke-width="8" stroke-linecap="round"/></g>
+      <text y="130" text-anchor="middle" class="blk" font-size="44" fill="#B0342B">¿ADELGAZA? NO</text></g>
+  </g>
+</g>
+
+<!-- ===== escena 5: chuleta ===== -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="930" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#FFC23D"/><rect x="60" y="400" width="960" height="50" fill="#FFC23D"/>
+    <text id="chTitle" x="540" y="375" text-anchor="middle" class="blk" font-size="60" fill="#1B232B">¿EL DESAYUNO ADELGAZA?</text>
+    <text class="mono" x="540" y="425" text-anchor="middle" font-size="30" fill="#7A2B12" letter-spacing="3">LO QUE DICEN 13 ENSAYOS</text>
+    <g id="rules"></g>
+    <text id="foot" class="mono" x="540" y="1190" text-anchor="middle" font-size="21" fill="#6B7682">*Sievert et al., BMJ 2019 · adultos · no es consejo médico</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1270" width="960" height="120" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1330)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text id="sendTxt" x="595" y="1348" text-anchor="middle" class="blk" font-size="48" fill="#FFFFFF">MÁNDASELO A MAMÁ, LA DEL «DESAYUNA»</text>
+  </g>
+  <g id="ctaC">
+    <rect x="190" y="1430" width="700" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1505" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">COMENTA "MITOS"</text>
+    <text class="mono" x="540" y="1600" text-anchor="middle" font-size="28" fill="#FFFFFF" letter-spacing="1">GUÍA GRATIS: LOS 30 MITOS DE LA COMIDA</text>
+    <text class="mono" x="540" y="1700" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">SÍGUEME · CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<g id="tags"></g>
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(930 101)"><rect x="-100" y="-26" width="200" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="4">DESAYUNO</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0">Fuente: Sievert et al., BMJ 2019 · 13 ensayos</text>
+<!-- GANCHO / PORTADA -->
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 47; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function popEl(e, t, t0, x, y, d = .4, extra = "") { const p = eb((t - t0) / d); e.setAttribute("opacity", clamp((t - t0) / .15)); e.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p)}) ${extra}`); }
+
+// ---------- estáticos ----------
+// vapor
+function steam(parent, n, sp, h) { const a = []; for (let i = 0; i < n; i++) a.push({ el: mk("path", {}, parent), x: (i - (n - 1) / 2) * sp, ph: i / n }); return { a, h }; }
+const ST0 = steam($("steam0"), 3, 40, 110), ST2 = steam($("steam2"), 4, 70, 110);
+function drawSteam(S, t, y0) { S.a.forEach((s, i) => { const u = (t * .6 + s.ph) % 1; const y = y0 - u * S.h, w = 14 * Math.sin(t * 3 + i);
+  s.el.setAttribute("d", `M${s.x} ${y} q${w} -25 0 -50 q${-w} -25 0 -50`); s.el.setAttribute("opacity", (Math.sin(Math.PI * u) * .9).toFixed(2)); }); }
+// tarjetas de ensayos
+const CARDS = []; const CPOS = []; [0, 1, 2].forEach(r => { const n = r < 2 ? 5 : 3; for (let c = 0; c < n; c++) CPOS.push([540 + (c - (n - 1) / 2) * 180, 560 + r * 230]); });
+CPOS.forEach((p, i) => { const g = mk("g", { opacity: 0 }, $("cards1"));
+  mk("rect", { x: -70, y: -90, width: 140, height: 180, rx: 14, fill: "url(#cardG)", stroke: "#3A86FF", "stroke-width": 5 }, g);
+  mk("rect", { x: -70, y: -90, width: 140, height: 40, rx: 14, fill: "#3A86FF" }, g); mk("rect", { x: -70, y: -64, width: 140, height: 14, fill: "#3A86FF" }, g);
+  const tx = mk("text", { x: 0, y: -60, "text-anchor": "middle", class: "mono", "font-size": 20, fill: "#FFFFFF", "letter-spacing": 1 }, g); tx.textContent = "ENSAYO";
+  for (let k = 0; k < 3; k++) mk("rect", { x: -50, y: -30 + k * 22, width: 100 - k * 20, height: 9, rx: 4, fill: "#C9D2DB" }, g);
+  [18, 34, 26].forEach((h, k) => mk("rect", { x: -40 + k * 30, y: 70 - h, width: 20, height: h, rx: 4, fill: ["#FFC23D", "#2A9D8F", "#E2483D"][k] }, g));
+  const n = mk("text", { x: 50, y: 80, "text-anchor": "end", class: "blk", "font-size": 26, fill: "#1F5FCC" }, g); n.textContent = i + 1;
+  CARDS.push({ g, x: p[0], y: p[1], r: (rnd() - .5) * 14 }); });
+for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; mk("path", { d: `M${Math.sin(a) * 130} ${-Math.cos(a) * 130} L${Math.sin(a) * 148} ${-Math.cos(a) * 148}`, stroke: "#2D3A46", "stroke-width": i % 3 ? 6 : 12, "stroke-linecap": "round" }, $("ticks")); }
+// línea de tiempo
+const STOPS = [[130, "8:00", "MAÑANA"], [540, "14:00", "MEDIODÍA"], [950, "22:00", "NOCHE"]];
+const STOPT = STOPS.map(s => { const g = mk("g", { transform: `translate(${s[0]} 284)` }, $("stops"));
+  const c = mk("circle", { r: 18, fill: "#FFFFFF", stroke: "#2D3A46", "stroke-width": 5 }, g);
+  const a = mk("text", { y: 70, "text-anchor": "middle", class: "blk", "font-size": 38, fill: "#1B232B" }, g); a.textContent = s[1];
+  const b = mk("text", { y: 108, "text-anchor": "middle", class: "mono", "font-size": 24, fill: "#4A5561", "letter-spacing": 2 }, g); b.textContent = s[2];
+  return { c, a, b }; });
+const STARS = []; for (let i = 0; i < 40; i++) STARS.push({ el: mk("circle", { cx: rnd() * 1080, cy: 400 + rnd() * 1300, r: 2 + rnd() * 3, fill: "#FFFFFF" }, $("stars")), ph: rnd() * 6 });
+// básculas
+function scale(parent, x, label, col) { const g = mk("g", { transform: `translate(${x} 1000)` }, parent);
+  mk("ellipse", { cx: 0, cy: 150, rx: 200, ry: 20, fill: "#000", opacity: .35, filter: "url(#soft)" }, g);
+  mk("rect", { x: -180, y: -130, width: 360, height: 270, rx: 60, fill: "url(#scaleG)", stroke: "#2D3A46", "stroke-width": 8 }, g);
+  mk("rect", { x: -120, y: -100, width: 240, height: 120, rx: 24, fill: "#1B232B" }, g);
+  mk("path", { d: "M-90 0 A90 90 0 0 1 90 0", stroke: "#FFFFFF", "stroke-width": 6, fill: "none", opacity: .6 }, g);
+  for (let k = 0; k <= 6; k++) { const a = -Math.PI / 2 + (k - 3) * Math.PI / 8; mk("path", { d: `M${Math.cos(a) * 78} ${Math.sin(a) * 78 + 0} L${Math.cos(a) * 90} ${Math.sin(a) * 90}`, stroke: "#FFFFFF", "stroke-width": 4 }, g); }
+  const nd = mk("path", { d: "M0 0 L0 -84", stroke: col, "stroke-width": 8, "stroke-linecap": "round" }, g);
+  mk("circle", { r: 10, fill: col }, g);
+  const tx = mk("text", { y: 100, "text-anchor": "middle", class: "blk", "font-size": 40, fill: "#1B232B" }, g); tx.textContent = label;
+  return { g, nd }; }
+const SC_L = scale($("scales3"), 300, "DESAYUNAN", "#E2483D"), SC_R = scale($("scales3"), 780, "NO DESAYUNAN", "#3A86FF");
+
+// etiquetas
+const TAGFIX = [];
+function tag(text, color, opts = {}) {
+  const g = mk("g", { opacity: 0 }, $("tags")); const fs = opts.fs || 32;
+  const tx = mk("text", { class: "mono", x: 0, y: fs * .36, "text-anchor": "middle", "font-size": fs, fill: opts.tc || color, "letter-spacing": 2 }, g); tx.textContent = text;
+  const w = tx.getComputedTextLength() + 70;
+  TAGFIX.push([tx, fs]);
+  g.insertBefore(mk("rect", { x: -w / 2, y: -36 * fs / 32, width: w, height: 72 * fs / 32, rx: 36 * fs / 32, fill: opts.bg || "#FFFFFF", stroke: color, "stroke-width": 5, filter: "url(#drop)" }), tx);
+  return g; }
+const T = {
+  seguro: tag("¿SEGURO?", "#E2483D", { fs: 52 }),
+  bmj: tag("REVISIÓN · BMJ 2019", "#3A86FF", { tc: "#1F5FCC", fs: 36 }),
+  sin: tag("SIN DESAYUNAR", "#E2483D", { fs: 48 }),
+  igual: tag("4 ENSAYOS: SIN DIFERENCIAS", "#2A9D8F", { tc: "#1F7A6F", fs: 36 }),
+  noFrena: tag("NO SE FRENA", "#2A9D8F", { tc: "#1F7A6F", fs: 48 }),
+  noMas: tag("NO COMES MÁS", "#2A9D8F", { tc: "#1F7A6F", fs: 48 }),
+  hambre: tag("NI MÁS HAMBRE POR LA TARDE", "#F7931E", { tc: "#C2650E", fs: 32 }),
+  kcal: tag("+260 KCAL AL DÍA", "#E2483D", { fs: 44 }),
+  kilo: tag("+0,44 KG · CASI MEDIO KILO", "#E2483D", { fs: 38 }),
+  cortos: tag("~7 SEMANAS DE MEDIA", "#FFC23D", { tc: "#8A5A00", fs: 38 }),
+  baja: tag("EVIDENCIA: BAJA", "#E2483D", { fs: 40 }),
+};
+function mkMark(ok) { const g = mk("g", { opacity: 0 }, $("tags"));
+  if (ok) { mk("circle", { r: 56, fill: "#2A9D8F", stroke: "#FFFFFF", "stroke-width": 8 }, g); mk("path", { d: "M-24 0 L-6 20 L28 -20", stroke: "#FFFFFF", "stroke-width": 12, fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round" }, g); }
+  else { mk("circle", { r: 56, fill: "#E2483D", stroke: "#FFFFFF", "stroke-width": 8 }, g); mk("path", { d: "M-22 -22 L22 22 M22 -22 L-22 22", stroke: "#FFFFFF", "stroke-width": 12, "stroke-linecap": "round" }, g); }
+  return g; }
+const OK4 = mkMark(true), NO4 = mkMark(false);
+
+// chuleta
+const FITS = [];
+const RULES = [["icoGauge", "No frena el metabolismo", "saltárselo: sin cambios en 4 ensayos"], ["icoPlate", "No comes más para compensar", "ni más hambre por la tarde"], ["icoScale", "Desayunar sumó ~260 kcal/día", "y casi medio kilo más (0,44 kg)"], ["icoInfo", "No es malo, pero no adelgaza", "ensayos cortos: evidencia baja"]];
+RULES.forEach((r, i) => { const g = mk("g", { transform: `translate(0 ${545 + i * 168})` }, $("rules"));
+  if (i) mk("line", { x1: 110, y1: -84, x2: 970, y2: -84, stroke: "#E9E1D2", "stroke-width": 3 }, g);
+  mk("use", { href: "#" + r[0], transform: "translate(160 0) scale(1.35)" }, g);
+  const a = mk("text", { x: 240, y: -6, class: "blk", "font-size": 50, fill: "#1B232B" }, g); a.textContent = r[1]; FITS.push([a, 740]);
+  const b = mk("text", { class: "mono", x: 242, y: 44, "font-size": 29, fill: "#4A5561" }, g); b.textContent = r[2]; FITS.push([b, 730]); });
+FITS.push([$("sendTxt"), 790], [$("chTitle"), 900], [$("foot"), 880]);
+let inited = false;
+function lateInit() { if (inited) return; inited = true;
+  FITS.forEach(([e, m]) => { e.removeAttribute("textLength"); const w = e.getComputedTextLength(); if (w > m) { e.setAttribute("textLength", m); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } });
+  TAGFIX.forEach(([tx, fs]) => { const w = tx.getComputedTextLength() + 70; const r = tx.previousSibling; r.setAttribute("x", -w / 2); r.setAttribute("width", w); }); }
+
+// ---------- karaoke ----------
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;»]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+const DISP = { "doscientas": "260", "sesenta": "" };
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", class: "blk", "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  let first = true;
+  g.forEach((w, j) => { let s = w[0] in DISP ? DISP[w[0]] : (/^(MITOS)$/.test(w[0]) ? w[0] : w[0].toLowerCase());
+    if (!s) return; if (j === cur && !(w[0] in DISP) && DISP[w[0]] === "") {}
+    const hl = j === cur || (DISP[g[j + 1] && g[j + 1][0]] === "" && j + 1 === cur);
+    const ts = mk("tspan", { fill: hl ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt);
+    ts.textContent = (first ? "" : " ") + s; first = false; });
+  let bb = txt.getBBox(); if (bb.width > 940) { txt.setAttribute("textLength", 940); txt.setAttribute("lengthAdjust", "spacingAndGlyphs"); bb = txt.getBBox(); } const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1640 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// GANCHO
+const HOOK = window.__HOOK || ["¿LA COMIDA MÁS", "*IMPORTANTE* DEL DÍA?"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+window.render = function (t) {
+  lateInit();
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start, D = L[s].dur;
+  const day = s >= 2 && s <= 4;
+  show("world", s === 0); show("vignR", s === 0); show("g1", s === 1); show("gDay", day); show("g5", s === 5);
+  Object.values(T).forEach(e => e.setAttribute("opacity", 0)); [OK4, NO4].forEach(e => e.setAttribute("opacity", 0));
+  $("srcTxt").setAttribute("opacity", s >= 1 && s <= 4 ? 1 : 0);
+  $("srcTxt").setAttribute("fill", s === 2 ? "#4A5561" : "#C9D2DB");
+  $("brandTxt").setAttribute("fill", (s === 0 || s === 2) ? "#2D3A46" : "#FFFFFF");
+
+  if (s === 0) {
+    const zoom = 1 + .05 * clamp(lt / D);
+    $("world").setAttribute("transform", `translate(540 960) scale(${zoom}) translate(-540 -960)`);
+    $("sunWin").setAttribute("transform", `translate(${760 + t * 12} ${470 - t * 40})`);
+    const push = Math.sin(t * 5) * 14;
+    $("bfast").setAttribute("transform", `translate(${560 + push} 1130)`);
+    $("momArm").setAttribute("transform", `translate(${push} 0)`);
+    $("momHead").setAttribute("transform", `rotate(${Math.sin(t * 7) * 3} 0 10)`);
+    $("momMouth").setAttribute("ry", (8 + 6 * Math.abs(Math.sin(t * 12))).toFixed(1));
+    $("head").setAttribute("transform", `rotate(${Math.sin(t * 6) * 6} 0 10)`);
+    $("arm").setAttribute("transform", `rotate(${Math.sin(t * 4) * 4} -80 170)`);
+    drawSteam(ST0, t, -40);
+    const b = 1 + .03 * Math.sin(t * 4);
+    $("bubble0").setAttribute("transform", `translate(640 700) scale(${b})`);
+    popEl(T.seguro, t, -1, 300, 1330, .4, `rotate(${-4 + Math.sin(t * 5) * 2})`);
+  }
+  if (s === 1) {
+    const out = eo((t - W(1, 4) + .1) / .35);
+    let n = 0;
+    CARDS.forEach((c, i) => { const t0 = W(1, 0) + i * .085; const p = eb((t - t0) / .35); if (t >= t0) n = i + 1;
+      c.g.setAttribute("opacity", clamp((t - t0) / .1) * (1 - out));
+      c.g.setAttribute("transform", `translate(${c.x} ${c.y + (1 - clamp((t - t0) / .35)) * 500 + Math.sin(t * 3 + i) * 4}) rotate(${c.r * (1 - p) + Math.sin(t * 2 + i) * 2}) scale(${Math.max(.01, p) * (1 - .4 * out)})`); });
+    $("cntTxt").textContent = n;
+    $("cnt1").setAttribute("opacity", 1 - out);
+    $("cnt1").setAttribute("transform", `translate(540 1330) scale(${1 + (n === 13 ? .05 * Math.sin(t * 9) : 0)})`);
+    if (t < W(1, 4)) popEl(T.bmj, t, W(1, 2), 540, 330, .4);
+    // despertador
+    const ai = eb((t - W(1, 4) + .05) / .45);
+    show("alarm", t > W(1, 4) - .1);
+    const shake = Math.sin(t * 60) * 5;
+    $("alarm").setAttribute("transform", `translate(${540 + shake} 860) scale(${Math.max(.01, ai) * 1.25}) rotate(${Math.sin(t * 40) * 3})`);
+    $("ring").setAttribute("opacity", (.5 + .5 * Math.sin(t * 30)).toFixed(2));
+    const mins = 30 + (t - W(1, 4)) * 20;
+    $("mHand").setAttribute("transform", `rotate(${mins * 6})`); $("hHand").setAttribute("transform", `rotate(${(7 + mins / 60) * 30})`);
+    popEl(T.sin, t, W(1, 7), 540, 1300, .4, `rotate(${-3 + Math.sin(t * 5) * 2})`);
+  }
+  if (day) {
+    // fondo y línea de tiempo
+    const night = eo((t - L[3].start) / .6);
+    $("bgNight").setAttribute("opacity", night.toFixed(2)); $("stars").setAttribute("opacity", night.toFixed(2));
+    STARS.forEach(st => st.el.setAttribute("opacity", (.4 + .6 * Math.abs(Math.sin(t * 2 + st.ph))).toFixed(2)));
+    let mx = 130;
+    if (s === 2) mx = 130 + 410 * eo((t - W(2, 8)) / .8);
+    else mx = 540 + 410 * eo((t - L[3].start) / .9);
+    $("tlFill").setAttribute("width", mx - 130);
+    $("tlMark").setAttribute("transform", `translate(${mx} 284) rotate(${t * 20})`);
+    $("tlSun").setAttribute("opacity", 1 - night); $("tlMoon").setAttribute("opacity", night);
+    STOPT.forEach((o, i) => { const on = mx >= STOPS[i][0] - 2; o.c.setAttribute("fill", on ? "#FFC23D" : "#FFFFFF");
+      o.a.setAttribute("fill", s >= 3 ? "#FFFFFF" : "#1B232B"); o.b.setAttribute("fill", s >= 3 ? "#C9D2DB" : "#4A5561"); });
+    show("tl", s <= 3);
+    show("gauge", s === 2); show("lunch", s === 2); show("bars3", s === 3); show("scales3", s === 3); show("warn4", s === 4); show("cards4", s === 4);
+    if (s === 2) {
+      // velocímetro: amaga con bajar y se queda en su sitio
+      const gi = eb((t - L[2].start) / .45), go = eo((t - W(2, 8) + .05) / .4);
+      $("gauge").setAttribute("transform", `translate(540 ${1000 - 100 * go}) scale(${Math.max(.01, gi) * (1 - .55 * go)})`);
+      $("gauge").setAttribute("opacity", 1 - go);
+      const dip = Math.sin(Math.PI * clamp((t - W(2, 3)) / .9)) * -28;
+      $("needle").setAttribute("transform", `rotate(${dip + Math.sin(t * 9) * 2.5})`);
+      if (t < W(2, 8)) { popEl(T.noFrena, t, W(2, 5), 540, 520, .4, `rotate(${-3 + Math.sin(t * 5) * 2})`); popEl(T.igual, t, W(2, 7), 540, 1260, .4); }
+      // comida de mediodía
+      const li = eb((t - W(2, 8)) / .5);
+      $("lunch").setAttribute("opacity", clamp((t - W(2, 8)) / .2));
+      $("lunchPlate").setAttribute("transform", `translate(0 0) scale(${Math.max(.01, li)})`);
+      $("lunch").setAttribute("transform", `translate(540 ${1020 + Math.sin(t * 2) * 6})`);
+      drawSteam(ST2, t, -40);
+      $("ghost").setAttribute("opacity", (clamp((t - W(2, 10)) / .3) * (.45 + .15 * Math.sin(t * 6))).toFixed(2));
+      const xp = eb((t - W(2, 11)) / .35);
+      $("xGhost").setAttribute("opacity", clamp((t - W(2, 11)) / .12)); $("xGhost").setAttribute("transform", `translate(0 -250) scale(${Math.max(.01, xp)})`);
+      popEl(T.noMas, t, W(2, 12), 540, 1260, .4, `rotate(${-3 + Math.sin(t * 5) * 2})`);
+      popEl(T.hambre, t, W(2, 14), 540, 1380, .4);
+    }
+    if (s === 3) {
+      const bo = eo((t - W(3, 11) + .05) / .35);
+      $("bars3").setAttribute("opacity", 1 - bo);
+      const bg = eo((t - W(3, 4)) / .8), H = 380 * bg;
+      $("bL").setAttribute("y", 1250 - H); $("bL").setAttribute("height", H);
+      $("bR").setAttribute("y", 1250 - H); $("bR").setAttribute("height", H);
+      const xg = eo((t - W(3, 7)) / 1.1), X = 120 * xg;
+      $("bLx").setAttribute("y", 1250 - H - X); $("bLx").setAttribute("height", X > 1 ? X + 16 : 0);
+      $("kcal").textContent = "+" + Math.round(260 * xg); $("kcal").setAttribute("y", 1250 - H - X - 30);
+      $("kcal").setAttribute("opacity", clamp((t - W(3, 7)) / .2));
+      if (t < W(3, 11)) popEl(T.kcal, t, W(3, 9), 540, 1410, .4, `rotate(${-3 + Math.sin(t * 5) * 2})`);
+      // básculas
+      const si = eb((t - W(3, 11) + .05) / .45);
+      $("scales3").setAttribute("opacity", clamp((t - W(3, 11) + .05) / .2));
+      $("scales3").setAttribute("transform", `translate(540 1000) scale(${Math.max(.01, si) * 1.1}) translate(-540 -1000)`);
+      const nl = eo((t - W(3, 12)) / 1.2);
+      SC_L.nd.setAttribute("transform", `rotate(${-20 + 60 * nl + Math.sin(t * 8) * 2})`);
+      SC_R.nd.setAttribute("transform", `rotate(${-20 + 8 * nl + Math.sin(t * 8 + 1) * 2})`);
+      popEl(T.kilo, t, W(3, 13), 540, 1330, .4, `scale(${1 + .04 * Math.sin(t * 8)})`);
+    }
+    if (s === 4) {
+      const wo = eo((t - W(4, 4) + .05) / .4);
+      const wi = eb((t - L[4].start) / .4);
+      $("warn4").setAttribute("opacity", 1 - wo);
+      $("tri").setAttribute("transform", `translate(540 ${560 + Math.sin(t * 6) * 6}) scale(${Math.max(.01, wi) * (1 + .05 * Math.sin(t * 10))})`);
+      const cp = clamp((t - W(4, 1)) / 1.2); const wk = Math.min(7, 1 + Math.floor(cp * 6.99));
+      $("calN").textContent = wk;
+      const ff = (cp * 6.99) % 1; const fh = cp < 1 ? 230 * clamp(1 - ff * 3) : 0;
+      $("flip").setAttribute("d", fh > 2 ? `M-170 -70 H170 V${-70 + fh} Q0 ${-70 + fh + 30} -170 ${-70 + fh}Z` : "");
+      $("cal4").setAttribute("transform", `translate(540 1010) scale(${Math.max(.01, eb((t - W(4, 1)) / .4))})`);
+      if (t < W(4, 4)) { popEl(T.cortos, t, W(4, 3), 540, 1260, .4); popEl(T.baja, t, W(4, 3) + .3, 540, 1370, .4, `rotate(${-3 + Math.sin(t * 5) * 2})`); }
+      const c1 = eb((t - W(4, 4)) / .45), c2 = eb((t - W(4, 8)) / .45);
+      $("cOk").setAttribute("opacity", clamp((t - W(4, 4)) / .15)); $("cOk").setAttribute("transform", `translate(290 ${900 + Math.sin(t * 2) * 6}) scale(${Math.max(.01, c1)})`);
+      $("cNo").setAttribute("opacity", clamp((t - W(4, 8)) / .15)); $("cNo").setAttribute("transform", `translate(790 ${900 + Math.sin(t * 2 + 1) * 6}) scale(${Math.max(.01, c2)})`);
+      popEl(OK4, t, W(4, 6), 430, 740, .4); popEl(NO4, t, W(4, 10), 930, 740, .4);
+    }
+  }
+  if (s === 5) {
+    const p = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p) * 120})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .3));
+    $("sendStrip").setAttribute("opacity", clamp((t - L[5].start - .2) / .3));
+    $("ctaC").setAttribute("opacity", clamp((t - W(5, 3) + .1) / .3));
+  }
+  const cut = (s > 0 && lt < .12);
+  $("flash").setAttribute("opacity", (cut && s !== 5 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  if (s === 5) $("cap").innerHTML = ""; else caption(t);
+};
+</script>
+</body></html>
