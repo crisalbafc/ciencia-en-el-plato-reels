@@ -135,3 +135,12 @@ Seguidores: 6 · Siguiendo: 21 · Publicaciones: 28
 | cava (12/12 20:01, 29 s, 2 h) | 146 | 37 % | 45 % | 0 | 0 |
 | huevos (10/12) | 122 | 22 % | 49 % | 0 | 0 |
 | anisakis (10/12) | 1.260 | 39 % | 26 % | 0 | 0 |
+
+## 13/12 (22:15)
+Seguidores: 7 · Siguiendo: 21 · Publicaciones: 29
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| vitamina C (13/12 20:08, 1 h) | 114 | 22 % | 60 % | 0 | 1 |
+| cava (12/12) | 1.196 | 44 % | 37 % | 1 | 0 |
+| harina (12/12) | 1.282 | 40 % | 32 % | 1 | 1 |
+| anisakis (10/12) | 1.261 | 39 % | 26 % | 0 | 0 |
