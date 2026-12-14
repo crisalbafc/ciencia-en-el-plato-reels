@@ -51,3 +51,7 @@
 ## 2026-12-13
 - https://www.instagram.com/reel/Dg1Wbcipu5b/ (soyrafacarbajal, tamales, pib y destilación ya existían antes de la conquista)
 - https://www.instagram.com/reel/Dg4kjrLo01H/ (beatrizcalidad, el bolso de Balenciaga con forma de bolsa de patatas fritas)
+
+## 2026-12-14
+- https://www.instagram.com/reel/Dg6c88-ItWj/ (soyrafacarbajal, embutidos caseros sin nitritos y riesgo de botulismo)
+- https://www.instagram.com/reel/Dg5TMUWIvE3/ (farmaceuticofernandez, niños en Quebec a -1 °C: el frío no resfría)
