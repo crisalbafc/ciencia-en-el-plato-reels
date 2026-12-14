@@ -144,3 +144,13 @@ Seguidores: 7 · Siguiendo: 21 · Publicaciones: 29
 | cava (12/12) | 1.196 | 44 % | 37 % | 1 | 0 |
 | harina (12/12) | 1.282 | 40 % | 32 % | 1 | 1 |
 | anisakis (10/12) | 1.261 | 39 % | 26 % | 0 | 0 |
+
+## 14/12 (22:15)
+Seguidores: 7 · Siguiendo: 21 · Publicaciones: 31
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| langostinos (14/12 20:02, 1 h) | 259 | 46 % | 24 % | 0 | 0 |
+| nevera (14/12 14:02) | 140 | 27 % | 41 % | 0 | 0 |
+| vitamina C (13/12) | 132 | 23 % | 57 % | 0 | 1 |
+| cava (12/12) | 1.198 | 44 % | 37 % | 1 | 0 |
+| harina (12/12) | 1.283 | 40 % | 32 % | 1 | 1 |
