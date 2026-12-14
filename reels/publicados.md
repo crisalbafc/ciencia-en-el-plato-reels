@@ -31,3 +31,5 @@
 - 2026-12-10-0920-vitamina-c-resfriado.txt · publicado 13/12 20:08 · https://www.instagram.com/reel/Dg5l6LoRv03/
 - 2026-12-12-1317-nevera-llena.txt · publicado 14/12 14:02 · https://www.instagram.com/reel/Dg7g0w3A528/
 - 2026-12-13-0913-langostinos-congelados.txt · publicado 14/12 20:02 · https://www.instagram.com/reel/Dg8KBhKOp_S/
+- 2026-12-14-0913-aluminio-limon.txt · programado 15/12 14:00
+- 2026-12-12-0930-azucar-cancer.txt · programado 15/12 20:00
