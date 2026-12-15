@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8EC5F0"/><stop offset="1" stop-color="#D8ECFA"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="cardi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F29BBE"/><stop offset="1" stop-color="#C9577F"/></linearGradient>
+  <linearGradient id="hairG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2F2F2"/><stop offset="1" stop-color="#BFC3C8"/></linearGradient>
+  <radialGradient id="eggG" cx=".36" cy=".32" r=".8"><stop offset="0" stop-color="#FFF7EC"/><stop offset=".55" stop-color="#F1D4AE"/><stop offset="1" stop-color="#C99A68"/></radialGradient>
+  <radialGradient id="yolkG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#FFE27A"/><stop offset=".6" stop-color="#FFB21E"/><stop offset="1" stop-color="#E58A00"/></radialGradient>
+  <linearGradient id="waterG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9EDBFF" stop-opacity=".28"/><stop offset="1" stop-color="#3FA7E8" stop-opacity=".45"/></linearGradient>
+  <linearGradient id="labG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF5FF"/><stop offset="1" stop-color="#C9E2F5"/></linearGradient>
+  <radialGradient id="darkG" cx=".5" cy=".45" r=".8"><stop offset="0" stop-color="#1D2A38"/><stop offset="1" stop-color="#0B121A"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <linearGradient id="scanG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5CF2FF" stop-opacity="0"/><stop offset=".8" stop-color="#5CF2FF" stop-opacity=".35"/><stop offset="1" stop-color="#E8FFFF" stop-opacity="1"/></linearGradient>
+  <linearGradient id="salG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9DB0"/><stop offset="1" stop-color="#E2483D"/></linearGradient>
+  <linearGradient id="bowlG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3A86FF"/><stop offset=".35" stop-color="#8DB8FF"/><stop offset="1" stop-color="#2A62C9"/></linearGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <!-- huevo: punta arriba, culo (romo) abajo -->
+  <path id="eggP" d="M0 -72 C38 -72 58 -14 58 20 C58 56 32 76 0 76 C-32 76 -58 56 -58 20 C-58 -14 -38 -72 0 -72Z"/>
+  <clipPath id="eggClip"><use href="#eggP"/></clipPath>
+  <g id="egg"><use href="#eggP" fill="url(#eggG)" stroke="#6B4A2B" stroke-width="5"/><ellipse cx="-22" cy="-16" rx="11" ry="24" fill="#FFFFFF" opacity=".55" transform="rotate(18 -22 -16)"/><g fill="#B8875A" opacity=".35"><circle cx="18" cy="30" r="2.5"/><circle cx="30" cy="8" r="2"/><circle cx="-8" cy="48" r="2"/></g></g>
+  <!-- salmonela -->
+  <g id="sal"><g stroke="#B0302A" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M-14 -6 q-8 -8 -2 -16 M14 6 q8 8 2 16 M-4 -8 q2 -10 -6 -14 M6 8 q-2 10 6 14 M14 -6 q10 -4 12 -14 M-14 6 q-10 4 -12 14"/></g><rect x="-18" y="-8" width="36" height="16" rx="8" fill="url(#salG)" stroke="#7A1E19" stroke-width="2.5"/><rect x="-12" y="-5" width="14" height="4" rx="2" fill="#FFFFFF" opacity=".6"/></g>
+  <g id="drop1"><path d="M0 -16 C8 -4 10 2 10 6 A10 10 0 0 1 -10 6 C-10 2 -8 -4 0 -16Z" fill="#5BC0FF" stroke="#1F6FA8" stroke-width="2.5"/><ellipse cx="-3" cy="3" rx="2.5" ry="4" fill="#FFFFFF" opacity=".8"/></g>
+  <g id="spark"><path d="M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4Z" fill="#FFF4C2"/></g>
+  <!-- iconos chuleta -->
+  <g id="icoFloat"><circle r="34" fill="#3A86FF"/><rect x="-22" y="-2" width="44" height="22" rx="4" fill="#9EDBFF"/><g transform="translate(0 -4) rotate(180) scale(.24)"><use href="#egg"/></g><path d="M-22 -2 h44" stroke="#FFFFFF" stroke-width="3"/></g>
+  <g id="icoBac"><circle r="34" fill="#E2483D"/><g transform="scale(1.1)"><rect x="-18" y="-8" width="36" height="16" rx="8" fill="#FFFFFF"/><g stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M-14 -6 q-8 -8 -2 -16 M14 6 q8 8 2 16 M14 -6 q10 -4 12 -14 M-14 6 q-10 4 -12 14"/></g></g></g>
+  <g id="icoCal"><circle r="34" fill="#2A9D8F"/><rect x="-18" y="-16" width="36" height="34" rx="5" fill="#FFFFFF"/><rect x="-18" y="-16" width="36" height="10" rx="4" fill="#1F7A6F"/><g fill="#2A9D8F"><rect x="-12" y="-1" width="7" height="6"/><rect x="-2" y="-1" width="7" height="6"/><rect x="8" y="-1" width="5" height="6"/><rect x="-12" y="8" width="7" height="6"/></g></g>
+  <g id="icoNose"><circle r="34" fill="#F7B500"/><path d="M-4 -20 Q-2 2 -12 10 Q-6 16 4 12" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M10 -14 q6 4 0 8 q-6 4 0 8 M18 -10 q6 4 0 8 q-6 4 0 8" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+  <g id="xStamp"><circle r="62" fill="#E2483D" opacity=".18"/><path d="M-40 -40 L40 40 M40 -40 L-40 40" stroke="#E2483D" stroke-width="18" stroke-linecap="round"/></g>
+</defs>
+
+<!-- ===== escena 0: la abuela y el huevo que flota ===== -->
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <g filter="url(#drop)">
+    <rect x="70" y="300" width="360" height="300" rx="18" fill="#FFFFFF"/>
+    <rect x="86" y="316" width="328" height="268" rx="10" fill="url(#sky)"/>
+    <circle cx="340" cy="390" r="40" fill="#FFD36B"/>
+    <path d="M86 540 Q170 490 250 528 T414 515 V584 H86Z" fill="#9CC79A"/>
+    <rect x="245" y="316" width="10" height="268" fill="#FFFFFF"/>
+  </g>
+  <rect x="0" y="640" width="1080" height="540" fill="url(#tiles)"/>
+  <rect x="0" y="640" width="1080" height="540" fill="url(#wall)" opacity=".25"/>
+  <!-- abuela -->
+  <g id="abuela" transform="translate(850 930)">
+    <path d="M-125 260 Q-125 110 0 100 Q125 110 125 260Z" fill="url(#cardi)" stroke="#7E2E4E" stroke-width="5"/>
+    <path d="M-12 112 L-30 250 M12 112 L30 250" stroke="#A63E66" stroke-width="5"/>
+    <g fill="#FFFFFF" stroke="#7E2E4E" stroke-width="2"><circle cx="-36" cy="170" r="6"/><circle cx="-40" cy="215" r="6"/></g>
+    <path d="M-50 120 Q0 150 50 120" stroke="#FFFFFF" stroke-width="10" fill="none"/>
+    <rect x="-22" y="62" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="abHead">
+      <circle cx="0" cy="0" r="76" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <circle cx="0" cy="-92" r="34" fill="url(#hairG)" stroke="#8A9097" stroke-width="4"/>
+      <path d="M-80 0 Q-90 -84 0 -82 Q90 -84 80 0 Q70 -44 30 -50 Q0 -36 -30 -50 Q-70 -44 -80 0Z" fill="url(#hairG)" stroke="#8A9097" stroke-width="4"/>
+      <g fill="none" stroke="#7E2E4E" stroke-width="5"><circle cx="-28" cy="8" r="20"/><circle cx="28" cy="8" r="20"/><path d="M-8 8 h16"/></g>
+      <circle id="abEyeL" cx="-28" cy="10" r="7" fill="#22160F"/><circle id="abEyeR" cx="28" cy="10" r="7" fill="#22160F"/>
+      <path d="M-46 -20 q16 -8 30 -2 M16 -22 q16 -6 30 2" stroke="#8A9097" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-44" cy="40" rx="12" ry="7" fill="#F08E86" opacity=".55"/><ellipse cx="44" cy="40" rx="12" ry="7" fill="#F08E86" opacity=".55"/>
+      <path id="abMouth" d="M-18 46 q18 16 36 0" stroke="#7A4A33" stroke-width="5" fill="#B04A3A" stroke-linecap="round"/>
+    </g>
+    <g id="abArm">
+      <path d="M-90 150 Q-170 120 -238 70" stroke="url(#cardi)" stroke-width="42" fill="none" stroke-linecap="round"/>
+      <circle cx="-246" cy="64" r="22" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <path d="M-262 56 L-300 40" stroke="#E2A57D" stroke-width="13" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <!-- huevera -->
+  <g transform="translate(620 1172)">
+    <ellipse cx="0" cy="0" rx="110" ry="12" fill="#000" opacity=".25" filter="url(#soft)"/>
+    <g transform="translate(-60 -40) scale(.5)"><use href="#egg"/></g><g transform="translate(-4 -44) scale(.52)"><use href="#egg"/></g>
+    <path d="M-100 -26 H90 L80 0 H-90Z" fill="#B9A58A" stroke="#6B5A44" stroke-width="5" stroke-linejoin="round"/>
+    <g fill="#A38E72"><circle cx="-60" cy="-14" r="8"/><circle cx="-4" cy="-14" r="8"/><circle cx="50" cy="-14" r="8"/></g>
+  </g>
+  <g id="glass0"></g>
+  <g id="splash0"></g>
+  <g id="bubble0" opacity="0">
+    <rect x="-230" y="-56" width="460" height="112" rx="40" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+    <path d="M90 50 L120 100 L130 50Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/><rect x="84" y="44" width="52" height="12" fill="#FFFFFF"/>
+    <text id="bub0T" x="0" y="16" text-anchor="middle" class="blk" font-size="42" fill="#E2483D">¡SI FLOTA, A LA BASURA!</text>
+  </g>
+  <g id="tag0" opacity="0">
+    <rect x="-200" y="-36" width="400" height="72" rx="36" fill="#FFFFFF" stroke="#3A86FF" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="11" text-anchor="middle" font-size="32" fill="#1F5FCC" letter-spacing="2">¿Y SI SE HUNDE?</text>
+  </g>
+</g>
+<rect width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- ===== escena 1: ¿qué harías tú? tres vasos ===== -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="url(#darkG)"/>
+  <g id="bgSp1"></g>
+  <text id="q1" x="540" y="610" text-anchor="middle" class="blk" font-size="92" fill="#FFFFFF" opacity="0">¿CUÁL <tspan fill="#FFC23D">TIRARÍAS?</tspan></text>
+  <g id="glasses1"></g>
+  <g id="timer1" opacity="0" transform="translate(540 1440)">
+    <circle r="74" fill="#0E1620" stroke="#2D3A46" stroke-width="14"/>
+    <path id="timerArc" d="" stroke="#FFC23D" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <text id="timerN" y="24" text-anchor="middle" class="blk" font-size="70" fill="#FFFFFF">3</text>
+    <text class="mono" y="126" text-anchor="middle" font-size="30" fill="#FFC23D" letter-spacing="6">PIÉNSALO</text>
+  </g>
+</g>
+
+<!-- ===== escena 2: corte del huevo: pierde agua, crece la cámara de aire ===== -->
+<g id="g2">
+  <rect width="1080" height="1920" fill="url(#labG)"/>
+  <g opacity=".35" stroke="#9DC3E0" stroke-width="2"><g id="grid2"></g></g>
+  <g id="cal2" transform="translate(850 720)" filter="url(#drop)">
+    <rect x="-110" y="-80" width="220" height="170" rx="20" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5"/>
+    <rect x="-110" y="-80" width="220" height="50" rx="20" fill="#E2483D"/><rect x="-110" y="-50" width="220" height="20" fill="#E2483D"/>
+    <g fill="#2D3A46"><rect x="-60" y="-96" width="12" height="34" rx="6"/><rect x="48" y="-96" width="12" height="34" rx="6"/></g>
+    <text class="mono" y="-42" text-anchor="middle" font-size="24" fill="#FFFFFF" letter-spacing="3">PASAN</text>
+    <text id="calN" y="52" text-anchor="middle" class="blk" font-size="54" fill="#1B232B">DÍA 1</text>
+    <path id="calPage" d="" fill="#F1EDE4" stroke="#2D3A46" stroke-width="3"/>
+  </g>
+  <g id="bigEgg2" transform="translate(400 1030)">
+    <ellipse cx="0" cy="250" rx="190" ry="24" fill="#000" opacity=".18" filter="url(#soft)"/>
+    <g transform="scale(3.05) rotate(180)">
+      <use href="#eggP" fill="#FFFDF7"/>
+      <g clip-path="url(#eggClip)">
+        <ellipse cx="0" cy="8" rx="48" ry="58" fill="#EAF6FF" opacity=".7"/>
+        <circle id="yolk2" cx="0" cy="-2" r="27" fill="url(#yolkG)" stroke="#C97A00" stroke-width="2"/>
+        <ellipse id="air2" cx="0" cy="80" rx="56" ry="8" fill="#D6EEFF" stroke="#3A86FF" stroke-width="2.4" stroke-dasharray="5 4"/>
+      </g>
+      <use href="#eggP" fill="none" stroke="#C99A68" stroke-width="6"/>
+      <use href="#eggP" fill="none" stroke="#6B4A2B" stroke-width="1.6"/>
+      <g id="pores2" fill="#6B4A2B"></g>
+    </g>
+    <g id="drops2"></g>
+  </g>
+  <g id="mini2"></g>
+  <g id="tagOld" opacity="0"><rect x="-230" y="-38" width="460" height="76" rx="38" fill="#FFFFFF" stroke="#7B2CBF" stroke-width="5" filter="url(#drop)"/><text class="mono" x="0" y="12" text-anchor="middle" font-size="34" fill="#7B2CBF" letter-spacing="2">FLOTA = VIEJO</text></g>
+  <g id="tagWater" opacity="0"><rect x="-200" y="-36" width="400" height="72" rx="36" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="5" filter="url(#drop)"/><text class="mono" x="0" y="11" text-anchor="middle" font-size="30" fill="#1F6FA8" letter-spacing="2">PIERDE AGUA</text></g>
+  <g id="tagAir" opacity="0"><rect x="-210" y="-36" width="420" height="72" rx="36" fill="#3A86FF" stroke="#FFFFFF" stroke-width="5" filter="url(#drop)"/><text class="mono" x="0" y="11" text-anchor="middle" font-size="30" fill="#FFFFFF" letter-spacing="2">CÁMARA DE AIRE</text></g>
+  <path id="airArrow" d="M400 742 L400 806" stroke="#3A86FF" stroke-width="8" stroke-linecap="round" opacity="0"/>
+  <g id="tagOk" opacity="0"><rect x="-300" y="-44" width="600" height="88" rx="44" fill="#2A9D8F" stroke="#FFFFFF" stroke-width="5" filter="url(#drop)"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">✓ PUEDE ESTAR BIEN</text></g>
+  <g id="tagUsda" opacity="0"><rect x="-150" y="-26" width="300" height="52" rx="26" fill="#1B232B"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#FFFFFF" letter-spacing="3">SEGÚN EL USDA</text></g>
+</g>
+
+<!-- ===== escena 3: hundirse no te salva: escáner ===== -->
+<g id="g3">
+  <rect width="1080" height="1920" fill="url(#darkG)"/>
+  <g id="bgSp3"></g>
+  <g id="glass3"></g>
+  <g id="egg3">
+    <g id="egg3in" clip-path="url(#scanClip)">
+      <g id="egg3inner"></g>
+    </g>
+  </g>
+  <rect id="scanBar" x="0" y="760" width="120" height="580" fill="url(#scanG)" opacity="0"/>
+  <g id="tag3a" opacity="0"><rect x="-260" y="-40" width="520" height="80" rx="40" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="5" filter="url(#drop)"/><text id="tag3aT" class="blk" x="0" y="15" text-anchor="middle" font-size="42" fill="#1F7A6F">SE HUNDE ✓</text></g>
+  <g id="tag3b" opacity="0"><rect x="-230" y="-38" width="460" height="76" rx="38" fill="#FFFFFF" stroke="#3A86FF" stroke-width="5" filter="url(#drop)"/><text class="mono" x="0" y="12" text-anchor="middle" font-size="34" fill="#1F5FCC" letter-spacing="2">HUEVO FRESCO</text></g>
+  <g id="tagSal" opacity="0"><rect x="-230" y="-42" width="460" height="84" rx="42" fill="#E2483D" stroke="#FFFFFF" stroke-width="5" filter="url(#drop)"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="1">SALMONELA</text></g>
+  <g id="tagNoSee" opacity="0"><rect x="-260" y="-34" width="520" height="68" rx="34" fill="#FFFFFF" stroke="#E2483D" stroke-width="5" filter="url(#drop)"/>
+    <g transform="translate(-205 0)"><path d="M-24 0 Q0 -20 24 0 Q0 20 -24 0Z" fill="none" stroke="#E2483D" stroke-width="4"/><circle r="7" fill="#E2483D"/><path d="M-22 -18 L22 18" stroke="#E2483D" stroke-width="5" stroke-linecap="round"/></g>
+    <text class="mono" x="24" y="11" text-anchor="middle" font-size="30" fill="#E2483D" letter-spacing="2">EL VASO NO LA VE</text></g>
+</g>
+
+<!-- ===== escena 4: lo fiable ===== -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="url(#darkG)"/>
+  <g id="glasses4"></g>
+  <g id="xs4"></g>
+  <g id="pill4" opacity="0"><rect x="-300" y="-40" width="600" height="80" rx="40" fill="#E2483D"/><text x="0" y="15" text-anchor="middle" class="blk" font-size="40" fill="#FFFFFF">EL VASO NO DECIDE</text></g>
+  <g id="tiles4"></g>
+</g>
+
+<!-- ===== escena 5: chuleta ===== -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="930" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#FFC23D"/><rect x="60" y="400" width="960" height="50" fill="#FFC23D"/>
+    <text id="chTitle" x="540" y="375" text-anchor="middle" class="blk" font-size="60" fill="#1B232B">HUEVOS: EL TRUCO DEL VASO</text>
+    <text class="mono" x="540" y="425" text-anchor="middle" font-size="30" fill="#7A2B12" letter-spacing="3">LO QUE DICE LA CIENCIA</text>
+    <g id="rules"></g>
+    <text id="chFoot" class="mono" x="540" y="1190" text-anchor="middle" font-size="22" fill="#6B7682">*USDA-FSIS · Madrid Salud · divulgación, no es consejo médico</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1270" width="960" height="120" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1330)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text id="sendTxt" x="595" y="1348" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">MÁNDASELO A TU ABUELA, LA DEL VASO</text>
+  </g>
+  <g id="ctaC">
+    <rect x="240" y="1440" width="600" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1515" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">SÍGUEME</text>
+    <text class="mono" x="540" y="1620" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(930 101)"><rect x="-90" y="-26" width="180" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="5">HUEVOS</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0">Fuentes: USDA-FSIS "Shell Eggs from Farm to Table" · Madrid Salud</text>
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient>
+  <clipPath id="scanClip"><rect id="scanRect" x="0" y="0" width="0" height="1920"/></clipPath></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 37; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function pop(id, t, t0, x, y, d = .4, s0 = 1) { const e = typeof id === "string" ? $(id) : id; const p = eb((t - t0) / d); e.setAttribute("opacity", clamp((t - t0) / .15)); e.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p) * s0})`); }
+const fit = (e, w) => { e.removeAttribute("textLength"); if (e.getComputedTextLength() > w) { e.setAttribute("textLength", w); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+
+// ---------- vaso de agua (fondo, huevo, agua delante, contorno) ----------
+function glass(parent, cx, by, w, h) {
+  const g = mk("g", {}, parent); const top = by - h, bw = w * .82, surf = top + h * .17;
+  const P = (y0, y1) => { const k0 = (y0 - top) / h, k1 = (y1 - top) / h; const w0 = lerp(w, bw, k0) / 2, w1 = lerp(w, bw, k1) / 2; return `M${cx - w0} ${y0} L${cx + w0} ${y0} L${cx + w1} ${y1} L${cx - w1} ${y1}Z`; };
+  mk("ellipse", { cx, cy: by + 4, rx: w * .55, ry: 16, fill: "#000", opacity: .25, filter: "url(#soft)" }, g);
+  mk("path", { d: P(top, by), fill: "#FFFFFF", opacity: .18 }, g);
+  const eggG = mk("g", {}, g);
+  mk("path", { d: P(surf, by), fill: "url(#waterG)" }, g);
+  const sw = lerp(w, bw, (surf - top) / h) / 2;
+  const surfE = mk("ellipse", { cx, cy: surf, rx: sw, ry: w * .07, fill: "#CFEFFF", opacity: .75, stroke: "#FFFFFF", "stroke-width": 3 }, g);
+  const rip = mk("g", {}, g);
+  mk("path", { d: P(top, by), fill: "none", stroke: "#2D3A46", "stroke-width": 6, "stroke-linejoin": "round" }, g);
+  mk("ellipse", { cx, cy: top, rx: w / 2, ry: w * .08, fill: "none", stroke: "#2D3A46", "stroke-width": 5 }, g);
+  mk("rect", { x: cx - w * .36, y: top + 30, width: 14, height: h * .7, rx: 7, fill: "#FFFFFF", opacity: .5 }, g);
+  mk("rect", { x: cx - bw / 2 + 4, y: by - 22, width: bw - 8, height: 18, rx: 6, fill: "#FFFFFF", opacity: .35 }, g);
+  return { g, eggG, cx, by, top, surf, w, h, surfE, sw, rip, egg: mk("use", { href: "#egg" }, eggG) };
+}
+// posiciones del huevo: 0 tumbado en el fondo, 1 de pie, 2 flotando
+function eggPose(G, s, pose, t, ph = 0) {
+  const lie = { x: G.cx, y: G.by - 58 * s - 8, r: 90 }, up = { x: G.cx, y: G.by - 72 * s - 8, r: 180 }, fl = { x: G.cx + Math.sin(t * 1.7 + ph) * 6, y: G.surf + 30 * s + Math.sin(t * 2.3 + ph) * 5, r: 196 + Math.sin(t * 1.9 + ph) * 6 };
+  let a, b, k;
+  if (pose <= 1) { a = lie; b = up; k = pose; } else { a = up; b = fl; k = pose - 1; }
+  return { x: lerp(a.x, b.x, k), y: lerp(a.y, b.y, k), r: lerp(a.r, b.r, k) };
+}
+function setEgg(G, s, p) { G.egg.setAttribute("transform", `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${p.r.toFixed(1)}) scale(${s})`); }
+function ripples(G, t, on) { G.rip.innerHTML = ""; if (!on) return; for (let i = 0; i < 3; i++) { const k = ((t * .8 + i / 3) % 1); mk("ellipse", { cx: G.cx, cy: G.surf, rx: 20 + k * G.sw * .9, ry: 4 + k * 12, fill: "none", stroke: "#FFFFFF", "stroke-width": 3, opacity: (1 - k) * .8 }, G.rip); } G.surfE.setAttribute("ry", G.w * .07 + Math.sin(t * 3) * 2); }
+
+// ---------- estáticos ----------
+const G0 = glass($("glass0"), 340, 1172, 300, 480);
+const SPL0 = []; for (let i = 0; i < 0; i++) SPL0.push({ el: mk("use", { href: "#drop1" }, $("splash0")), a: -Math.PI / 2 + (rnd() - .5) * 2.2, v: 160 + rnd() * 120 });
+const BG1 = []; for (let i = 0; i < 18; i++) BG1.push({ el: mk("use", { href: "#spark", opacity: .25 }, $("bgSp1")), x: rnd() * 1080, y: 300 + rnd() * 1400, ph: rnd() * 6 });
+const G1 = [200, 540, 880].map(cx => glass($("glasses1"), cx, 1290, 250, 430));
+const LBL1 = ["A · SE HUNDE", "B · DE PIE", "C · FLOTA"].map((s, i) => { const g = mk("g", { opacity: 0 }, $("glasses1"));
+  mk("rect", { x: -150, y: -32, width: 300, height: 64, rx: 32, fill: ["#2A9D8F", "#F7B500", "#E2483D"][i] }, g);
+  const tx = mk("text", { x: 0, y: 11, "text-anchor": "middle", class: "mono", "font-size": 28, fill: "#FFFFFF", "letter-spacing": 1 }, g); tx.textContent = s; return g; });
+for (let x = 0; x <= 1080; x += 60) mk("line", { x1: x, y1: 0, x2: x, y2: 1920 }, $("grid2"));
+for (let y = 0; y <= 1920; y += 60) mk("line", { x1: 0, y1: y, x2: 1080, y2: y }, $("grid2"));
+for (let i = 0; i < 26; i++) { const a = i / 26 * Math.PI * 2; const x = Math.sin(a) * 58 * .97, y = 20 - Math.cos(a) * 56; mk("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: 1.4 }, $("pores2")); }
+// gotas que salen por los poros (coordenadas globales relativas al centro del huevo grande)
+const DR2 = []; for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2 + .2; DR2.push({ el: mk("g", {}, $("drops2")), a, ph: rnd() }); mk("use", { href: "#drop1", transform: "scale(1.5)" }, DR2[i].el); if (i % 3 === 0) { const tx = mk("text", { x: 18, y: -10, class: "mono", "font-size": 22, fill: "#1F6FA8" }, DR2[i].el); tx.textContent = "H₂O"; } }
+const G2 = glass($("mini2"), 860, 1290, 220, 400);
+const BG3 = []; for (let i = 0; i < 18; i++) BG3.push({ el: mk("use", { href: "#spark", opacity: .2 }, $("bgSp3")), x: rnd() * 1080, y: 300 + rnd() * 1400, ph: rnd() * 6 });
+const G3 = glass($("glass3"), 540, 1330, 340, 600);
+// interior del huevo escaneado
+(() => { const g = mk("g", { transform: "translate(540 1050) scale(3.3) rotate(180)" }, $("egg3inner"));
+  mk("use", { href: "#eggP", fill: "#FFFDF7", stroke: "#6B4A2B", "stroke-width": 2 }, g);
+  const c = mk("g", { "clip-path": "url(#eggClip)" }, g);
+  mk("ellipse", { cx: 0, cy: 8, rx: 48, ry: 58, fill: "#EAF6FF", opacity: .7 }, c);
+  mk("circle", { cx: 0, cy: -2, r: 27, fill: "url(#yolkG)", stroke: "#C97A00", "stroke-width": 2 }, c);
+  mk("ellipse", { cx: 0, cy: 74, rx: 30, ry: 3, fill: "#D6EEFF", stroke: "#3A86FF", "stroke-width": 1.5 }, c);
+})();
+const EGG3OUT = mk("use", { href: "#egg" }, $("egg3")); $("egg3").insertBefore(EGG3OUT, $("egg3in"));
+const SAL = []; for (let i = 0; i < 7; i++) SAL.push({ el: mk("use", { href: "#sal" }, $("egg3in")), x: 540 + (rnd() - .5) * 200, y: 1010 + (rnd() - .5) * 260, ph: rnd() * 6, r: rnd() * 180 });
+const G4 = [250, 540, 830].map(cx => glass($("glasses4"), cx, 900, 180, 290));
+const X4 = [250, 540, 830].map(cx => mk("use", { href: "#xStamp", opacity: 0 }, $("xs4")));
+// baldosas "lo fiable"
+const TILES = [["FECHA", "MÁX. 28 DÍAS"], ["ÁBRELO EN UN BOL", "ANTES DE USARLO"], ["HUÉLELO", "SI HUELE MAL, FUERA"], ["COCÍNALO BIEN", "NADA DE CRUDO"]].map((c, i) => {
+  const g = mk("g", { opacity: 0 }, $("tiles4"));
+  mk("rect", { x: -225, y: -120, width: 450, height: 240, rx: 30, fill: "#FFFDF8", filter: "url(#drop)" }, g);
+  mk("rect", { x: -225, y: -120, width: 450, height: 14, rx: 7, fill: ["#2A9D8F", "#3A86FF", "#F7B500", "#E2483D"][i] }, g);
+  const ic = mk("g", { transform: "translate(0 -30)" }, g);
+  const a = mk("text", { x: 0, y: 62, "text-anchor": "middle", class: "blk", "font-size": 38, fill: "#1B232B" }, g); a.textContent = c[0];
+  const b = mk("text", { x: 0, y: 100, "text-anchor": "middle", class: "mono", "font-size": 22, fill: "#4A5561" }, g); b.textContent = c[1];
+  return { g, ic }; });
+// iconos de las baldosas
+(() => { let ic = TILES[0].ic; mk("rect", { x: -50, y: -46, width: 100, height: 86, rx: 12, fill: "#FFFFFF", stroke: "#2D3A46", "stroke-width": 5 }, ic); mk("rect", { x: -50, y: -46, width: 100, height: 26, rx: 10, fill: "#2A9D8F" }, ic);
+  const n = mk("text", { x: 0, y: 26, "text-anchor": "middle", class: "blk", "font-size": 40, fill: "#1B232B", id: "calTile" }, ic); n.textContent = "28";
+  ic = TILES[1].ic; mk("path", { d: "M-70 -10 Q-70 50 0 50 Q70 50 70 -10Z", fill: "url(#bowlG)", stroke: "#1B3E80", "stroke-width": 5 }, ic); mk("ellipse", { cx: 0, cy: -10, rx: 70, ry: 14, fill: "#CFE0FF", stroke: "#1B3E80", "stroke-width": 5 }, ic);
+  mk("ellipse", { cx: 0, cy: -12, rx: 40, ry: 9, fill: "#FFFFFF" }, ic); mk("circle", { id: "yolk4", cx: 0, cy: -14, r: 14, fill: "url(#yolkG)" }, ic);
+  const sh = mk("g", { id: "shell4" }, ic); mk("path", { d: "M-34 -62 L-10 -62 L-4 -54 L-12 -46 L-2 -40 C-10 -28 -40 -30 -42 -46Z", fill: "url(#eggG)", stroke: "#6B4A2B", "stroke-width": 3 }, sh); mk("path", { d: "M34 -62 L10 -62 L4 -54 L12 -46 L2 -40 C10 -28 40 -30 42 -46Z", fill: "url(#eggG)", stroke: "#6B4A2B", "stroke-width": 3 }, sh);
+  ic = TILES[2].ic; mk("path", { d: "M-20 -50 Q-14 0 -40 20 Q-24 40 6 30", stroke: "#E2A57D", "stroke-width": 14, fill: "none", "stroke-linecap": "round" }, ic); mk("path", { d: "M-20 -50 Q-14 0 -40 20 Q-24 40 6 30", stroke: "#7A4A33", "stroke-width": 4, fill: "none", "stroke-linecap": "round" }, ic);
+  const sm = mk("g", { id: "smell4" }, ic); for (let k = 0; k < 3; k++) mk("path", { d: `M${30 + k * 18} 30 q10 -10 0 -20 q-10 -10 0 -20 q10 -10 0 -20`, stroke: "#8FB0C8", "stroke-width": 5, fill: "none", "stroke-linecap": "round" }, sm);
+  ic = TILES[3].ic; const fl = mk("g", { id: "flame4" }, ic); mk("path", { d: "M-40 40 C-50 10 -20 0 -24 -20 C-6 -6 0 -30 -4 -46 C20 -30 36 -6 30 14 C40 8 42 0 40 -8 C56 12 52 36 40 40Z", fill: "#FF8A2B", stroke: "#C2410C", "stroke-width": 4 }, fl); mk("path", { d: "M-20 40 C-24 20 -6 14 -6 0 C8 12 18 24 16 40Z", fill: "#FFD36B" }, fl);
+  mk("rect", { x: -80, y: 36, width: 160, height: 22, rx: 11, fill: "#2D3A46" }, ic); mk("rect", { x: 78, y: 40, width: 70, height: 14, rx: 7, fill: "#2D3A46" }, ic);
+})();
+// chuleta
+const FITS = [];
+const RULES = [["icoFloat", "Flota = viejo, no podrido", "la cámara de aire crece con los días"], ["icoBac", "Se hunde ≠ sin salmonela", "un huevo fresco también puede llevarla"], ["icoCal", "Mira la fecha", "consumo preferente: máx. 28 días tras la puesta"], ["icoNose", "Ábrelo en un bol y huélelo", "y cocínalo bien: nada de crudo"]];
+RULES.forEach((r, i) => { const g = mk("g", { transform: `translate(0 ${545 + i * 168})` }, $("rules"));
+  if (i) mk("line", { x1: 110, y1: -84, x2: 970, y2: -84, stroke: "#E9E1D2", "stroke-width": 3 }, g);
+  mk("use", { href: "#" + r[0], transform: "translate(160 0) scale(1.35)" }, g);
+  const a = mk("text", { x: 240, y: -6, class: "blk", "font-size": 50, fill: "#1B232B" }, g); a.textContent = r[1]; FITS.push([a, 740]);
+  const b = mk("text", { class: "mono", x: 242, y: 44, "font-size": 29, fill: "#4A5561" }, g); b.textContent = r[2]; FITS.push([b, 730]); });
+FITS.push([$("sendTxt"), 790]); FITS.push([$("chFoot"), 900]); FITS.push([$("chTitle"), 900]); FITS.push([$("bub0T"), 420]);
+let fitted = false;
+
+// ---------- karaoke ----------
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", class: "blk", "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); ts.textContent = (j ? " " : "") + w[0].toLowerCase(); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1660 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// ---------- gancho ----------
+const HOOK = window.__HOOK || ["EL TRUCO DEL VASO", "TE *ENGAÑA*"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+window.render = function (t) {
+  if (!fitted) { FITS.forEach(([e, w]) => fit(e, w)); fitted = true; }
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start, D = L[s].dur;
+  ["g1", "g2", "g3", "g4", "g5"].forEach((id, i) => show(id, i + 1 === s));
+  show("world", s === 0);
+  $("brandTxt").setAttribute("fill", s === 0 || s === 2 ? "#2D3A46" : "#FFFFFF");
+  $("srcTxt").setAttribute("opacity", s === 2 || s === 3 ? 1 : 0); $("srcTxt").setAttribute("fill", s === 2 ? "#4A5561" : "#C9D2DB");
+
+  if (s === 0) {
+    // el huevo cae al vaso ya flotando desde el fotograma 0 (viñeta), la abuela señala
+    const k = eo(t / .5);
+    const p = eggPose(G0, 1.45, 2, t); p.y -= (1 - k) * 40;
+    setEgg(G0, 1.45, p); ripples(G0, t, true);
+    SPL0.forEach((d, i) => { const q = ((t * .9 + i * .13) % 1); const x = G0.cx + Math.cos(d.a) * d.v * q * .5, y = G0.surf - 10 + Math.sin(d.a) * d.v * q * .7 + 260 * q * q; d.el.setAttribute("opacity", (1 - q) * .9); d.el.setAttribute("transform", `translate(${x} ${y}) scale(${.8 + .4 * (1 - q)})`); });
+    $("abHead").setAttribute("transform", `rotate(${-4 + Math.sin(t * 2.2) * 3})`);
+    $("abArm").setAttribute("transform", `rotate(${Math.sin(t * 6) * 3} -90 150)`);
+    $("abMouth").setAttribute("d", `M-18 46 q18 ${10 + 8 * Math.abs(Math.sin(t * 9))} 36 0`);
+    $("bubble0").setAttribute("opacity", 1); $("bubble0").setAttribute("transform", `translate(740 ${690 + Math.sin(t * 3) * 4}) scale(${1 + .02 * Math.sin(t * 5)})`);
+    pop("tag0", t, .9, 340, 1330, .4, 1 + .03 * Math.sin(t * 6));
+    if (t < .9) { $("tag0").setAttribute("opacity", 1); $("tag0").setAttribute("transform", "translate(340 1330)"); }
+  }
+  if (s === 1) {
+    BG1.forEach(b => { b.el.setAttribute("transform", `translate(${b.x} ${b.y + Math.sin(t + b.ph) * 10}) scale(${.6 + .4 * Math.sin(t * 2 + b.ph)})`); });
+    const drops = [W(1, 1) - .1, W(1, 3) - .1, W(1, 5) - .1], poses = [0, 1, 2];
+    G1.forEach((G, i) => { const t0 = drops[i], k = clamp((t - t0) / .55);
+      const target = eggPose(G, 1.25, poses[i], t, i);
+      if (t < t0) { G.egg.setAttribute("opacity", 0); } else {
+        G.egg.setAttribute("opacity", 1);
+        const fall = eio(k), y = lerp(G.top - 140, target.y, fall), bounce = i === 2 && k >= 1 ? 0 : 0;
+        setEgg(G, 1.25, { x: target.x, y: y + bounce, r: lerp(120, target.r, fall) }); }
+      ripples(G, t + i, t > t0 + .3 && i === 2);
+      pop(LBL1[i], t, t0, G.cx, 800, .35); });
+    const q0 = W(1, 6) - .1; $("q1").setAttribute("opacity", clamp((t - q0) / .2)); $("q1").setAttribute("transform", `translate(540 610) scale(${Math.max(.01, eb((t - q0) / .35))}) translate(-540 -610)`);
+    const tm0 = W(1, 6), tm1 = L[1].start + L[1].dur;
+    $("timer1").setAttribute("opacity", clamp((t - tm0) / .2));
+    const fr = clamp((t - tm0) / (tm1 - tm0)), ang = (1 - fr) * 2 * Math.PI - .0001;
+    $("timerArc").setAttribute("d", `M0 -74 A74 74 0 ${ang > Math.PI ? 1 : 0} 1 ${(74 * Math.sin(ang)).toFixed(1)} ${(-74 * Math.cos(ang)).toFixed(1)}`);
+    $("timerN").textContent = Math.max(1, Math.ceil(3 * (1 - fr)));
+    $("timer1").setAttribute("transform", `translate(540 1440) scale(${1 + .05 * Math.sin(t * 10)})`);
+  }
+  if (s === 2) {
+    const tw0 = W(2, 6) - .1, tw1 = W(2, 11), ta0 = W(2, 11), ta1 = W(2, 16) + .4;
+    // calendario de días
+    const days = Math.min(28, 1 + Math.floor(clamp((t - L[2].start) / (ta1 - L[2].start)) * 27));
+    $("calN").textContent = "DÍA " + days;
+    const fl = (t * 3) % 1; $("calPage").setAttribute("d", fl < .5 ? `M-100 -28 L100 -28 L100 ${-28 + 110 * (1 - fl * 2)} L-100 ${-28 + 110 * (1 - fl * 2)}Z` : "");
+    // gotas
+    DR2.forEach((d, i) => { const q = ((t - tw0) * .7 + d.ph) % 1; const on = t > tw0 + i * .05;
+      const r0x = Math.sin(d.a) * 58 * 3.05, r0y = -(20 - Math.cos(d.a) * 56) * 3.05; const R = 1 + q * .45;
+      d.el.setAttribute("opacity", on ? (q < .15 ? q / .15 : 1 - q) : 0);
+      d.el.setAttribute("transform", `translate(${(r0x * R).toFixed(1)} ${(r0y * R).toFixed(1)}) rotate(${(Math.atan2(r0y, r0x) * 180 / Math.PI + 90).toFixed(0)})`); });
+    const air = eio((t - ta0 + .2) / (ta1 - ta0));
+    $("air2").setAttribute("ry", (8 + 30 * air).toFixed(1)); $("air2").setAttribute("cy", (80 - 6 * air).toFixed(1));
+    $("yolk2").setAttribute("cy", (-2 - 6 * air + Math.sin(t * 2) * 1.2).toFixed(1));
+    $("bigEgg2").setAttribute("transform", `translate(400 1030) rotate(${Math.sin(t * 1.4) * 1.5})`);
+    // mini vaso: el huevo pasa de tumbado a flotar
+    const pose = 2 * eio((t - tw0) / (ta1 - tw0 + .3)); setEgg(G2, 1.05, eggPose(G2, 1.05, pose, t)); ripples(G2, t, pose > 1.6);
+    pop("tagOld", t, W(2, 5) - .1, 400, 640, .35);
+    if (t > W(2, 13)) $("tagOld").setAttribute("opacity", 1 - clamp((t - W(2, 13)) / .2));
+    const showW = t < W(2, 17) - .1; pop("tagWater", t, W(2, 7) - .1, 400, 1360, .35); if (!showW) $("tagWater").setAttribute("opacity", 0);
+    pop("tagAir", t, W(2, 14) - .1, 400, 640, .35);
+    $("airArrow").setAttribute("opacity", clamp((t - W(2, 14)) / .2)); $("airArrow").setAttribute("d", `M400 680 L400 ${720 + 6 * Math.sin(t * 8)}`);
+    pop("tagOk", t, W(2, 17) - .1, 540, 1400, .4, 1 + .02 * Math.sin(t * 7)); pop("tagUsda", t, W(2, 18), 540, 1495, .3);
+  }
+  if (s === 3) {
+    BG3.forEach(b => { b.el.setAttribute("transform", `translate(${b.x} ${b.y + Math.sin(t + b.ph) * 10}) scale(${.6 + .4 * Math.sin(t * 2 + b.ph)})`); });
+    const tz = W(3, 5) - .1, zk = eio((t - tz) / .6);
+    // fase A: se hunde en el vaso
+    const sink = eio((t - L[3].start) / 1.1), sp = eggPose(G3, 1.7, 2 - 2 * sink, t);
+    G3.g.setAttribute("opacity", (1 - zk).toFixed(2)); G3.egg.setAttribute("opacity", 0); ripples(G3, t, sink < .5);
+    // el huevo exterior: del vaso al centro, grande y de pie
+    const ex = lerp(sp.x, 540, zk), ey = lerp(sp.y, 1050, zk), er = lerp(sp.r, 180, zk), es = lerp(1.7, 3.3, zk);
+    EGG3OUT.setAttribute("transform", `translate(${ex} ${ey}) rotate(${er}) scale(${es})`);
+    $("egg3in").setAttribute("opacity", zk > .98 ? 1 : 0);
+    // escáner
+    const ts0 = W(3, 8) - .1, ts1 = ts0 + 1.0, sk = clamp((t - ts0) / (ts1 - ts0));
+    const sx = lerp(300, 790, sk); $("scanRect").setAttribute("width", t > ts0 ? sx : 0);
+    $("scanBar").setAttribute("opacity", t > ts0 && sk < 1 ? 1 : 0); $("scanBar").setAttribute("x", sx - 120);
+    SAL.forEach((b, i) => { const born = ts0 + .3 + i * .08; b.el.setAttribute("opacity", t > born ? 1 : 0);
+      b.el.setAttribute("transform", `translate(${(b.x + Math.sin(t * 2.2 + b.ph) * 10).toFixed(1)} ${(b.y + Math.cos(t * 1.8 + b.ph) * 8).toFixed(1)}) rotate(${(b.r + t * 40).toFixed(0)}) scale(${1.5 * eb((t - born) / .3)})`); });
+    pop("tag3a", t, W(3, 1) - .1, 540, 620, .35);
+    const bad = t > W(3, 2); $("tag3aT").textContent = bad ? "SE HUNDE ≠ SEGURO" : "SE HUNDE ✓"; $("tag3aT").setAttribute("fill", bad ? "#E2483D" : "#1F7A6F");
+    $("tag3a").querySelector("rect").setAttribute("stroke", bad ? "#E2483D" : "#2A9D8F");
+    if (t > tz) $("tag3a").setAttribute("opacity", 1 - clamp((t - tz) / .2));
+    pop("tag3b", t, W(3, 7) - .1, 540, 620, .35);
+    pop("tagSal", t, W(3, 10) - .1, 540, 1400, .35, 1 + .03 * Math.sin(t * 9));
+    pop("tagNoSee", t, W(3, 11) - .05, 540, 1500, .35);
+  }
+  if (s === 4) {
+    G4.forEach((G, i) => { setEgg(G, .85, eggPose(G, .85, i, t, i)); ripples(G, t + i, i === 2); });
+    X4.forEach((x, i) => { const t0 = W(4, 0) + i * .18, k = clamp((t - t0) / .2); x.setAttribute("opacity", k); x.setAttribute("transform", `translate(${G4[i].cx} 770) rotate(${-8 + i * 8}) scale(${2.2 - 1.2 * eo(k)})`); });
+    pop("pill4", t, W(4, 2), 540, 1000, .35);
+    const tt = [W(4, 6), W(4, 8), W(4, 13) - .05, W(4, 15) - .05], pos = [[300, 1200], [780, 1200], [300, 1460], [780, 1460]];
+    TILES.forEach((c, i) => { const k = eo((t - tt[i] + .05) / .4); c.g.setAttribute("opacity", clamp((t - tt[i] + .05) / .2)); c.g.setAttribute("transform", `translate(${pos[i][0]} ${pos[i][1] + (1 - k) * 80}) scale(${.9 + .1 * k})`); });
+    $("shell4").setAttribute("transform", `translate(0 ${-12 - 6 * Math.sin(t * 4)})`);
+    $("yolk4").setAttribute("r", 14 + Math.sin(t * 6));
+    $("smell4").setAttribute("transform", `translate(0 ${-((t * 30) % 20)})`); $("smell4").setAttribute("opacity", .6 + .4 * Math.sin(t * 5));
+    $("flame4").setAttribute("transform", `translate(0 0) scale(${1 + .06 * Math.sin(t * 14)} ${1 + .1 * Math.sin(t * 11)})`);
+  }
+  if (s === 5) {
+    const p = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p) * 120})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .3));
+    $("sendStrip").setAttribute("opacity", clamp((t - L[5].start - .2) / .3));
+    $("ctaC").setAttribute("opacity", clamp((t - W(5, 7) + .1) / .3));
+  }
+  const cut = (s > 0 && lt < .12);
+  $("flash").setAttribute("opacity", (cut && s !== 5 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  if (s === 5) $("cap").innerHTML = ""; else caption(t);
+};
+</script>
+</body></html>
