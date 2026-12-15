@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="floorG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B98756"/><stop offset="1" stop-color="#6E4A2A"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="jeans" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2E3F5C"/><stop offset="1" stop-color="#1D2A40"/></linearGradient>
+  <linearGradient id="scaleG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2F5F8"/><stop offset="1" stop-color="#B8C4CF"/></linearGradient>
+  <linearGradient id="hatG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0524A"/><stop offset="1" stop-color="#B3261E"/></linearGradient>
+  <linearGradient id="bottleG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1F4D2E"/><stop offset=".4" stop-color="#3C8A57"/><stop offset="1" stop-color="#173B23"/></linearGradient>
+  <linearGradient id="turronG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1D6"/><stop offset="1" stop-color="#E9CFA0"/></linearGradient>
+  <linearGradient id="goldBar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E9A23B"/><stop offset="1" stop-color="#FFD866"/></linearGradient>
+  <linearGradient id="weightG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5E6B78"/><stop offset="1" stop-color="#2D3A46"/></linearGradient>
+  <linearGradient id="winG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D3557"/><stop offset="1" stop-color="#3D5A80"/></linearGradient>
+  <radialGradient id="glowY" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE45C" stop-opacity=".8"/><stop offset="1" stop-color="#FFE45C" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowR" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF6B5E" stop-opacity=".7"/><stop offset="1" stop-color="#FF6B5E" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5BC0FF" stop-opacity=".6"/><stop offset="1" stop-color="#5BC0FF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <radialGradient id="polvG" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFF8EA"/><stop offset="1" stop-color="#E8CFA6"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <path id="spark" d="M0 -22 L5 -5 L22 0 L5 5 L0 22 L-5 5 L-22 0 L-5 -5Z" fill="#FFFFFF"/>
+  <!-- polvorón -->
+  <g id="polv"><ellipse cx="0" cy="6" rx="46" ry="18" fill="#000" opacity=".15"/><ellipse rx="44" ry="30" fill="url(#polvG)" stroke="#B8935A" stroke-width="4"/><g fill="#FFFFFF" opacity=".9"><circle cx="-14" cy="-8" r="4"/><circle cx="10" cy="-12" r="3"/><circle cx="18" cy="4" r="4"/><circle cx="-4" cy="8" r="3"/></g></g>
+  <!-- turrón -->
+  <g id="turron"><rect x="-70" y="-30" width="140" height="60" rx="8" fill="url(#turronG)" stroke="#A07A3E" stroke-width="5"/><g fill="#C9944F" stroke="#8A5A22" stroke-width="2"><ellipse cx="-40" cy="-4" rx="12" ry="8"/><ellipse cx="0" cy="8" rx="12" ry="8"/><ellipse cx="38" cy="-6" rx="12" ry="8"/><ellipse cx="-18" cy="14" rx="10" ry="7"/></g><rect x="-70" y="-30" width="140" height="12" rx="6" fill="#FFFFFF" opacity=".5"/></g>
+  <!-- personita -->
+  <g id="pp"><circle cy="-22" r="11"/><path d="M-16 18 Q-16 -6 0 -6 Q16 -6 16 18Z"/></g>
+  <!-- pesa con año -->
+  <g id="pesa"><path d="M-90 40 L-70 -30 H70 L90 40Z" fill="url(#weightG)" stroke="#1B232B" stroke-width="5" stroke-linejoin="round"/><path d="M-36 -30 Q-36 -70 0 -70 Q36 -70 36 -30" fill="none" stroke="#2D3A46" stroke-width="14"/><rect x="-60" y="-22" width="20" height="54" rx="8" fill="#FFFFFF" opacity=".18"/></g>
+  <!-- iconos chuleta -->
+  <g id="icoX"><circle r="34" fill="#E2483D"/><path d="M-13 -13 L13 13 M13 -13 L-13 13" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/></g>
+  <g id="icoScale"><circle r="34" fill="#3A86FF"/><rect x="-20" y="-18" width="40" height="36" rx="8" fill="#FFFFFF"/><path d="M-10 -4 A10 10 0 0 1 10 -4" stroke="#3A86FF" stroke-width="4" fill="none"/><line x1="0" y1="-4" x2="5" y2="-11" stroke="#E2483D" stroke-width="3"/></g>
+  <g id="icoCal"><circle r="34" fill="#F7B500"/><rect x="-18" y="-16" width="36" height="34" rx="5" fill="#FFFFFF"/><rect x="-18" y="-16" width="36" height="10" rx="4" fill="#E2483D"/><path d="M-8 6 L-2 12 L10 -2" stroke="#1F9D6B" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+  <g id="icoStack"><circle r="34" fill="#2A9D8F"/><g fill="#FFFFFF"><rect x="-18" y="6" width="36" height="12" rx="3"/><rect x="-14" y="-8" width="28" height="12" rx="3"/><rect x="-10" y="-22" width="20" height="12" rx="3"/></g></g>
+</defs>
+
+<!-- ===== escena 0: portada: el chico en la báscula con el turrón ===== -->
+<g id="world">
+  <rect width="1080" height="1300" fill="url(#wall)"/>
+  <rect x="0" y="560" width="1080" height="740" fill="url(#tiles)"/>
+  <rect x="0" y="560" width="1080" height="740" fill="url(#wall)" opacity=".25"/>
+  <!-- ventana con nieve -->
+  <g transform="translate(180 760)">
+    <rect x="-130" y="-150" width="260" height="300" rx="14" fill="url(#winG)" stroke="#FFFFFF" stroke-width="14"/>
+    <line x1="0" y1="-150" x2="0" y2="150" stroke="#FFFFFF" stroke-width="10"/><line x1="-130" y1="0" x2="130" y2="0" stroke="#FFFFFF" stroke-width="10"/>
+    <g id="snow0"></g>
+  </g>
+  <!-- guirnalda de luces -->
+  <path d="M0 600 Q270 680 540 610 Q810 540 1080 620" stroke="#2D5A3A" stroke-width="10" fill="none"/>
+  <g id="lights0"></g>
+  <!-- suelo -->
+  <rect x="0" y="1300" width="1080" height="620" fill="url(#floorG)"/>
+  <rect x="0" y="1300" width="1080" height="10" fill="#000" opacity=".2"/>
+  <!-- mesita con dulces -->
+  <g transform="translate(250 1120)">
+    <rect x="-200" y="0" width="400" height="34" rx="8" fill="url(#counter)"/>
+    <rect x="-180" y="34" width="22" height="300" fill="#8E6239"/><rect x="158" y="34" width="22" height="300" fill="#8E6239"/>
+    <ellipse cx="0" cy="0" rx="190" ry="10" fill="#000" opacity=".18"/>
+    <!-- botella de cava -->
+    <g transform="translate(120 -110)"><path d="M-30 110 V-20 Q-30 -50 -12 -64 V-110 H12 V-64 Q30 -50 30 -20 V110Z" fill="url(#bottleG)" stroke="#0E2416" stroke-width="5"/><rect x="-14" y="-122" width="28" height="30" rx="4" fill="#FFC23D" stroke="#8A6200" stroke-width="3"/><rect x="-28" y="10" width="56" height="50" rx="6" fill="#FFF6E5" stroke="#C9A227" stroke-width="3"/><text x="0" y="42" text-anchor="middle" class="mono" font-size="16" fill="#8A6200">CAVA</text></g>
+    <g id="tur0"><use href="#turron" transform="translate(-80 -36)"/></g>
+    <g id="pol0"></g>
+  </g>
+  <!-- báscula -->
+  <g id="scale0" transform="translate(700 1460)">
+    <ellipse cx="0" cy="70" rx="230" ry="26" fill="#000" opacity=".28" filter="url(#soft)"/>
+    <rect x="-220" y="-40" width="440" height="110" rx="40" fill="url(#scaleG)" stroke="#5E6B78" stroke-width="6"/>
+    <rect x="-80" y="-24" width="160" height="70" rx="16" fill="#1B232B"/>
+    <path d="M-60 30 A60 60 0 0 1 60 30" fill="none" stroke="#FFFFFF" stroke-width="4" opacity=".6"/>
+    <g id="needle0" transform="translate(0 30)"><line x1="0" y1="0" x2="0" y2="-48" stroke="#E2483D" stroke-width="6" stroke-linecap="round"/></g>
+    <circle cx="0" cy="30" r="7" fill="#FFFFFF"/>
+  </g>
+  <!-- el chico -->
+  <g id="person" transform="translate(700 860)">
+    <!-- piernas -->
+    <rect x="-80" y="260" width="66" height="320" rx="24" fill="url(#jeans)"/>
+    <rect x="14" y="260" width="66" height="320" rx="24" fill="url(#jeans)"/>
+    <path d="M-100 580 Q-100 548 -60 548 H-10 V594 H-100Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5"/>
+    <path d="M100 580 Q100 548 60 548 H10 V594 H100Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5"/>
+    <!-- cuerpo -->
+    <path d="M-130 300 Q-140 120 0 110 Q140 120 130 300Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-60 140 Q0 175 60 140" stroke="#2A4E9F" stroke-width="6" fill="none"/>
+    <!-- copo en la camiseta -->
+    <g transform="translate(0 220)" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".85"><line x1="-24" y1="0" x2="24" y2="0"/><line x1="-12" y1="-21" x2="12" y2="21"/><line x1="12" y1="-21" x2="-12" y2="21"/></g>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <!-- brazo de la barriga -->
+    <path d="M110 170 Q150 250 60 270" stroke="#3561C4" stroke-width="42" fill="none" stroke-linecap="round"/>
+    <circle cx="52" cy="268" r="22" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <!-- gorro -->
+      <path d="M-86 -34 Q-60 -150 40 -130 Q110 -110 120 -40" fill="url(#hatG)" stroke="#7A1A14" stroke-width="5"/>
+      <circle cx="124" cy="-36" r="20" fill="#FFFFFF" stroke="#C9D2DB" stroke-width="3"/>
+      <rect x="-96" y="-50" width="190" height="34" rx="17" fill="#FFFFFF" stroke="#C9D2DB" stroke-width="3" transform="rotate(-6)"/>
+      <circle cx="-76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <circle cx="-26" cy="20" r="9" fill="#22160F"/><circle cx="26" cy="20" r="9" fill="#22160F"/>
+      <circle cx="-23" cy="17" r="3" fill="#FFFFFF"/><circle cx="29" cy="17" r="3" fill="#FFFFFF"/>
+      <path d="M-40 -2 q12 -10 24 -4 M16 -6 q12 -4 24 4" stroke="#22160F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-34" cy="46" rx="13" ry="7" fill="#F08E86" opacity=".6"/><ellipse cx="38" cy="46" rx="13" ry="7" fill="#F08E86" opacity=".6"/>
+      <ellipse id="mouth0" cx="4" cy="56" rx="14" ry="8" fill="#7A2B22"/>
+    </g>
+    <!-- brazo con polvorón -->
+    <g id="arm0">
+      <path d="M-110 170 Q-170 120 -90 70" stroke="#3561C4" stroke-width="42" fill="none" stroke-linecap="round"/>
+      <use href="#polv" transform="translate(-60 60) scale(.8)"/>
+      <circle cx="-86" cy="74" r="22" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+    </g>
+    <g id="crumbs0"></g>
+  </g>
+  <g id="bubble0">
+    <rect x="-150" y="-60" width="300" height="112" rx="36" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5" filter="url(#drop)"/>
+    <path d="M60 50 L96 96 L100 50Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5" stroke-linejoin="round"/><rect x="56" y="42" width="48" height="12" fill="#FFFFFF"/>
+    <text x="0" y="18" text-anchor="middle" class="blk" font-size="56" fill="#E2483D">¿+5 KG?</text>
+  </g>
+  <g id="tag0">
+    <rect x="-280" y="-38" width="560" height="76" rx="38" fill="#FFFFFF" stroke="#E2483D" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="12" text-anchor="middle" font-size="32" fill="#B3261E" letter-spacing="2">TURRÓN · CAVA · COMILONAS</text>
+  </g>
+</g>
+<rect id="vg" width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- ===== escena 1 y 3: la báscula gigante ===== -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="bgSp1"></g>
+  <g id="fall1"></g>
+  <g id="said1"><rect x="-260" y="-44" width="520" height="88" rx="44" fill="#FFFFFF"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="42" fill="#1B232B">LO QUE SE DICE</text></g>
+  <g id="real3"><rect x="-260" y="-44" width="520" height="88" rx="44" fill="#FFC23D"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="42" fill="#1B232B">LO QUE PASÓ</text></g>
+  <g id="dial">
+    <circle r="330" fill="#E9EEF2" stroke="#8C99A6" stroke-width="16"/>
+    <circle r="300" fill="#FFFFFF"/>
+    <g id="ticks"></g>
+    <text x="0" y="96" text-anchor="middle" class="mono" font-size="30" fill="#6B7682" letter-spacing="4">KG DE MÁS</text>
+    <g id="needleD"><path d="M-12 30 L0 -270 L12 30Z" fill="#E2483D"/></g>
+    <circle r="30" fill="#2D3A46"/><circle r="12" fill="#FFFFFF"/>
+  </g>
+  <g id="big1"><text id="big1t" x="0" y="0" text-anchor="middle" class="blk" font-size="170" fill="#FFFFFF">+5 KG</text></g>
+  <g id="stamp1"><rect x="-260" y="-90" width="520" height="180" rx="20" fill="#FFFFFF" fill-opacity=".9" stroke="#E2483D" stroke-width="16"/><text x="0" y="44" text-anchor="middle" class="blk" font-size="140" fill="#E2483D" letter-spacing="6">MITO</text></g>
+  <!-- escena 3: lo que creían vs lo real -->
+  <g id="half3"><rect x="-300" y="-46" width="600" height="92" rx="46" fill="#1F9D6B" stroke="#FFFFFF" stroke-width="5"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">MEDIO KILO ESCASO</text></g>
+  <g id="bars3">
+    <line x1="-380" y1="0" x2="380" y2="0" stroke="#5E6B78" stroke-width="6"/>
+    <rect id="barT" x="-260" y="0" width="200" height="0" rx="14" fill="#5E6B78" fill-opacity=".35" stroke="#C9D2DB" stroke-width="5" stroke-dasharray="18 12"/>
+    <rect id="barR" x="60" y="0" width="200" height="0" rx="14" fill="url(#goldBar)" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="-160" y="56" text-anchor="middle" class="mono" font-size="32" fill="#C9D2DB" letter-spacing="2">LO QUE CREÍAN</text>
+    <text x="160" y="56" text-anchor="middle" class="mono" font-size="32" fill="#FFC23D" letter-spacing="2">LO REAL</text>
+    <text id="barRv" x="160" y="-20" text-anchor="middle" class="blk" font-size="44" fill="#FFFFFF">0,4 KG</text>
+    <g id="cloud3"><g fill="#FFFFFF" opacity=".95"><circle cx="-40" cy="0" r="34"/><circle cx="0" cy="-18" r="40"/><circle cx="44" cy="-2" r="32"/><rect x="-60" y="0" width="120" height="30" rx="15"/></g><text x="0" y="16" text-anchor="middle" class="blk" font-size="40" fill="#2D3A46">¡UF!</text></g>
+    
+  </g>
+  <g id="over3"><rect x="-280" y="-46" width="560" height="92" rx="46" fill="#E2483D" stroke="#FFFFFF" stroke-width="5"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="40" fill="#FFFFFF">+1,4 KG DE MÁS</text></g>
+</g>
+
+<!-- ===== escena 2: el estudio ===== -->
+<g id="g2">
+  <rect width="1080" height="1920" fill="#0F1C2A"/>
+  <circle cx="540" cy="900" r="520" fill="url(#glowB)" opacity=".35"/>
+  <g id="card2"><rect x="-420" y="-80" width="840" height="160" rx="28" fill="#FFFFFF"/>
+    <text x="0" y="-14" text-anchor="middle" class="blk" font-size="50" fill="#1B232B">INSTITUTOS DE SALUD · EE. UU.</text>
+    <text class="mono" x="0" y="40" text-anchor="middle" font-size="27" fill="#4A5561" letter-spacing="2">NEW ENGLAND JOURNAL OF MEDICINE · 2000</text></g>
+  <g id="crowd2"></g>
+  <g id="cnt2"><text id="cnt2n" x="0" y="0" text-anchor="middle" class="blk" font-size="130" fill="#FFC23D">0</text><text x="0" y="56" text-anchor="middle" class="mono" font-size="38" fill="#FFFFFF" letter-spacing="4">ADULTOS</text></g>
+  <!-- calendarios antes / después -->
+  <g id="calA"><rect x="-190" y="-150" width="380" height="300" rx="26" fill="#FFFFFF" stroke="#C9D2DB" stroke-width="5"/><rect x="-190" y="-150" width="380" height="80" rx="24" fill="#3A86FF"/><rect x="-190" y="-90" width="380" height="20" fill="#3A86FF"/>
+    <text x="0" y="-96" text-anchor="middle" class="blk" font-size="40" fill="#FFFFFF">ANTES</text>
+    <text x="0" y="30" text-anchor="middle" class="blk" font-size="76" fill="#1B232B">NOV</text>
+    <text x="0" y="100" text-anchor="middle" class="mono" font-size="28" fill="#4A5561">⚖ PESADOS</text></g>
+  <g id="calB"><rect x="-190" y="-150" width="380" height="300" rx="26" fill="#FFFFFF" stroke="#C9D2DB" stroke-width="5"/><rect x="-190" y="-150" width="380" height="80" rx="24" fill="#E2483D"/><rect x="-190" y="-90" width="380" height="20" fill="#E2483D"/>
+    <text x="0" y="-96" text-anchor="middle" class="blk" font-size="40" fill="#FFFFFF">DESPUÉS</text>
+    <text x="0" y="30" text-anchor="middle" class="blk" font-size="76" fill="#1B232B">ENE</text>
+    <text x="0" y="100" text-anchor="middle" class="mono" font-size="28" fill="#4A5561">⚖ PESADOS</text></g>
+  <g id="arr2"><path d="M-60 -16 H30 V-40 L70 0 L30 40 V16 H-60Z" fill="#FFC23D"/></g>
+  <g id="tree2"><path d="M0 -70 L50 10 H24 L60 70 H-60 L-24 10 H-50Z" fill="#2D8A4E" stroke="#1B5A30" stroke-width="5" stroke-linejoin="round"/><rect x="-10" y="70" width="20" height="24" fill="#8E6239"/><path d="M0 -92 L7 -76 L24 -76 L10 -66 L16 -50 L0 -60 L-16 -50 L-10 -66 L-24 -76 L-7 -76Z" fill="#FFC23D"/></g>
+</g>
+
+<!-- ===== escena 4: un año después, y año tras año ===== -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="#14202B"/>
+  <g id="bgSp4"></g>
+  <g id="bad4"><rect x="-200" y="-46" width="400" height="92" rx="46" fill="#E2483D"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF">LO MALO…</text></g>
+  <!-- línea de meses -->
+  <g id="months4"></g>
+  <g id="rider4"><rect x="-70" y="-46" width="140" height="92" rx="20" fill="url(#goldBar)" stroke="#FFFFFF" stroke-width="5"/><text x="0" y="14" text-anchor="middle" class="blk" font-size="40" fill="#1B232B">0,4</text></g>
+  <g id="still4"><rect x="-290" y="-50" width="580" height="100" rx="50" fill="#FFFFFF"/><text x="0" y="18" text-anchor="middle" class="blk" font-size="48" fill="#1B232B">12 MESES: <tspan fill="#E2483D">SIGUE AHÍ</tspan></text></g>
+  <!-- torre de pesas -->
+  <g id="tower4"></g>
+  <g id="sum4"><rect x="-330" y="-50" width="660" height="100" rx="50" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/><text x="0" y="18" text-anchor="middle" class="blk" font-size="48" fill="#1B232B">SE PUEDE IR SUMANDO</text></g>
+</g>
+
+<!-- ===== escena 5: chuleta ===== -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="930" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#FFC23D"/><rect x="60" y="400" width="960" height="50" fill="#FFC23D"/>
+    <text id="chTitle" x="540" y="375" text-anchor="middle" class="blk" font-size="60" fill="#1B232B">NAVIDAD Y BÁSCULA</text>
+    <text class="mono" x="540" y="425" text-anchor="middle" font-size="30" fill="#7A2B12" letter-spacing="3">LO QUE DICEN LOS ESTUDIOS</text>
+    <g id="rules"></g>
+    <text id="chFoot" class="mono" x="540" y="1190" text-anchor="middle" font-size="22" fill="#6B7682">*Yanovski et al., NEJM 2000 (195 adultos) · Díaz-Zavala et al., J Obes 2017 · no es consejo médico</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1270" width="960" height="120" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1330)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text id="sendTxt" x="595" y="1348" text-anchor="middle" class="blk" font-size="52" fill="#FFFFFF">MÁNDASELO A TU CUÑADO</text>
+  </g>
+  <g id="ctaC">
+    <rect x="190" y="1430" width="700" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1505" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">COMENTA "MITOS"</text>
+    <text class="mono" x="540" y="1600" text-anchor="middle" font-size="28" fill="#FFFFFF" letter-spacing="1">GUÍA GRATIS: LOS 30 MITOS DE LA COMIDA</text>
+    <text class="mono" x="540" y="1700" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">SÍGUEME · CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(915 101)"><rect x="-115" y="-26" width="230" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="3">NAVIDAD</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0">Fuente: Yanovski et al., NEJM 2000 (NIH, 195 adultos) · revisión J Obes 2017</text>
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 83; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function pop(id, t, t0, x, y, d = .4, s0 = 1) { const e = typeof id === "string" ? $(id) : id; const p = eb((t - t0) / d); e.setAttribute("opacity", clamp((t - t0) / .15)); e.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p) * s0})`); }
+const fit = (e, w) => { if (e.getComputedTextLength() > w) { e.setAttribute("textLength", w); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+
+// ---------- estáticos ----------
+// escena 0
+const SN0 = []; for (let i = 0; i < 18; i++) SN0.push({ el: mk("circle", { r: 3 + rnd() * 4, fill: "#FFFFFF", opacity: .9 }, $("snow0")), x: -120 + rnd() * 240, ph: rnd(), sp: .25 + rnd() * .3 });
+const LC = ["#FFC23D", "#E2483D", "#5BC0FF", "#6EE7A8"];
+const LI0 = []; for (let i = 0; i < 13; i++) { const x = 40 + i * 82; const u = x / 1080; const y = u < .5 ? (1 - u * 2) * (1 - u * 2) * 600 + 2 * (1 - u * 2) * (u * 2) * 680 + (u * 2) * (u * 2) * 610 : 0;
+  const v = (u - .5) * 2; const y2 = u < .5 ? y : (1 - v) * (1 - v) * 610 + 2 * (1 - v) * v * 540 + v * v * 620;
+  LI0.push(mk("circle", { cx: x, cy: y2 + 16, r: 13, fill: LC[i % 4], stroke: "#FFFFFF", "stroke-width": 3 }, $("lights0"))); }
+const PO0 = [[-20, -20], [60, -16], [20, -44]].map(([x, y]) => mk("use", { href: "#polv", transform: `translate(${x} ${y}) scale(.7)` }, $("pol0")));
+const CR0 = []; for (let i = 0; i < 10; i++) CR0.push({ el: mk("circle", { r: 3 + rnd() * 3, fill: "#E8CFA6" }, $("crumbs0")), ph: rnd(), dx: (rnd() - .5) * 60 });
+// esfera de la báscula
+for (let k = 0; k <= 10; k++) { const a = (-135 + k * 27) * Math.PI / 180; const big = k % 1 === 0;
+  mk("line", { x1: Math.sin(a) * 250, y1: -Math.cos(a) * 250, x2: Math.sin(a) * 290, y2: -Math.cos(a) * 290, stroke: k >= 5 ? "#E2483D" : "#2D3A46", "stroke-width": 8, "stroke-linecap": "round" }, $("ticks"));
+  const tx = mk("text", { x: Math.sin(a) * 205, y: -Math.cos(a) * 205 + 16, "text-anchor": "middle", class: "blk", "font-size": 44, fill: k >= 5 ? "#E2483D" : "#2D3A46" }, $("ticks")); tx.textContent = k;
+  if (k < 10) for (let m = 1; m < 5; m++) { const b = a + m * 27 / 5 * Math.PI / 180; mk("line", { x1: Math.sin(b) * 270, y1: -Math.cos(b) * 270, x2: Math.sin(b) * 290, y2: -Math.cos(b) * 290, stroke: "#8C99A6", "stroke-width": 4 }, $("ticks")); } }
+const kgAng = kg => -135 + kg * 27;
+const BG1 = []; for (let i = 0; i < 16; i++) BG1.push({ el: mk("use", { href: "#spark", opacity: .3 }, $("bgSp1")), x: rnd() * 1080, y: 250 + rnd() * 1400, ph: rnd() });
+const FA1 = []; for (let i = 0; i < 10; i++) FA1.push({ el: mk("use", { href: i % 2 ? "#polv" : "#turron" }, $("fall1")), x: 80 + rnd() * 920, ph: rnd(), r: rnd() * 360, s: .6 + rnd() * .4 });
+// escena 2: 195 personitas
+const PP = []; for (let i = 0; i < 195; i++) { const c = i % 15, r = Math.floor(i / 15); PP.push({ el: mk("use", { href: "#pp", fill: "#9FB3C4" }, $("crowd2")), x: 120 + c * 60 + (r % 2) * 18, y: 520 + r * 48 }); }
+// escena 4: meses y torre
+const MES = ["NOV", "DIC", "ENE", "FEB", "MAR", "ABR", "MAY", "JUN", "JUL", "AGO", "SEP", "OCT", "NOV", "DIC"];
+const MO = MES.map((m, i) => { const g = mk("g", {}, $("months4")); mk("rect", { x: -70, y: -40, width: 140, height: 80, rx: 18, fill: i === 1 || i === 13 ? "#E2483D" : "#22303D", stroke: "#5E6B78", "stroke-width": 3 }, g);
+  const tx = mk("text", { x: 0, y: 14, "text-anchor": "middle", class: "blk", "font-size": 38, fill: "#FFFFFF" }, g); tx.textContent = m; return g; });
+const TW = []; ["1.ª", "2.ª", "3.ª", "4.ª", "5.ª"].forEach((n, i) => { const g = mk("g", {}, $("tower4")); mk("use", { href: "#pesa" }, g);
+  const tx = mk("text", { x: 0, y: 26, "text-anchor": "middle", class: "blk", "font-size": 23, fill: "#FFC23D" }, g); tx.textContent = n + " NAVIDAD"; TW.push(g); });
+const BG4 = []; for (let i = 0; i < 14; i++) BG4.push({ el: mk("circle", { r: 3 + rnd() * 5, fill: "#FFFFFF", opacity: .5 }, $("bgSp4")), x: rnd() * 1080, ph: rnd(), sp: .1 + rnd() * .15 });
+// chuleta
+const FITS = []; let fitted = false;
+const RULES = [["icoX", "5 kilos en Navidad: MITO", "de media se ganan entre 0,4 y 0,9 kg"], ["icoScale", "Menos de 1 de cada 10", "gana más de 2,3 kg en las fiestas"], ["icoCal", "Ese medio kilo no se va solo", "un año después, seguía ahí"], ["icoStack", "Año tras año, puede sumar", "parte del peso que se gana de adulto"]];
+RULES.forEach((r, i) => { const g = mk("g", { transform: `translate(0 ${545 + i * 168})` }, $("rules"));
+  if (i) mk("line", { x1: 110, y1: -84, x2: 970, y2: -84, stroke: "#E9E1D2", "stroke-width": 3 }, g);
+  mk("use", { href: "#" + r[0], transform: "translate(160 0) scale(1.35)" }, g);
+  const a = mk("text", { x: 240, y: -6, class: "blk", "font-size": 50, fill: "#1B232B" }, g); a.textContent = r[1]; FITS.push([a, 740]);
+  const b = mk("text", { class: "mono", x: 242, y: 44, "font-size": 29, fill: "#4A5561" }, g); b.textContent = r[2]; FITS.push([b, 730]); });
+FITS.push([$("sendTxt"), 790]); FITS.push([$("chFoot"), 900]); FITS.push([$("card2").querySelector("text"), 790]); FITS.push([$("srcTxt"), 980]);
+
+// ---------- karaoke ----------
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+const KEEP = ["Navidad", "Estados", "Unidos", "MITOS"];
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", class: "blk", "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); ts.textContent = (j ? " " : "") + (KEEP.includes(w[0].replace(/[.,:]$/, "")) ? w[0] : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1660 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// ---------- gancho ----------
+const HOOK = window.__HOOK || ["EL PESO DE NAVIDAD", "*SE QUEDA*"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+window.render = function (t) {
+  if (!fitted) { ["g5", "g2", "g1"].forEach(i => show(i, true)); FITS.forEach(([e, w]) => fit(e, w)); fitted = true; }
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start;
+  show("world", s === 0); show("vg", s === 0); show("g1", s === 1 || s === 3); show("g2", s === 2); show("g4", s === 4); show("g5", s === 5);
+  $("srcTxt").setAttribute("opacity", s >= 2 && s <= 4 ? 1 : 0);
+  $("brandTxt").setAttribute("fill", s === 0 ? "#2D3A46" : "#FFFFFF");
+
+  if (s === 0) {
+    const zoom = 1 + .05 * clamp(t / 2.6);
+    $("world").setAttribute("transform", `translate(600 1100) scale(${zoom}) translate(-600 -1100)`);
+    SN0.forEach(f => { const ph = (t * f.sp + f.ph) % 1; f.el.setAttribute("cx", f.x + Math.sin(t * 2 + f.ph * 9) * 10); f.el.setAttribute("cy", -140 + ph * 280); });
+    LI0.forEach((l, i) => l.setAttribute("opacity", .45 + .55 * (Math.sin(t * 7 + i * 1.3) > 0 ? 1 : 0)));
+    const bob = Math.abs(Math.sin(t * 3)) * -6;
+    $("person").setAttribute("transform", `translate(700 ${860 + bob})`);
+    $("head").setAttribute("transform", `rotate(${Math.sin(t * 3) * 3} 0 10)`);
+    $("arm0").setAttribute("transform", `rotate(${-6 + Math.sin(t * 6) * 6} -110 170)`);
+    $("mouth0").setAttribute("ry", 4 + 6 * Math.abs(Math.sin(t * 9)));
+    CR0.forEach(c => { const ph = (t * 1.2 + c.ph) % 1; c.el.setAttribute("cx", -40 + c.dx * ph); c.el.setAttribute("cy", 90 + ph * 200); c.el.setAttribute("opacity", 1 - ph); });
+    // aguja nerviosa que sube
+    const na = -60 + 90 * eo(t / 2) + Math.sin(t * 14) * 10;
+    $("needle0").setAttribute("transform", `translate(0 30) rotate(${na})`);
+    $("scale0").setAttribute("transform", `translate(700 ${1460 + Math.abs(Math.sin(t * 3)) * 3})`);
+    $("tur0").setAttribute("transform", `rotate(${Math.sin(t * 4) * 2} -80 -36)`);
+    pop("bubble0", t, -1, 400, 700 + Math.sin(t * 5) * 5, .35, 1 + .03 * Math.sin(t * 7));
+    pop("tag0", t, -1, 540, 1640, .35, 1 + .02 * Math.sin(t * 6));
+  }
+  if (s === 1 || s === 3) BG1.forEach(sp => { const k = Math.max(0, Math.sin(t * 4 + sp.ph * 6)); sp.el.setAttribute("transform", `translate(${sp.x} ${sp.y}) scale(${k * .8}) rotate(${t * 70})`); });
+  if (s === 1) {
+    ["half3", "bars3", "over3", "real3"].forEach(id => show(id, false)); show("said1", true); show("big1", true); show("fall1", true);
+    pop("said1", t, L[1].start + .05, 540, 300, .35);
+    pop("dial", t, L[1].start, 540, 840, .4, 1);
+    const tc = W(1, 3) - .15;                                     // "cinco kilos"
+    const kg = 5 * eo((t - tc) / .7) + (t > tc ? Math.sin(t * 16) * .12 * clamp((t - tc) / .5) : Math.sin(t * 10) * .1);
+    $("needleD").setAttribute("transform", `rotate(${kgAng(kg)})`);
+    $("big1t").textContent = "+5 KG"; $("big1t").setAttribute("fill", "#FFFFFF");
+    pop("big1", t, W(1, 4) - .1, 540, 1360, .35, 1 + .03 * Math.sin(t * 8));
+    FA1.forEach((f, i) => { const ph = (t * .45 + f.ph) % 1; f.el.setAttribute("transform", `translate(${f.x} ${200 + ph * 1500}) rotate(${f.r + t * 90}) scale(${f.s})`); f.el.setAttribute("opacity", clamp((t - tc) / .4) * .55); });
+    const tm = W(1, 8) - .08;                                     // "mito"
+    show("stamp1", t > tm);
+    if (t > tm) { const k = clamp((t - tm) / .22); $("stamp1").setAttribute("opacity", k); $("stamp1").setAttribute("transform", `translate(540 1360) rotate(-12) scale(${2.2 - 1.2 * eo(k)})`); }
+  }
+  if (s === 3) {
+    show("said1", false); show("stamp1", false); show("big1", true); show("fall1", false); show("real3", true);
+    pop("real3", t, L[3].start + .05, 540, 270, .35);
+    const sh = eo(lt / .5);
+    $("dial").setAttribute("opacity", 1); $("dial").setAttribute("transform", `translate(540 ${840 - 230 * sh}) scale(${1 - .3 * sh})`);
+    const kg = .4 * eo((t - W(3, 2) + .1) / .8) + Math.sin(t * 12) * .03;
+    $("needleD").setAttribute("transform", `rotate(${kgAng(kg)})`);
+    $("big1t").textContent = "+0,4 KG"; $("big1t").setAttribute("fill", "#FFC23D");
+    pop("big1", t, W(3, 3) - .1, 540, 1000, .35, .8 + .02 * Math.sin(t * 8));
+    show("half3", true); pop("half3", t, W(3, 3), 540, 1110, .35);
+    const tb = W(3, 6) - .1;                                       // "Y ellos creían"
+    show("bars3", t > tb); show("over3", t > W(3, 11) - .1);
+    if (t > tb) {
+      pop("bars3", t, tb, 540, 1560, .3, 1);
+      const hr = 50 * eo((t - tb) / .5), ht = 230 * eo((t - W(3, 8) + .1) / .9) + 6 * Math.sin(t * 6) * clamp((t - W(3, 8)) / .5);
+      $("barR").setAttribute("y", -hr); $("barR").setAttribute("height", Math.max(0, hr));
+      $("barT").setAttribute("y", -ht); $("barT").setAttribute("height", Math.max(0, ht));
+      $("barRv").setAttribute("y", -hr - 20);
+      $("cloud3").setAttribute("transform", `translate(-160 ${-ht - 60 + Math.sin(t * 4) * 6})`); $("cloud3").setAttribute("opacity", clamp((t - W(3, 8)) / .3));
+      pop("over3", t, W(3, 11) - .1, 540, 1130, .35, 1 + .02 * Math.sin(t * 8));
+    }
+    // el bloque grande sube a hacer sitio
+    if (t > tb) { const up = eo((t - tb) / .4); $("half3").setAttribute("opacity", 1 - up); $("big1").setAttribute("transform", `translate(540 ${1000 - 0 * up}) scale(${.8 - .15 * up})`); }
+  }
+  if (s === 2) {
+    pop("card2", t, L[2].start + .05, 540, 330, .4);
+    const tp = W(2, 5) - .1;                                       // "195"
+    PP.forEach((p, i) => { const t0 = tp + i * .0045; const k = eb((t - t0) / .25);
+      const jig = Math.sin(t * 6 + i) * 2;
+      p.el.setAttribute("transform", `translate(${p.x} ${p.y + jig}) scale(${Math.max(.01, k) * .95})`); p.el.setAttribute("opacity", t > t0 ? 1 : 0); });
+    const tcal = W(2, 7) - .1;
+    const shrink = eo((t - tcal) / .5);
+    $("crowd2").setAttribute("transform", `translate(540 520) scale(${1 - .45 * shrink}) translate(-540 -520)`);
+    const n = Math.round(195 * clamp((t - tp) / 1.0));
+    $("cnt2n").textContent = n;
+    pop("cnt2", t, tp, 540, 1180 - 250 * shrink, .3, (1 - .35 * shrink) + .02 * Math.sin(t * 8));
+    pop("calA", t, tcal, 280, 1170, .35, 1);
+    pop("calB", t, W(2, 9) - .1, 800, 1170, .35, 1);
+    pop("arr2", t, W(2, 9) - .05, 540, 1170 + Math.sin(t * 6) * 6, .3, 1);
+    pop("tree2", t, W(2, 11) - .1, 540, 1430, .35, 1.2 + .05 * Math.sin(t * 6));
+    // pasar la hoja del calendario
+    if (t > W(2, 9)) { const f = clamp((t - W(2, 9)) / .3); $("calA").setAttribute("opacity", 1 - .5 * f); }
+  }
+  if (s === 4) {
+    BG4.forEach(b => { const ph = (t * b.sp + b.ph) % 1; b.el.setAttribute("cx", b.x); b.el.setAttribute("cy", 1900 - ph * 1700); });
+    pop("bad4", t, L[4].start + .02, 540, 300, .35, 1 + .03 * Math.sin(t * 8));
+    // línea de meses que se desplaza
+    const tm = W(4, 2) - .1; const tEnd = W(4, 9);
+    const pr = clamp((t - tm) / (tEnd - tm));
+    const off = -pr * 12 * 170;
+    MO.forEach((g, i) => { const x = 540 + (i - 1 - 12 * pr) * 170; g.setAttribute("transform", `translate(${x} 700)`); g.setAttribute("opacity", clamp((t - tm) / .3) * (x > -100 && x < 1180 ? 1 : 0)); });
+    const towerOn = W(4, 10) - .1; const up = eo((t - towerOn) / .5);
+    $("months4").setAttribute("transform", `translate(0 ${-200 * up})`);
+    pop("rider4", t, W(4, 5) - .1, 540, 590 - 200 * up + Math.abs(Math.sin(t * 8)) * -14, .3, 1);
+    pop("still4", t, W(4, 8) - .1, 540, 900 - 200 * up, .35, 1);
+    // torre de pesas: una por Navidad
+    TW.forEach((g, i) => { const t0 = W(4, 11) - .1 + i * .32; const k = eo((t - t0) / .3);
+      g.setAttribute("transform", `translate(${540 + (i % 2 ? 8 : -8)} ${1360 - i * 120 - (1 - k) * 400}) scale(1.1)`); g.setAttribute("opacity", clamp((t - t0) / .12)); });
+    pop("sum4", t, W(4, 14) - .1, 540, 1500, .35, 1 + .03 * Math.sin(t * 8));
+  }
+  if (s === 5) {
+    const p = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p) * 120})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .3));
+    $("sendStrip").setAttribute("opacity", clamp((t - L[5].start - .2) / .3));
+    $("ctaC").setAttribute("opacity", clamp((t - W(5, 4) + .1) / .3));
+  }
+  const cut = (s > 0 && lt < .12);
+  $("flash").setAttribute("opacity", (cut && s !== 5 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  if (s === 5) $("cap").innerHTML = ""; else caption(t);
+};
+</script>
+</body></html>
