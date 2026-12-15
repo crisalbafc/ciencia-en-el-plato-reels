@@ -55,3 +55,7 @@
 ## 2026-12-14
 - https://www.instagram.com/reel/Dg6c88-ItWj/ (soyrafacarbajal, embutidos caseros sin nitritos y riesgo de botulismo)
 - https://www.instagram.com/reel/Dg5TMUWIvE3/ (farmaceuticofernandez, niños en Quebec a -1 °C: el frío no resfría)
+
+## 2026-12-15
+- https://www.instagram.com/reel/Dg9F-8iJ-H7/ (soyrafacarbajal, pollo "sin hormonas": crecen por selección genética)
+- https://www.instagram.com/reel/Dg8JpZiIR2S/ (farmaceuticofernandez, en Colombia llaman «esperma» a la cera de las velas)

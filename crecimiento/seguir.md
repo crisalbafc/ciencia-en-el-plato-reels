@@ -60,6 +60,7 @@
 - elnutridice (Juan Mesa, nutricionista, Colombia; explica estudios recientes con sus limitaciones; mediana, verificado)
 
 ## Vistas pero no propuestas aún (revisar antes)
+- (15/12: "desperdicio alimentario y conservación" y "química y ciencia de la cocina" (2K-500K) no dieron ninguna cuenta nueva útil: gogreenwithalexa, themindfulflavors, cocktailnose y pocket_mechanics en inglés o fuera de tema; el resto ya vistas/descartadas. Hoy 0 propuestas, siguen 13 huecos hasta 50. El descubrimiento de vidIQ parece agotado: probar handles concretos de España)
 - (14/12: "química de la repostería" (2K-300K) y "nutrición basada en evidencia España" (2K-500K) no dieron ninguna cuenta nueva útil (solo yonave.nunez, chef.explains, macafrutis y ya seguidas; roxysbakeryusa es pastelería comercial en EE. UU.); hoy 0 propuestas, siguen 13 huecos hasta 50. Probar handles concretos de España)
 - (13/12: "microbiota y nutrición digestiva" y "alimentación vegetariana basada en evidencia" (2K-300K) no dieron ninguna cuenta útil; hoy 0 propuestas, siguen 13 huecos hasta 50. Probar handles concretos de España o temas como cocina de aprovechamiento, química de la repostería)
 - (12/12: "mitos de alimentación" (2K-50K) y "tecnología de alimentos divulgación" solo dieron 2 cuentas nuevas útiles; quedan 13 huecos hasta 50. Probar handles concretos de España)
