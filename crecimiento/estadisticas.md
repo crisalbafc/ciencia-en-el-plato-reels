@@ -154,3 +154,12 @@ Seguidores: 7 · Siguiendo: 21 · Publicaciones: 31
 | vitamina C (13/12) | 132 | 23 % | 57 % | 0 | 1 |
 | cava (12/12) | 1.198 | 44 % | 37 % | 1 | 0 |
 | harina (12/12) | 1.283 | 40 % | 32 % | 1 | 1 |
+
+## 15/12 (22:15)
+Seguidores: 6 (−1) · Siguiendo: 21 · Publicaciones: 33
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| azúcar-cáncer (15/12 20:02, 1 h) | 120 | 26 % | 51 % | 0 | 0 |
+| aluminio (15/12 14:02) | 135 | 36 % | 29 % | 0 | 0 |
+| langostinos (14/12) | 1.184 | 47 % | 34 % | 0 | 0 |
+| nevera (14/12) | 152 | 26 % | 42 % | 0 | 0 |
