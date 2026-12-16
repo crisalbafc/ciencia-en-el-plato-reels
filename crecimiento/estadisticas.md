@@ -163,3 +163,12 @@ Seguidores: 6 (−1) · Siguiendo: 21 · Publicaciones: 33
 | aluminio (15/12 14:02) | 135 | 36 % | 29 % | 0 | 0 |
 | langostinos (14/12) | 1.184 | 47 % | 34 % | 0 | 0 |
 | nevera (14/12) | 152 | 26 % | 42 % | 0 | 0 |
+
+## 16/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 35
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| kilos Navidad (16/12 15:04) | 1.218 | 47 % | 26 % | 0 | 1 |
+| huevo flota (16/12 20:05, 1 h) | 191 | 42 % | 36 % | 0 | 0 |
+| azúcar-cáncer (15/12) | 187 | 29 % | 49 % | 1 | 1 |
+| aluminio (15/12) | 155 | 36 % | 32 % | 0 | 0 |
