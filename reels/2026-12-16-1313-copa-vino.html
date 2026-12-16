@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B3A67"/><stop offset="1" stop-color="#6B7BB0"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="jumper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9463B"/><stop offset="1" stop-color="#9E2A22"/></linearGradient>
+  <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E9E3D6"/></linearGradient>
+  <linearGradient id="wineG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B3203F"/><stop offset=".6" stop-color="#7A0F2A"/><stop offset="1" stop-color="#4E0A1C"/></linearGradient>
+  <linearGradient id="waterG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE6FF"/><stop offset="1" stop-color="#7CC4F0"/></linearGradient>
+  <linearGradient id="glassS" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DDEFFF" stop-opacity=".55"/><stop offset=".4" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#B8D4EA" stop-opacity=".55"/></linearGradient>
+  <linearGradient id="bottleG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E3A2A"/><stop offset=".45" stop-color="#3E6B4F"/><stop offset="1" stop-color="#15281D"/></linearGradient>
+  <linearGradient id="labG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF5FF"/><stop offset="1" stop-color="#C9E2F5"/></linearGradient>
+  <linearGradient id="warmG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A1424"/><stop offset="1" stop-color="#22070F"/></linearGradient>
+  <linearGradient id="coolG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123048"/><stop offset="1" stop-color="#081624"/></linearGradient>
+  <radialGradient id="darkG" cx=".5" cy=".45" r=".8"><stop offset="0" stop-color="#1D2A38"/><stop offset="1" stop-color="#0B121A"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <radialGradient id="glowY" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFC23D" stop-opacity=".55"/><stop offset="1" stop-color="#FFC23D" stop-opacity="0"/></radialGradient>
+  <radialGradient id="lensG" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".45"/><stop offset="1" stop-color="#BFE6FF" stop-opacity=".15"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <clipPath id="bowlClip" clipPathUnits="userSpaceOnUse"><path d="M-62 -84 Q-70 22 0 32 Q70 22 62 -84Z"/></clipPath>
+  <!-- copa de vino: origen en el centro del cáliz -->
+  <g id="copaE">
+    <path d="M-62 -84 Q-70 22 0 32 Q70 22 62 -84Z" fill="url(#glassS)" stroke="#2D3A46" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="-6" y="30" width="12" height="88" fill="url(#glassS)" stroke="#2D3A46" stroke-width="4"/>
+    <ellipse cx="0" cy="120" rx="50" ry="12" fill="url(#glassS)" stroke="#2D3A46" stroke-width="4"/>
+  </g>
+  <g id="copa">
+    <use href="#copaE"/>
+    <path d="M-65 -30 Q-66 22 0 30 Q66 22 65 -30Z" fill="url(#wineG)"/>
+    <ellipse cx="0" cy="-30" rx="65" ry="10" fill="#C42B4C"/>
+    <path d="M-40 -70 Q-48 -20 -34 6" stroke="#FFFFFF" stroke-width="7" fill="none" opacity=".6" stroke-linecap="round"/>
+  </g>
+  <g id="vaso">
+    <path d="M-52 -80 L52 -80 L44 70 Q44 80 34 80 L-34 80 Q-44 80 -44 70Z" fill="url(#glassS)" stroke="#2D3A46" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-49 -30 L49 -30 L44 70 Q44 78 34 78 L-34 78 Q-42 78 -43 70Z" fill="url(#waterG)" opacity=".9"/>
+    <rect x="-34" y="-66" width="8" height="120" rx="4" fill="#FFFFFF" opacity=".55"/>
+  </g>
+  <!-- botella -->
+  <g id="botella">
+    <path d="M-16 -170 L16 -170 L16 -110 Q50 -90 50 -50 L50 120 Q50 132 38 132 L-38 132 Q-50 132 -50 120 L-50 -50 Q-50 -90 -16 -110Z" fill="url(#bottleG)" stroke="#0E1A13" stroke-width="5"/>
+    <rect x="-18" y="-180" width="36" height="22" rx="4" fill="#7A0F2A"/>
+    <rect x="-44" y="-10" width="88" height="90" rx="8" fill="#F5ECD7"/><rect x="-44" y="10" width="88" height="10" fill="#7A0F2A"/>
+    <text x="0" y="56" text-anchor="middle" class="blk" font-size="22" fill="#7A0F2A">TINTO</text>
+    <rect x="-34" y="-60" width="10" height="170" rx="5" fill="#FFFFFF" opacity=".25"/>
+  </g>
+  <!-- papel de estudio -->
+  <g id="paper"><rect x="-16" y="-20" width="32" height="40" rx="4" fill="#FFFFFF" stroke="#2D3A46" stroke-width="3"/><path d="M-9 -9 H9 M-9 -1 H9 M-9 7 H4" stroke="#9AA9B8" stroke-width="3"/></g>
+  <!-- personita -->
+  <g id="pp"><circle cx="0" cy="-34" r="15" fill="url(#skin)" stroke="#2D3A46" stroke-width="3"/><path d="M-22 20 Q-22 -14 0 -16 Q22 -14 22 20Z" fill="#3A86FF" stroke="#2D3A46" stroke-width="3"/></g>
+  <g id="ppR"><circle cx="0" cy="-34" r="15" fill="url(#skin)" stroke="#2D3A46" stroke-width="3"/><path d="M-22 20 Q-22 -14 0 -16 Q22 -14 22 20Z" fill="#E2483D" stroke="#2D3A46" stroke-width="3"/><rect x="-4" y="-8" width="8" height="22" fill="#FFFFFF"/><rect x="-11" y="-1" width="22" height="8" fill="#FFFFFF"/></g>
+  <!-- corazón -->
+  <path id="heart" d="M0 30 C-60 -10 -40 -60 0 -30 C40 -60 60 -10 0 30Z"/>
+  <!-- iconos chuleta -->
+  <g id="icoGlass"><circle r="34" fill="#7A0F2A"/><g transform="scale(.26) translate(0 -14)"><use href="#copa"/></g></g>
+  <g id="icoShield"><circle r="34" fill="#E2483D"/><path d="M0 -22 L18 -14 Q18 10 0 22 Q-18 10 -18 -14Z" fill="#FFFFFF"/><path d="M-7 -6 L7 8 M7 -6 L-7 8" stroke="#E2483D" stroke-width="5" stroke-linecap="round"/></g>
+  <g id="icoRibbon"><circle r="34" fill="#2D3A46"/><path d="M0 -4 C-14 -18 -10 -26 0 -26 C10 -26 14 -18 0 -4 L-14 20 M0 -4 L14 20" stroke="#FFC23D" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="16" y="-12" class="blk" font-size="15" fill="#FFFFFF">7</text></g>
+  <g id="icoHeart"><circle r="34" fill="#2A9D8F"/><use href="#heart" fill="#FFFFFF" transform="translate(0 2) scale(.5)"/><path d="M-24 22 L24 -22" stroke="#E2483D" stroke-width="6" stroke-linecap="round"/></g>
+  <g id="snow"><circle r="5" fill="#FFFFFF"/></g>
+</defs>
+
+<!-- ===== escena 0: el tío brindando ===== -->
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <g filter="url(#drop)">
+    <rect x="70" y="560" width="360" height="300" rx="18" fill="#FFFFFF"/>
+    <rect x="86" y="576" width="328" height="268" rx="10" fill="url(#sky)"/>
+    <g id="snow0"></g>
+    <path d="M86 800 Q170 770 250 790 T414 780 V844 H86Z" fill="#FFFFFF"/>
+    <rect x="245" y="576" width="10" height="268" fill="#FFFFFF"/>
+  </g>
+  <path d="M40 560 Q150 610 250 575 Q350 610 460 560" stroke="#2E7D52" stroke-width="14" fill="none"/>
+  <g id="lights0"></g>
+  <rect x="0" y="900" width="1080" height="280" fill="url(#tiles)"/>
+  <!-- tío -->
+  <g id="tio" transform="translate(690 1000)">
+    <path d="M-170 300 Q-170 110 0 100 Q170 110 170 300Z" fill="url(#jumper)" stroke="#6E1C16" stroke-width="5"/>
+    <g fill="#FFFFFF" opacity=".9"><path d="M-120 200 l14 -14 l14 14 l-14 14Z"/><path d="M-60 210 l14 -14 l14 14 l-14 14Z"/><path d="M0 200 l14 -14 l14 14 l-14 14Z"/><path d="M60 210 l14 -14 l14 14 l-14 14Z"/><path d="M110 200 l14 -14 l14 14 l-14 14Z"/></g>
+    <rect x="-170" y="168" width="340" height="8" fill="#FFFFFF" opacity=".7"/>
+    <rect x="-26" y="60" width="52" height="52" rx="16" fill="url(#skin)"/>
+    <g id="tioHead">
+      <circle cx="0" cy="0" r="84" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-84 6 Q-92 -40 -66 -60 Q-74 -20 -70 14Z M84 6 Q92 -40 66 -60 Q74 -20 70 14Z" fill="#C8C8C8" stroke="#8A8A8A" stroke-width="3"/>
+      <ellipse cx="-20" cy="-58" rx="28" ry="10" fill="#FFFFFF" opacity=".35"/>
+      <g fill="none" stroke="#2D3A46" stroke-width="5"><circle cx="-32" cy="2" r="22"/><circle cx="32" cy="2" r="22"/><path d="M-10 2 H10"/></g>
+      <g id="tioEyes"><circle cx="-32" cy="4" r="6" fill="#22160F"/><circle cx="32" cy="4" r="6" fill="#22160F"/></g>
+      <path d="M-50 -30 q16 -8 32 -2 M18 -32 q16 -6 32 2" stroke="#8A8A8A" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <ellipse cx="0" cy="30" rx="13" ry="10" fill="#E2959A"/>
+      <path d="M-42 46 Q-20 34 0 42 Q20 34 42 46 Q20 56 0 50 Q-20 56 -42 46Z" fill="#9A9A9A"/>
+      <path id="tioMouth" d="M-20 62 q20 14 40 0" stroke="#7A4A33" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-56" cy="34" rx="14" ry="8" fill="#F08E86" opacity=".7"/><ellipse cx="56" cy="34" rx="14" ry="8" fill="#F08E86" opacity=".7"/>
+    </g>
+    <g id="tioArm">
+      <path d="M-120 150 Q-200 110 -230 10" stroke="url(#jumper)" stroke-width="50" fill="none" stroke-linecap="round"/>
+      <g id="tioHand" transform="translate(-235 -20)">
+        <g transform="translate(0 -40) scale(1.05)"><use href="#copa"/></g>
+        <circle cx="0" cy="40" r="26" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      </g>
+    </g>
+  </g>
+  <!-- mesa -->
+  <rect x="0" y="1260" width="1080" height="70" fill="url(#cloth)"/>
+  <path d="M0 1330 H1080 V1360 Q990 1380 900 1360 Q810 1380 720 1360 Q630 1380 540 1360 Q450 1380 360 1360 Q270 1380 180 1360 Q90 1380 0 1360Z" fill="#E2483D"/>
+  <rect x="0" y="1360" width="1080" height="560" fill="url(#cab)"/>
+  <g transform="translate(190 1150)"><use href="#botella"/></g>
+  <g transform="translate(390 1255)"><ellipse cx="0" cy="0" rx="110" ry="22" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5"/><rect x="-70" y="-34" width="60" height="30" rx="6" fill="#E9C98A" stroke="#8E6239" stroke-width="3"/><rect x="0" y="-30" width="56" height="26" rx="6" fill="#F3E4C2" stroke="#8E6239" stroke-width="3"/><g fill="#B98756"><circle cx="-50" cy="-20" r="5"/><circle cx="-28" cy="-24" r="5"/><circle cx="14" cy="-18" r="4"/><circle cx="36" cy="-20" r="4"/></g></g>
+  <g id="hearts0"></g>
+  <g id="bubble0">
+    <rect x="-270" y="-56" width="540" height="112" rx="40" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+    <path d="M120 50 L160 104 L170 50Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/><rect x="114" y="44" width="62" height="12" fill="#FFFFFF"/>
+    <text id="bub0T" x="0" y="16" text-anchor="middle" class="blk" font-size="44" fill="#7A0F2A">¡ES BUENA PARA EL CORAZÓN!</text>
+  </g>
+  <g id="tag0">
+    <rect x="-200" y="-36" width="400" height="72" rx="36" fill="#FFFFFF" stroke="#E2483D" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="11" text-anchor="middle" font-size="32" fill="#C2302A" letter-spacing="2">¿UNA AL DÍA?</text>
+  </g>
+  <g id="stamp0" opacity="0"><rect x="-230" y="-80" width="460" height="160" rx="22" fill="#FFFFFF" fill-opacity=".85" stroke="#E2483D" stroke-width="14"/><text x="0" y="44" text-anchor="middle" class="blk" font-size="130" fill="#E2483D" letter-spacing="6">MITO</text></g>
+</g>
+<rect id="vignR" width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- ===== escena 1: 107 estudios, 4,8 millones ===== -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="url(#labG)"/>
+  <g opacity=".35" stroke="#9DC3E0" stroke-width="2"><g id="grid1"></g></g>
+  <g id="card1" opacity="0"><rect x="-340" y="-90" width="680" height="180" rx="26" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5" filter="url(#drop)"/><rect x="-340" y="-90" width="680" height="56" rx="26" fill="#2D3A46"/><rect x="-340" y="-60" width="680" height="26" fill="#2D3A46"/>
+    <text class="mono" x="0" y="-52" text-anchor="middle" font-size="28" fill="#FFC23D" letter-spacing="4">METAANÁLISIS · 2023</text>
+    <text x="0" y="22" text-anchor="middle" class="blk" font-size="42" fill="#1B232B">JAMA Network Open</text>
+    <text class="mono" x="0" y="64" text-anchor="middle" font-size="24" fill="#4A5561">Zhao et al. · cohortes de todo el mundo</text></g>
+  <g id="papers1"></g>
+  <text id="cnt1" x="540" y="1200" text-anchor="middle" class="blk" font-size="150" fill="#1B232B" opacity="0">0</text>
+  <text id="cnt1L" x="540" y="1255" text-anchor="middle" class="mono" font-size="34" fill="#4A5561" letter-spacing="6" opacity="0">ESTUDIOS</text>
+  <g id="crowd1"></g>
+  <g id="pill1" opacity="0"><rect x="-330" y="-50" width="660" height="100" rx="50" fill="#3A86FF" stroke="#FFFFFF" stroke-width="5"/><text id="pill1T" x="0" y="18" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">4,8 MILLONES DE PERSONAS</text></g>
+</g>
+
+<!-- ===== escena 2: A vs B, beber poco = no beber ===== -->
+<g id="g2">
+  <rect width="540" height="1920" fill="url(#warmG)"/>
+  <rect x="540" width="540" height="1920" fill="url(#coolG)"/>
+  <rect x="534" y="0" width="12" height="1920" fill="#FFFFFF" opacity=".85"/>
+  <g id="hdrL"><rect x="-200" y="-40" width="400" height="80" rx="40" fill="#7A0F2A" stroke="#FFFFFF" stroke-width="4"/><text x="0" y="15" text-anchor="middle" class="blk" font-size="42" fill="#FFFFFF">BEBÍA POCO</text></g>
+  <g id="hdrR"><rect x="-200" y="-40" width="400" height="80" rx="40" fill="#1F5FCC" stroke="#FFFFFF" stroke-width="4"/><text x="0" y="15" text-anchor="middle" class="blk" font-size="42" fill="#FFFFFF">NUNCA BEBIÓ</text></g>
+  <g id="glL" transform="translate(270 600)"><use href="#copa" transform="scale(1.5)"/></g>
+  <g id="glR" transform="translate(810 600)"><use href="#vaso" transform="scale(1.5)"/></g>
+  <g id="bars2"></g>
+  <g id="eq2" opacity="0"><circle r="70" fill="#FFC23D" stroke="#FFFFFF" stroke-width="6"/><path d="M-34 -14 H34 M-34 16 H34" stroke="#1B232B" stroke-width="14" stroke-linecap="round"/></g>
+  <g id="stamp2" opacity="0"><rect x="-330" y="-60" width="660" height="120" rx="20" fill="#0B121A" fill-opacity=".7" stroke="#FFC23D" stroke-width="10"/><text x="0" y="22" text-anchor="middle" class="blk" font-size="62" fill="#FFC23D">NO VIVÍAN MÁS</text></g>
+</g>
+
+<!-- ===== escena 3: el truco de los "abstemios" ===== -->
+<g id="g3">
+  <rect width="1080" height="1920" fill="url(#darkG)"/>
+  <g id="tag3a" opacity="0"><rect x="-200" y="-44" width="400" height="88" rx="44" fill="#FFC23D"/><text x="0" y="16" text-anchor="middle" class="blk" font-size="48" fill="#1B232B">EL TRUCO</text></g>
+  <g id="box3">
+    <rect x="-420" y="-300" width="840" height="600" rx="30" fill="#132231" stroke="#3A86FF" stroke-width="6" stroke-dasharray="22 14"/>
+    <rect x="-260" y="-336" width="520" height="72" rx="36" fill="#1F5FCC"/>
+    <text x="0" y="-288" text-anchor="middle" class="mono" font-size="34" fill="#FFFFFF" letter-spacing="3">«NO BEBEDORES»</text>
+  </g>
+  <g id="people3"></g>
+  <g id="lens3"><circle r="120" fill="url(#lensG)" stroke="#2D3A46" stroke-width="16"/><circle r="120" fill="none" stroke="#C9D2DB" stroke-width="6"/><rect x="80" y="80" width="40" height="150" rx="16" fill="#8E6239" stroke="#2D3A46" stroke-width="6" transform="rotate(-45 100 100)"/></g>
+  <g id="tag3b" opacity="0"><rect x="-300" y="-40" width="600" height="80" rx="40" fill="#E2483D" stroke="#FFFFFF" stroke-width="5"/><text x="0" y="15" text-anchor="middle" class="blk" font-size="42" fill="#FFFFFF">EXBEBEDORES</text></g>
+  <g id="tag3c" opacity="0"><rect x="-300" y="-36" width="600" height="72" rx="36" fill="#FFFFFF" stroke="#E2483D" stroke-width="5"/><text class="mono" x="0" y="12" text-anchor="middle" font-size="32" fill="#C2302A" letter-spacing="2">MUCHOS, YA ENFERMOS</text></g>
+  <g id="tag3d" opacity="0"><rect x="-400" y="-36" width="800" height="72" rx="36" fill="#2D3A46" stroke="#FFC23D" stroke-width="4"/><text class="mono" x="0" y="12" text-anchor="middle" font-size="30" fill="#FFC23D" letter-spacing="1">ASÍ, BEBER POCO PARECÍA SANO</text></g>
+</g>
+
+<!-- ===== escena 4: OMS, ningún nivel seguro ===== -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="url(#labG)"/>
+  <g opacity=".35" stroke="#9DC3E0" stroke-width="2"><g id="grid4"></g></g>
+  <g id="card4" opacity="0"><rect x="-300" y="-50" width="600" height="100" rx="24" fill="#2D3A46" filter="url(#drop)"/><text class="mono" x="0" y="-6" text-anchor="middle" font-size="28" fill="#FFC23D" letter-spacing="3">OMS · EUROPA · 2023</text><text class="mono" x="0" y="30" text-anchor="middle" font-size="24" fill="#FFFFFF">The Lancet Public Health</text></g>
+  <g id="glass4" transform="translate(270 1000)">
+    <g transform="scale(2)">
+      <use href="#copaE"/>
+      <g clip-path="url(#bowlClip)"><rect id="wine4" x="-80" y="-30" width="160" height="80" fill="url(#wineG)"/><ellipse id="wine4top" cx="0" cy="-30" rx="70" ry="9" fill="#C42B4C"/></g>
+    </g>
+  </g>
+  <text id="drops4" x="270" y="1250" text-anchor="middle" class="mono" font-size="30" fill="#2D3A46" letter-spacing="2" opacity="0">COPAS: 3</text>
+  <g id="gauge4" transform="translate(760 950)">
+    <path d="M-220 0 A220 220 0 0 1 -155.6 -155.6" stroke="#2A9D8F" stroke-width="44" fill="none"/>
+    <path d="M-155.6 -155.6 A220 220 0 0 1 155.6 -155.6" stroke="#F7B500" stroke-width="44" fill="none"/>
+    <path d="M155.6 -155.6 A220 220 0 0 1 220 0" stroke="#E2483D" stroke-width="44" fill="none"/>
+    <text class="mono" x="-250" y="60" font-size="26" fill="#1F7A6F" letter-spacing="1">SEGURO</text>
+    <path id="xSafe" d="M-262 50 L-128 50" stroke="#E2483D" stroke-width="8" stroke-linecap="round" opacity="0"/>
+    <text class="mono" x="0" y="-250" text-anchor="middle" font-size="26" fill="#2D3A46" letter-spacing="2">RIESGO</text>
+    <g id="needle4"><path d="M-8 0 L0 -190 L8 0Z" fill="#1B232B"/><circle r="20" fill="#1B232B" stroke="#FFFFFF" stroke-width="5"/></g>
+  </g>
+  <g id="pill4" opacity="0"><rect x="-430" y="-56" width="860" height="112" rx="56" fill="#E2483D" stroke="#FFFFFF" stroke-width="6"/><text id="pill4T" x="0" y="20" text-anchor="middle" class="blk" font-size="56" fill="#FFFFFF">NINGÚN NIVEL ES SEGURO</text></g>
+  <g id="pill4b" opacity="0"><rect x="-330" y="-40" width="660" height="80" rx="40" fill="#2D3A46"/><text class="mono" x="0" y="12" text-anchor="middle" font-size="32" fill="#FFFFFF" letter-spacing="1">AL MENOS 7 TIPOS DE CÁNCER</text></g>
+</g>
+
+<!-- ===== escena 5: chuleta ===== -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="930" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#FFC23D"/><rect x="60" y="400" width="960" height="50" fill="#FFC23D"/>
+    <text id="chTitle" x="540" y="375" text-anchor="middle" class="blk" font-size="60" fill="#1B232B">LA COPITA «SANA»: MITO</text>
+    <text class="mono" x="540" y="425" text-anchor="middle" font-size="30" fill="#7A2B12" letter-spacing="3">LO QUE DICE LA CIENCIA</text>
+    <g id="rules"></g>
+    <text id="chFoot" class="mono" x="540" y="1190" text-anchor="middle" font-size="22" fill="#6B7682">*JAMA Netw Open 2023 (observacional) · OMS · no es consejo médico</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1270" width="960" height="150" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1345)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text id="sendTxt1" x="590" y="1335" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">MÁNDASELO A TU TÍO,</text>
+    <text id="sendTxt2" x="590" y="1395" text-anchor="middle" class="blk" font-size="50" fill="#FFC23D">EL DEL VINITO</text>
+  </g>
+  <g id="ctaC">
+    <rect x="240" y="1460" width="600" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1535" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">SÍGUEME</text>
+    <text class="mono" x="540" y="1640" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(930 101)"><rect x="-90" y="-26" width="180" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="5">VINO</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#4A5561" opacity="0">Fuente: Zhao et al., JAMA Netw Open 2023</text>
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 71; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function pop(id, t, t0, x, y, d = .4, s0 = 1) { const e = typeof id === "string" ? $(id) : id; const p = eb((t - t0) / d); e.setAttribute("opacity", clamp((t - t0) / .15)); e.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p) * s0})`); }
+const fit = (e, w) => { e.removeAttribute("textLength"); if (e.getComputedTextLength() > w) { e.setAttribute("textLength", w); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+
+// ---------- estáticos ----------
+// nieve en la ventana
+const SN = []; for (let i = 0; i < 22; i++) SN.push({ el: mk("use", { href: "#snow" }, $("snow0")), x: 92 + rnd() * 316, ph: rnd(), s: .5 + rnd() * .7 });
+// guirnalda de luces
+const LG = []; for (let i = 0; i < 9; i++) { const x = 60 + i * 47; const y = 560 + Math.sin((x - 40) / 210 * Math.PI) * 32 + 8; LG.push(mk("circle", { cx: x, cy: y + 10, r: 11, fill: ["#FFC23D", "#E2483D", "#3A86FF"][i % 3] }, $("lights0"))); }
+// corazones que suben (escena 0)
+const HE = []; for (let i = 0; i < 6; i++) HE.push({ el: mk("use", { href: "#heart", fill: "#E2483D", opacity: 0 }, $("hearts0")), ph: i / 6, dx: (rnd() - .5) * 80 });
+// cuadrículas
+for (const id of ["grid1", "grid4"]) { for (let x = 0; x <= 1080; x += 60) mk("line", { x1: x, y1: 0, x2: x, y2: 1920 }, $(id)); for (let y = 0; y <= 1920; y += 60) mk("line", { x1: 0, y1: y, x2: 1080, y2: y }, $(id)); }
+// 107 papeles (escena 1)
+const PA = []; for (let i = 0; i < 107; i++) { const c = i % 12, r = Math.floor(i / 12); PA.push({ el: mk("use", { href: "#paper" }, $("papers1")), x: 125 + c * 75, y: 560 + r * 52, r: (rnd() - .5) * 16, fx: (rnd() - .5) * 900, fy: -300 - rnd() * 400 }); }
+// multitud (escena 1)
+const CR = []; for (let i = 0; i < 48; i++) { const c = i % 12, r = Math.floor(i / 12); CR.push({ el: mk("use", { href: "#pp" }, $("crowd1")), x: 120 + c * 76 + (r % 2) * 20, y: 1450 + r * 58 }); }
+// barras de vida (escena 2)
+const BARS = [270, 810].map((x, i) => { const g = mk("g", { transform: `translate(${x} 0)` }, $("bars2"));
+  mk("rect", { x: -70, y: 900, width: 140, height: 640, rx: 22, fill: "#000", opacity: .35 }, g);
+  const f = mk("rect", { x: -70, y: 1540, width: 140, height: 0, rx: 22, fill: i ? "#3A86FF" : "#C42B4C" }, g);
+  const hz = mk("use", { href: "#heart", fill: "#FFFFFF", transform: "translate(0 1540) scale(.8)" }, g);
+  const lb = mk("text", { x: 0, y: 1610, "text-anchor": "middle", class: "mono", "font-size": 28, fill: "#FFFFFF", "letter-spacing": 2 }, g); lb.textContent = "AÑOS DE VIDA";
+  return { f, hz }; });
+// personas en la caja (escena 3)
+const P3 = []; for (let i = 0; i < 15; i++) { const c = i % 5, r = Math.floor(i / 5); const ex = [1, 4, 7, 10, 13].includes(i);
+  const g = mk("g", {}, $("people3")); const a = mk("use", { href: "#pp" }, g); const b = mk("use", { href: "#ppR", opacity: 0 }, g);
+  const bad = mk("g", { opacity: 0 }, g); mk("circle", { cx: 26, cy: -52, r: 22, fill: "#FFFFFF", stroke: "#E2483D", "stroke-width": 4 }, bad); mk("use", { href: "#copa", transform: "translate(26 -54) scale(.16)" }, bad); mk("path", { d: "M10 -68 L42 -36", stroke: "#E2483D", "stroke-width": 5, "stroke-linecap": "round" }, bad);
+  P3.push({ g, a, b, bad, ex, x: 240 + c * 150, y: 820 + r * 170 }); }
+// chuleta
+const FITS = [];
+const RULES = [["icoGlass", "Beber poco no alarga la vida", "107 estudios, 4,8 millones de personas"], ["icoShield", "Ningún nivel es seguro", "OMS: el riesgo empieza con la 1.ª gota"], ["icoRibbon", "Causa al menos 7 cánceres", "entre ellos, colon y mama (OMS)"], ["icoHeart", "¿Y el corazón? No compensa", "ningún estudio ve más beneficio que riesgo"]];
+RULES.forEach((r, i) => { const g = mk("g", { transform: `translate(0 ${545 + i * 168})` }, $("rules"));
+  if (i) mk("line", { x1: 110, y1: -84, x2: 970, y2: -84, stroke: "#E9E1D2", "stroke-width": 3 }, g);
+  mk("use", { href: "#" + r[0], transform: "translate(160 0) scale(1.35)" }, g);
+  const a = mk("text", { x: 240, y: -6, class: "blk", "font-size": 50, fill: "#1B232B" }, g); a.textContent = r[1]; FITS.push([a, 740]);
+  const b = mk("text", { class: "mono", x: 242, y: 44, "font-size": 29, fill: "#4A5561" }, g); b.textContent = r[2]; FITS.push([b, 730]); });
+FITS.push([$("sendTxt1"), 790], [$("sendTxt2"), 790], [$("chFoot"), 900], [$("chTitle"), 900], [$("bub0T"), 500], [$("pill1T"), 620], [$("pill4T"), 800]);
+let fitted = false;
+
+// ---------- karaoke ----------
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", class: "blk", "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); ts.textContent = (j ? " " : "") + (/^OMS/.test(w[0]) ? w[0] : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1760 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// ---------- gancho ----------
+const HOOK = window.__HOOK || ["LA COPITA DE VINO", "NO ES *SANA*"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+window.render = function (t) {
+  if (!fitted) { FITS.forEach(([e, w]) => fit(e, w)); fitted = true; }
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start;
+  ["g1", "g2", "g3", "g4", "g5"].forEach((id, i) => show(id, i + 1 === s));
+  show("world", s === 0); show("vignR", s === 0);
+  $("brandTxt").setAttribute("fill", s === 0 || s === 1 || s === 4 ? "#2D3A46" : "#FFFFFF");
+  $("srcTxt").setAttribute("opacity", s === 1 ? 1 : 0);
+
+  if (s === 0) {
+    // el tío levanta la copa y brinda
+    const br = Math.sin(t * 5);
+    $("tioHand").setAttribute("transform", `translate(${-235 + br * 6} ${-20 - Math.abs(br) * 14}) rotate(${br * 5})`);
+    $("tioHead").setAttribute("transform", `rotate(${-5 + Math.sin(t * 2.4) * 3})`);
+    $("tioMouth").setAttribute("d", `M-20 62 q20 ${10 + 8 * Math.abs(Math.sin(t * 7))} 40 0`);
+    SN.forEach(f => { const q = (t * .25 + f.ph) % 1; f.el.setAttribute("transform", `translate(${f.x + Math.sin(t * 2 + f.ph * 7) * 8} ${580 + q * 240}) scale(${f.s})`); });
+    LG.forEach((l, i) => l.setAttribute("opacity", (.45 + .55 * Math.abs(Math.sin(t * 3 + i))).toFixed(2)));
+    HE.forEach(h => { const q = (t * .7 + h.ph) % 1; h.el.setAttribute("opacity", (Math.sin(q * Math.PI) * .9).toFixed(2)); h.el.setAttribute("transform", `translate(${455 + h.dx + Math.sin(q * 6) * 14} ${850 - q * 260}) scale(${.5 + q * .4})`); });
+    $("bubble0").setAttribute("transform", `translate(560 ${690 + Math.sin(t * 3) * 4}) scale(${1 + .02 * Math.sin(t * 5)})`);
+    $("tag0").setAttribute("transform", `translate(540 1500) scale(${1.3 + .04 * Math.sin(t * 6)})`);
+    const ts = W(0, 4) - .05, sk = clamp((t - ts) / .22);
+    $("stamp0").setAttribute("opacity", sk); $("stamp0").setAttribute("transform", `translate(560 700) rotate(-8) scale(${2.2 - 1.2 * eo(sk)})`);
+  }
+  if (s === 1) {
+    pop("card1", t, L[1].start, 540, 400, .45);
+    const tp = W(1, 3) - .15, te = W(1, 6);
+    const n = Math.round(107 * clamp((t - tp) / (te - tp)));
+    PA.forEach((p, i) => { const born = tp + i * (te - tp) / 107; const k = eo((t - born) / .35);
+      p.el.setAttribute("opacity", t > born ? 1 : 0); p.el.setAttribute("transform", `translate(${lerp(540 + p.fx, p.x, k).toFixed(1)} ${lerp(p.fy, p.y, k).toFixed(1)}) rotate(${(p.r + (1 - k) * 180).toFixed(0)}) scale(1.3)`); });
+    $("cnt1").textContent = n; $("cnt1").setAttribute("opacity", t > tp ? 1 : 0); $("cnt1L").setAttribute("opacity", t > tp ? 1 : 0);
+    const shift = eio((t - W(1, 7) + .2) / .5);
+    $("cnt1").setAttribute("transform", `translate(0 ${-shift * 10}) scale(1)`);
+    const tc = W(1, 7) - .1;
+    CR.forEach((c, i) => { const born = tc + i * .02; const k = eb((t - born) / .3); c.el.setAttribute("opacity", t > born ? 1 : 0); c.el.setAttribute("transform", `translate(${c.x} ${c.y + Math.sin(t * 5 + i) * 3}) scale(${Math.max(.01, k) * 1.25})`); });
+    pop("pill1", t, W(1, 8) - .1, 540, 1345, .35, 1 + .02 * Math.sin(t * 7));
+    if (t < W(1, 8) - .1) $("pill1").setAttribute("opacity", 0);
+  }
+  if (s === 2) {
+    pop("hdrL", t, L[2].start, 270, 330, .35); pop("hdrR", t, W(2, 7) - .3, 810, 330, .35);
+    if (t < W(2, 7) - .3) $("hdrR").setAttribute("opacity", 0);
+    $("glL").setAttribute("transform", `translate(270 ${590 + Math.sin(t * 3) * 8}) rotate(${Math.sin(t * 2) * 4}) scale(.85)`);
+    $("glR").setAttribute("transform", `translate(810 ${590 + Math.sin(t * 3 + 1) * 8}) rotate(${Math.sin(t * 2 + 1) * 4}) scale(.85)`);
+    $("glR").setAttribute("opacity", clamp((t - W(2, 7) + .3) / .2));
+    const g1 = eio((t - W(2, 3)) / 1.6), g2 = eio((t - W(2, 8)) / 1.0);
+    [g1, g2].forEach((g, i) => { const h = 600 * g; BARS[i].f.setAttribute("y", 1540 - h); BARS[i].f.setAttribute("height", h); BARS[i].hz.setAttribute("transform", `translate(0 ${1540 - h + 40}) scale(${.8 + .06 * Math.sin(t * 8)})`); BARS[i].hz.setAttribute("opacity", clamp((h - 60) / 40)); });
+    const te = W(2, 10);
+    pop("eq2", t, te - .2, 540, 1240, .35);
+    if (t < te - .2) $("eq2").setAttribute("opacity", 0);
+    const sk = clamp((t - te - .25) / .22);
+    $("stamp2").setAttribute("opacity", sk); $("stamp2").setAttribute("transform", `translate(540 845) rotate(-4) scale(${2 - eo(sk)})`);
+  }
+  if (s === 3) {
+    pop("tag3a", t, L[3].start, 540, 330, .35);
+    $("box3").setAttribute("transform", `translate(540 990) scale(${eb((t - W(3, 2) + .2) / .4)})`); $("box3").setAttribute("opacity", clamp((t - W(3, 2) + .2) / .15));
+    const tl = W(3, 5) - .2, tx = W(3, 7) - .1;
+    P3.forEach((p, i) => { const born = W(3, 2) + i * .04; const k = eb((t - born) / .3);
+      const rv = p.ex ? clamp((t - tx - [1, 4, 7, 10, 13].indexOf(i) * .18) / .25) : 0;
+      p.a.setAttribute("opacity", 1 - rv); p.b.setAttribute("opacity", rv); p.bad.setAttribute("opacity", rv);
+      p.g.setAttribute("opacity", t > born ? 1 : 0); p.g.setAttribute("transform", `translate(${p.x + (p.ex ? Math.sin(t * 9 + i) * 3 * rv : 0)} ${p.y + 25 + Math.sin(t * 4 + i) * 3}) scale(${Math.max(.01, k) * 1.7})`); });
+    // lupa recorre la caja
+    const lk = clamp((t - tl) / 2.4);
+    const lx = 300 + Math.sin(lk * Math.PI * 2.2) * 260 + lk * 200, ly = 900 + Math.sin(lk * Math.PI * 3) * 120 + lk * 100;
+    $("lens3").setAttribute("opacity", clamp((t - tl) / .2) * (1 - clamp((t - W(3, 8)) / .3)));
+    $("lens3").setAttribute("transform", `translate(${lx} ${ly}) rotate(${Math.sin(t * 3) * 6})`);
+    pop("tag3b", t, tx + .2, 540, 1380, .35);
+    pop("tag3c", t, W(3, 8) - .1, 540, 1480, .35);
+    if (t < W(3, 8) - .1) $("tag3c").setAttribute("opacity", 0);
+    if (t < tx + .2) $("tag3b").setAttribute("opacity", 0);
+    pop("tag3d", t, W(3, 10) + .25, 540, 1590, .35);
+    if (t < W(3, 10) + .25) $("tag3d").setAttribute("opacity", 0);
+  }
+  if (s === 4) {
+    pop("card4", t, L[4].start, 540, 420, .4);
+    // la copa se vacía, pero la aguja no llega nunca a "seguro"
+    const d = clamp((t - W(4, 3)) / 3.2);
+    const lvl = lerp(-30, 26, d);
+    $("wine4").setAttribute("y", lvl); $("wine4top").setAttribute("cy", lvl); $("wine4top").setAttribute("rx", lerp(66, 24, d)); $("wine4top").setAttribute("opacity", d > .97 ? 0 : 1);
+    $("drops4").setAttribute("opacity", clamp((t - W(4, 3)) / .2));
+    $("drops4").textContent = d < .35 ? "MUCHO" : d < .7 ? "POCO" : d < .95 ? "UNA GOTA" : "UNA GOTA";
+    const ang = lerp(60, -28, d) + Math.sin(t * 9) * 3;
+    $("needle4").setAttribute("transform", `rotate(${ang})`);
+    const tn = W(4, 6) - .1;
+    $("xSafe").setAttribute("opacity", clamp((t - tn) / .2));
+    pop("pill4", t, tn, 540, 1420, .35, 1 + .02 * Math.sin(t * 7));
+    if (t < tn) $("pill4").setAttribute("opacity", 0);
+    pop("pill4b", t, W(4, 10), 540, 1560, .35);
+    if (t < W(4, 10)) $("pill4b").setAttribute("opacity", 0);
+    $("glass4").setAttribute("transform", `translate(270 ${900 + Math.sin(t * 2) * 5}) rotate(${Math.sin(t * 1.5) * 3})`);
+  }
+  if (s === 5) {
+    const p = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p) * 120})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .3));
+    $("sendStrip").setAttribute("opacity", clamp((t - L[5].start - .2) / .3));
+    $("ctaC").setAttribute("opacity", clamp((t - W(5, 7) + .1) / .3));
+  }
+  const cut = (s > 0 && lt < .12);
+  $("flash").setAttribute("opacity", (cut && s !== 5 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  if (s === 5) $("cap").innerHTML = ""; else caption(t);
+};
+</script>
+</body></html>
