@@ -35,3 +35,5 @@
 - 2026-12-12-0930-azucar-cancer.txt · publicado 15/12 20:02 · https://www.instagram.com/reel/Dg-uv9RTrlf/
 - 2026-12-15-0913-kilos-navidad.txt · publicado 16/12 15:04 · https://www.instagram.com/reel/DhAxEAjBuWc/
 - 2026-12-15-1313-huevo-flota.txt · publicado 16/12 20:05 · https://www.instagram.com/reel/DhBUA2mMCX-/
+- 2026-12-16-1313-copa-vino.txt · programado en vidIQ 17/12 14:00 (postId efa0b7d2-9e4d-44ef-9ac4-078fbb9f99d2)
+- 2026-12-13-1313-desayuno-adelgaza.txt · programado en vidIQ 17/12 20:00 (postId 59ab93cb-ea56-41e3-8112-b17f1259fc5c)
