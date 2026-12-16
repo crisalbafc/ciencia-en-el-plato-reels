@@ -59,7 +59,13 @@
 - cienciadelcampo (ciencia de los alimentos desde el campo: leche, huevos, almendras, cebolla; mediana, publica a diario)
 - elnutridice (Juan Mesa, nutricionista, Colombia; explica estudios recientes con sus limitaciones; mediana, verificado)
 
+## 2026-12-16 (1)
+- lau_dietista (Laura Ibáñez, dietista-nutricionista, Almería; recetas fáciles y desmonta mitos de "comida de bote", creatina y batidos; pequeña, activa)
+
 ## Vistas pero no propuestas aún (revisar antes)
+- (16/12: "divulgación alimentación farmacéutica" (2K-500K) solo devolvió ya seguidas; "recetas saludables dietista-nutricionista" dio 1 nueva útil. farmagemma (Gemma del Caño) existe pero su último reel es del 16/10: revisar actividad. Hoy 1 propuesta, quedan 12 huecos hasta 50)
+- sole.nutricion (María Soledad Bueno, nutricionista, 23K; activa, pero se presenta como "coach ontológico": dudosa)
+- Descartadas 16/12: recetas.paradiabetico.200 y recetas.dulce.balance (recetarios tipo granja de contenido), espejimeneztrainer (coach de pérdida de grasa)
 - (15/12: "desperdicio alimentario y conservación" y "química y ciencia de la cocina" (2K-500K) no dieron ninguna cuenta nueva útil: gogreenwithalexa, themindfulflavors, cocktailnose y pocket_mechanics en inglés o fuera de tema; el resto ya vistas/descartadas. Hoy 0 propuestas, siguen 13 huecos hasta 50. El descubrimiento de vidIQ parece agotado: probar handles concretos de España)
 - (14/12: "química de la repostería" (2K-300K) y "nutrición basada en evidencia España" (2K-500K) no dieron ninguna cuenta nueva útil (solo yonave.nunez, chef.explains, macafrutis y ya seguidas; roxysbakeryusa es pastelería comercial en EE. UU.); hoy 0 propuestas, siguen 13 huecos hasta 50. Probar handles concretos de España)
 - (13/12: "microbiota y nutrición digestiva" y "alimentación vegetariana basada en evidencia" (2K-300K) no dieron ninguna cuenta útil; hoy 0 propuestas, siguen 13 huecos hasta 50. Probar handles concretos de España o temas como cocina de aprovechamiento, química de la repostería)

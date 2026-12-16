@@ -59,3 +59,7 @@
 ## 2026-12-15
 - https://www.instagram.com/reel/Dg9F-8iJ-H7/ (soyrafacarbajal, pollo "sin hormonas": crecen por selección genética)
 - https://www.instagram.com/reel/Dg8JpZiIR2S/ (farmaceuticofernandez, en Colombia llaman «esperma» a la cera de las velas)
+
+## 2026-12-16
+- https://www.instagram.com/reel/Dg-PmOpIaiG/ (farmaceuticofernandez, comer comida podrida para "desmentir" la teoría de los gérmenes)
+- https://www.instagram.com/reel/Dg-1kZlBZvc/ (marinajimeneznutri, qué come en un día una nutricionista: chía, ensalada con sardinillas, verduras en freidora de aire)
