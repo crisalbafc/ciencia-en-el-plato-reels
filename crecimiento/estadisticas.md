@@ -172,3 +172,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 35
 | huevo flota (16/12 20:05, 1 h) | 191 | 42 % | 36 % | 0 | 0 |
 | azúcar-cáncer (15/12) | 187 | 29 % | 49 % | 1 | 1 |
 | aluminio (15/12) | 155 | 36 % | 32 % | 0 | 0 |
+
+## 17/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 37
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| copa de vino (17/12 14:05) | 210 | 36 % | 42 % | 0 | 1 |
+| desayuno (17/12 20:10, 1 h) | 129 | 32 % | 50 % | 0 | 0 |
+| huevo flota (16/12) | 1.167 | 48 % | 35 % | 0 | 1 |
+| kilos Navidad (16/12) | 1.254 | 47 % | 27 % | 0 | 1 |
