@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="floorG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B98756"/><stop offset="1" stop-color="#7A5432"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="woodG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C99A6B"/><stop offset=".5" stop-color="#DDB283"/><stop offset="1" stop-color="#A97848"/></linearGradient>
+  <linearGradient id="nougat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E2B8"/><stop offset=".5" stop-color="#E8CB8C"/><stop offset="1" stop-color="#C99B57"/></linearGradient>
+  <linearGradient id="wrapG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D8392F"/><stop offset=".55" stop-color="#B0231B"/><stop offset="1" stop-color="#7E1610"/></linearGradient>
+  <linearGradient id="goldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE9A3"/><stop offset=".5" stop-color="#E5B53F"/><stop offset="1" stop-color="#B8861F"/></linearGradient>
+  <linearGradient id="binG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C8692"/><stop offset=".25" stop-color="#E2E8EE"/><stop offset=".45" stop-color="#B7C1CB"/><stop offset="1" stop-color="#5C6672"/></linearGradient>
+  <linearGradient id="bagG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A5561"/><stop offset=".5" stop-color="#2A323B"/><stop offset="1" stop-color="#151A20"/></linearGradient>
+  <linearGradient id="labG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF5FF"/><stop offset="1" stop-color="#C9E2F5"/></linearGradient>
+  <linearGradient id="meatG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F28B8B"/><stop offset=".5" stop-color="#D9545A"/><stop offset="1" stop-color="#A8323A"/></linearGradient>
+  <linearGradient id="fishG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE8F2"/><stop offset=".5" stop-color="#9FB6C9"/><stop offset="1" stop-color="#6E879C"/></linearGradient>
+  <linearGradient id="trayG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D9DEE4"/></linearGradient>
+  <linearGradient id="warmG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A1424"/><stop offset="1" stop-color="#22070F"/></linearGradient>
+  <radialGradient id="darkG" cx=".5" cy=".45" r=".8"><stop offset="0" stop-color="#1D2A38"/><stop offset="1" stop-color="#0B121A"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <radialGradient id="glowY" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFC23D" stop-opacity=".6"/><stop offset="1" stop-color="#FFC23D" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowR" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E2483D" stop-opacity=".55"/><stop offset="1" stop-color="#E2483D" stop-opacity="0"/></radialGradient>
+  <radialGradient id="lensG" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".35"/><stop offset="1" stop-color="#BFE6FF" stop-opacity=".1"/></radialGradient>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <clipPath id="lblClip"><rect x="-420" y="-120" width="840" height="240" rx="24"/></clipPath>
+
+  <!-- tableta de turrón: origen en el centro -->
+  <g id="turron">
+    <rect x="-140" y="-56" width="280" height="112" rx="14" fill="url(#nougat)" stroke="#7A5432" stroke-width="5"/>
+    <g fill="#B07A3E" stroke="#7A5432" stroke-width="2"><ellipse cx="30" cy="-22" rx="16" ry="9" transform="rotate(-20 30 -22)"/><ellipse cx="80" cy="10" rx="16" ry="9" transform="rotate(25 80 10)"/><ellipse cx="44" cy="30" rx="15" ry="8" transform="rotate(-10 44 30)"/><ellipse cx="108" cy="-28" rx="14" ry="8" transform="rotate(10 108 -28)"/><ellipse cx="6" cy="16" rx="14" ry="8" transform="rotate(35 6 16)"/></g>
+    <rect x="-130" y="-48" width="250" height="10" rx="5" fill="#FFFFFF" opacity=".45"/>
+    <path d="M-146 -62 L-20 -62 L-28 -40 L-20 -18 L-28 4 L-20 26 L-28 48 L-20 62 L-146 62Z" fill="url(#wrapG)" stroke="#5E0F0A" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="-146" y="-14" width="118" height="28" fill="url(#goldG)"/>
+    <text x="-87" y="9" text-anchor="middle" class="blk" font-size="20" fill="#7E1610">TURRÓN</text>
+  </g>
+  <!-- cubo de basura de pedal (origen: centro de la boca) -->
+  <g id="cubo">
+    <path d="M-130 0 L130 0 L112 330 Q110 346 94 346 L-94 346 Q-110 346 -112 330Z" fill="url(#binG)" stroke="#3D4650" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="-60" y="336" width="60" height="22" rx="8" fill="#3D4650"/>
+    <path d="M-96 60 L-86 300" stroke="#FFFFFF" stroke-width="10" opacity=".45" stroke-linecap="round"/>
+    <ellipse cx="0" cy="0" rx="130" ry="22" fill="#1B232B" stroke="#3D4650" stroke-width="6"/>
+  </g>
+  <!-- bolsa de basura -->
+  <g id="bolsa">
+    <path d="M-62 -40 Q-80 40 -60 78 Q0 98 60 78 Q80 40 62 -40 Q30 -60 0 -56 Q-30 -60 -62 -40Z" fill="url(#bagG)" stroke="#0B0F13" stroke-width="4"/>
+    <path d="M-14 -56 L-26 -86 M14 -56 L26 -86 M-10 -58 Q0 -66 10 -58" stroke="#0B0F13" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M-36 -20 Q-44 20 -32 50" stroke="#FFFFFF" stroke-width="6" opacity=".25" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- bandeja de carne / pescado -->
+  <g id="bandeja">
+    <rect x="-250" y="-130" width="500" height="260" rx="34" fill="url(#trayG)" stroke="#8A96A3" stroke-width="6"/>
+    <path d="M-170 -60 Q-200 30 -110 70 Q-20 100 30 40 Q60 -10 20 -60 Q-60 -110 -170 -60Z" fill="url(#meatG)" stroke="#7E1F28" stroke-width="5"/>
+    <path d="M-140 -40 Q-90 -10 -40 -40 M-150 10 Q-80 40 -10 10" stroke="#FFE2E2" stroke-width="7" fill="none" opacity=".8" stroke-linecap="round"/>
+    <g transform="translate(130 10) rotate(-12)">
+      <path d="M-100 0 Q-40 -56 40 -20 L90 -50 L80 0 L90 50 L40 20 Q-40 56 -100 0Z" fill="url(#fishG)" stroke="#4A5D70" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="-66" cy="-6" r="8" fill="#1B232B"/><circle cx="-68" cy="-8" r="3" fill="#FFFFFF"/>
+      <path d="M-40 -16 Q-30 0 -40 16" stroke="#4A5D70" stroke-width="4" fill="none"/>
+    </g>
+    <rect x="-240" y="-120" width="480" height="240" rx="28" fill="#FFFFFF" opacity=".16"/>
+    <path d="M-200 -100 L-120 -100" stroke="#FFFFFF" stroke-width="10" opacity=".7" stroke-linecap="round"/>
+  </g>
+  <!-- iconos -->
+  <g id="icoBin"><circle r="34" fill="#4A5561"/><path d="M-16 -10 L16 -10 L13 20 L-13 20Z" fill="#FFFFFF"/><rect x="-20" y="-18" width="40" height="7" rx="3" fill="#FFFFFF"/><rect x="-6" y="-24" width="12" height="6" rx="2" fill="#FFFFFF"/></g>
+  <g id="icoFork"><circle r="34" fill="#2A9D8F"/><path d="M-10 -20 V-4 Q-10 4 -2 6 V22 M2 6 Q10 4 10 -4 V-20 M0 -20 V2" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <g id="icoClock"><circle r="34" fill="#2A9D8F"/><circle r="20" fill="none" stroke="#FFFFFF" stroke-width="5"/><path d="M0 -12 V0 L9 7" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <g id="icoShield"><circle r="34" fill="#E2483D"/><path d="M0 -22 L18 -14 Q18 10 0 22 Q-18 10 -18 -14Z" fill="#FFFFFF"/><path d="M-7 -6 L7 8 M7 -6 L-7 8" stroke="#E2483D" stroke-width="5" stroke-linecap="round"/></g>
+  <g id="icoEye"><circle r="34" fill="#3A86FF"/><path d="M-22 0 Q0 -20 22 0 Q0 20 -22 0Z" fill="#FFFFFF"/><circle r="7" fill="#3A86FF"/></g>
+  <g id="icoSnow"><circle r="34" fill="#5BC0EB"/><path d="M0 -22 V22 M-19 -11 L19 11 M-19 11 L19 -11" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/></g>
+  <g id="cal"><rect x="-20" y="-20" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#2D3A46" stroke-width="4"/><rect x="-20" y="-20" width="40" height="12" rx="4" fill="#E2483D"/><path d="M-10 2 H10 M-10 11 H4" stroke="#2D3A46" stroke-width="3"/></g>
+  <g id="star"><path d="M0 -20 L6 -6 L21 -6 L9 3 L13 18 L0 9 L-13 18 L-9 3 L-21 -6 L-6 -6Z"/></g>
+</defs>
+
+<!-- ===== escena 0 (portada): el chico tira el turrón "caducado" ===== -->
+<g id="world">
+  <rect width="1080" height="1320" fill="url(#wall)"/>
+  <rect x="0" y="880" width="1080" height="440" fill="url(#tiles)"/>
+  <!-- armario abierto con turrones nuevos -->
+  <g filter="url(#drop)">
+    <rect x="600" y="540" width="420" height="300" rx="14" fill="url(#cab)"/>
+    <rect x="616" y="556" width="388" height="268" rx="8" fill="#F4E9D6"/>
+    <rect x="616" y="690" width="388" height="10" fill="#C9B79A"/>
+    <g transform="translate(700 650) scale(.42)"><use href="#turron"/></g>
+    <g transform="translate(830 650) scale(.42)"><use href="#turron"/></g>
+    <g transform="translate(940 650) scale(.36)"><use href="#turron"/></g>
+    <g transform="translate(720 770) scale(.36) rotate(-6)"><use href="#turron"/></g>
+    <g transform="translate(880 772) scale(.4)"><use href="#turron"/></g>
+  </g>
+  <rect id="cabDoor" x="560" y="540" width="40" height="300" rx="8" fill="#3B4A57"/>
+  <!-- suelo -->
+  <rect x="0" y="1320" width="1080" height="600" fill="url(#floorG)"/>
+  <rect x="0" y="1320" width="1080" height="16" fill="#5E4026"/>
+  <!-- cubo -->
+  <g id="cubo0" transform="translate(300 1080)"><use href="#cubo"/>
+    <g id="lid0"><ellipse cx="0" cy="0" rx="134" ry="24" fill="url(#binG)" stroke="#3D4650" stroke-width="6"/><rect x="-24" y="-22" width="48" height="14" rx="6" fill="#3D4650"/></g>
+    <!-- basura que asoma -->
+    <g transform="translate(-50 -6) rotate(-16)"><rect x="-34" y="-40" width="68" height="50" rx="8" fill="#FFFFFF" stroke="#4A5561" stroke-width="4"/><rect x="-34" y="-40" width="68" height="14" fill="#3A86FF"/><text x="0" y="0" text-anchor="middle" class="mono" font-size="15" fill="#2D3A46">YOGUR</text></g>
+    <g transform="translate(46 -10) rotate(14)"><path d="M-46 10 Q-50 -34 0 -38 Q50 -34 46 10Z" fill="#D9A15C" stroke="#8E6239" stroke-width="4"/><path d="M-24 -20 l10 8 M0 -24 l10 8 M22 -20 l10 8" stroke="#8E6239" stroke-width="4"/></g>
+  </g>
+  <!-- chico -->
+  <g id="person" transform="translate(760 1060)">
+    <path d="M-130 300 Q-130 120 0 110 Q130 120 130 300Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-60 140 Q0 175 60 140" stroke="#2A4E9F" stroke-width="6" fill="none"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <g id="eyes"><circle cx="-26" cy="20" r="9" fill="#22160F"/><circle cx="26" cy="20" r="9" fill="#22160F"/><circle cx="-29" cy="17" r="3" fill="#FFFFFF"/><circle cx="23" cy="17" r="3" fill="#FFFFFF"/></g>
+      <path d="M-42 -8 q14 4 26 -4 M16 -12 q12 8 26 4" stroke="#22160F" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path id="mouth0" d="M-16 56 q16 -12 32 0" stroke="#7A4A33" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M-6 40 q-4 -6 0 -10" stroke="#C98A63" stroke-width="4" fill="none"/>
+    </g>
+    <!-- brazo que sujeta el turrón con dos dedos -->
+    <g id="arm0">
+      <path d="M-100 160 Q-200 120 -290 -40" stroke="url(#shirt)" stroke-width="46" fill="none" stroke-linecap="round"/>
+      <g id="hand0" transform="translate(-300 -70)">
+        <g id="turron0" transform="translate(-40 110) rotate(78)"><use href="#turron"/>
+          <!-- pegatina de fecha -->
+          <g transform="translate(60 0) rotate(-90)">
+            <rect x="-74" y="-34" width="148" height="68" rx="8" fill="#FFFFFF" stroke="#2D3A46" stroke-width="3"/>
+            <text x="0" y="-10" text-anchor="middle" class="mono" font-size="12" fill="#4A5561">CONSUMIR PREF.</text>
+            <text x="0" y="20" text-anchor="middle" class="blk" font-size="26" fill="#1B232B">12/2025</text>
+            <ellipse id="dateRing" cx="0" cy="11" rx="70" ry="26" fill="none" stroke="#E2483D" stroke-width="6"/>
+          </g>
+        </g>
+        <circle cx="0" cy="40" r="28" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+        <path d="M-24 40 Q-46 50 -40 70" stroke="url(#skin)" stroke-width="16" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <!-- olor de "puaj" -->
+  <g id="fx0"></g>
+  <g id="bubble0">
+    <rect x="-230" y="-56" width="460" height="112" rx="40" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+    <path d="M90 50 L130 104 L140 50Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" stroke-linejoin="round"/><rect x="84" y="44" width="62" height="12" fill="#FFFFFF"/>
+    <text id="bub0T" x="0" y="16" text-anchor="middle" class="blk" font-size="48" fill="#C2302A">¡CADUCADO, FUERA!</text>
+  </g>
+  <g id="tag0">
+    <rect x="-210" y="-36" width="420" height="72" rx="36" fill="#FFFFFF" stroke="#E2483D" stroke-width="5" filter="url(#drop)"/>
+    <text class="mono" x="0" y="11" text-anchor="middle" font-size="32" fill="#C2302A" letter-spacing="2">¿A LA BASURA?</text>
+  </g>
+</g>
+<rect id="vignR" width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- ===== escena 1: hasta 1 de cada 10 ===== -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="url(#labG)"/>
+  <g opacity=".35" stroke="#9DC3E0" stroke-width="2"><g id="grid1"></g></g>
+  <g id="card1" opacity="0"><rect x="-330" y="-60" width="660" height="120" rx="24" fill="#2D3A46" filter="url(#drop)"/><text class="mono" x="0" y="-10" text-anchor="middle" font-size="28" fill="#FFC23D" letter-spacing="3">COMISIÓN EUROPEA · EFSA</text><text class="mono" x="0" y="30" text-anchor="middle" font-size="24" fill="#FFFFFF">desperdicio de comida en la UE</text></g>
+  <g id="bags1"></g>
+  <text id="cnt1" x="540" y="1380" text-anchor="middle" class="blk" font-size="170" fill="#1B232B" opacity="0">0 %</text>
+  <text id="cnt1L" x="540" y="1440" text-anchor="middle" class="mono" font-size="32" fill="#4A5561" letter-spacing="4" opacity="0">DE LA COMIDA TIRADA (HASTA)</text>
+  <g id="pill1" opacity="0"><rect x="-370" y="-50" width="740" height="100" rx="50" fill="#E2483D" stroke="#FFFFFF" stroke-width="5"/><text id="pill1T" x="0" y="18" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">POR CONFUNDIR LAS FECHAS</text></g>
+  <text id="sub1" x="540" y="1600" text-anchor="middle" class="mono" font-size="26" fill="#4A5561" opacity="0">De 88 millones de toneladas que se tiran al año</text>
+</g>
+
+<!-- ===== escena 2: ¿qué harías tú? ===== -->
+<g id="g2">
+  <rect width="1080" height="1920" fill="url(#darkG)"/>
+  <ellipse cx="540" cy="760" rx="420" ry="260" fill="url(#glowY)" id="spot2"/>
+  <g id="tag2" opacity="0"><rect x="-260" y="-46" width="520" height="92" rx="46" fill="#FFC23D"/><text x="0" y="17" text-anchor="middle" class="blk" font-size="50" fill="#1B232B">¿QUÉ HARÍAS TÚ?</text></g>
+  <g id="tur2"><use href="#turron" transform="scale(1.8)"/>
+    <g id="stk2" transform="translate(150 -150) rotate(8)"><rect x="-120" y="-44" width="240" height="88" rx="12" fill="#FFFFFF" stroke="#2D3A46" stroke-width="4"/><text x="0" y="-10" text-anchor="middle" class="mono" font-size="18" fill="#4A5561">FECHA</text><text x="0" y="28" text-anchor="middle" class="blk" font-size="38" fill="#E2483D">PASADA</text></g>
+  </g>
+  <g id="optA" opacity="0"><rect x="-400" y="-66" width="800" height="132" rx="30" fill="#1B232B" stroke="#9AA3AD" stroke-width="5"/><rect x="-400" y="-66" width="130" height="132" rx="30" fill="#4A5561"/><text x="-335" y="20" text-anchor="middle" class="blk" font-size="64" fill="#FFFFFF">A</text><use href="#icoBin" transform="translate(-200 0) scale(1.2)"/><text x="-140" y="18" class="blk" font-size="52" fill="#FFFFFF">A LA BASURA</text></g>
+  <g id="optB" opacity="0"><rect x="-400" y="-66" width="800" height="132" rx="30" fill="#1B232B" stroke="#9AA3AD" stroke-width="5"/><rect x="-400" y="-66" width="130" height="132" rx="30" fill="#4A5561"/><text x="-335" y="20" text-anchor="middle" class="blk" font-size="64" fill="#FFFFFF">B</text><use href="#icoFork" transform="translate(-200 0) scale(1.2)"/><text x="-140" y="18" class="blk" font-size="52" fill="#FFFFFF">TE LO COMES</text></g>
+  <g id="timer2" opacity="0">
+    <circle r="90" fill="#0B121A" stroke="#2D3A46" stroke-width="16"/>
+    <path id="timerArc" d="" stroke="#FFC23D" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <text id="timerN" x="0" y="34" text-anchor="middle" class="blk" font-size="96" fill="#FFFFFF">3</text>
+    <text x="0" y="150" text-anchor="middle" class="mono" font-size="30" fill="#C9D2DB" letter-spacing="6">PIÉNSALO</text>
+  </g>
+</g>
+
+<!-- ===== escena 3: «preferentemente» = calidad ===== -->
+<g id="g3">
+  <rect width="1080" height="1920" fill="url(#labG)"/>
+  <g opacity=".35" stroke="#9DC3E0" stroke-width="2"><g id="grid3"></g></g>
+  <g id="lbl3">
+    <rect x="-420" y="-120" width="840" height="240" rx="24" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+    <g clip-path="url(#lblClip)"><path d="M-420 -120 H-380 V120 H-420Z" fill="#E2483D"/></g>
+    <text x="20" y="-46" text-anchor="middle" class="mono" font-size="34" fill="#4A5561" letter-spacing="2">CONSUMIR</text>
+    <rect id="hl3" x="-350" y="-28" width="740" height="76" rx="12" fill="#FFC23D" opacity="0"/>
+    <text id="pref3" x="20" y="30" text-anchor="middle" class="blk" font-size="66" fill="#1B232B">PREFERENTEMENTE</text>
+    <text x="20" y="92" text-anchor="middle" class="mono" font-size="32" fill="#4A5561">ANTES DE: 12/2025</text>
+  </g>
+  <g id="lens3"><circle r="110" fill="url(#lensG)" stroke="#2D3A46" stroke-width="16"/><circle r="110" fill="none" stroke="#C9D2DB" stroke-width="5"/><rect x="74" y="74" width="40" height="140" rx="16" fill="#8E6239" stroke="#2D3A46" stroke-width="6" transform="rotate(-45 94 94)"/></g>
+  <g id="pill3" opacity="0"><rect x="-300" y="-56" width="600" height="112" rx="56" fill="#2A9D8F" stroke="#FFFFFF" stroke-width="6"/><text x="0" y="20" text-anchor="middle" class="blk" font-size="60" fill="#FFFFFF">= CALIDAD</text></g>
+  <text id="notSeg3" x="540" y="1060" text-anchor="middle" class="mono" font-size="32" fill="#2D3A46" letter-spacing="2" opacity="0">NO ES UNA FECHA DE SEGURIDAD</text>
+  <g id="optB3" opacity="0"><rect x="-400" y="-66" width="800" height="132" rx="30" fill="#1F7A6F" stroke="#FFFFFF" stroke-width="5"/><rect x="-400" y="-66" width="130" height="132" rx="30" fill="#2A9D8F"/><text x="-335" y="20" text-anchor="middle" class="blk" font-size="64" fill="#FFFFFF">B</text><text id="ob3T" x="-245" y="16" class="blk" font-size="44" fill="#FFFFFF">BIEN GUARDADO: SEGURO</text><g transform="translate(335 0)"><circle r="40" fill="#FFFFFF"/><path d="M-18 0 L-4 14 L20 -14" stroke="#1F7A6F" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g id="tur3"><use href="#turron" transform="scale(.9)"/></g>
+  <g id="meter3" opacity="0">
+    <text x="0" y="-70" text-anchor="middle" class="mono" font-size="30" fill="#2D3A46" letter-spacing="4">SABOR Y TEXTURA</text>
+    <g id="stars3"></g>
+    <text id="meterT" x="0" y="90" text-anchor="middle" class="blk" font-size="40" fill="#C77C12">PUEDE PERDER CALIDAD</text>
+  </g>
+</g>
+
+<!-- ===== escena 4: «caducidad» = seguridad ===== -->
+<g id="g4">
+  <rect width="1080" height="1920" fill="url(#warmG)"/>
+  <ellipse cx="540" cy="820" rx="460" ry="300" fill="url(#glowR)"/>
+  <g id="tray4"><use href="#bandeja"/>
+    <g transform="translate(0 120)"><rect x="-230" y="-36" width="460" height="72" rx="12" fill="#FFFFFF" stroke="#2D3A46" stroke-width="4"/>
+      <rect id="hl4" x="-222" y="-30" width="300" height="60" rx="10" fill="#FFC23D" opacity="0"/>
+      <text x="-212" y="12" class="mono" font-size="30" fill="#1B232B">CADUCIDAD:</text><text x="200" y="12" text-anchor="end" class="blk" font-size="34" fill="#E2483D">15/12</text></g>
+  </g>
+  <g id="pill4" opacity="0"><rect x="-320" y="-56" width="640" height="112" rx="56" fill="#E2483D" stroke="#FFFFFF" stroke-width="6"/><use href="#icoShield" transform="translate(-240 0) scale(1.2)"/><text x="40" y="20" text-anchor="middle" class="blk" font-size="58" fill="#FFFFFF">= SEGURIDAD</text></g>
+  <g id="tag4" opacity="0"><rect x="-300" y="-36" width="600" height="72" rx="36" fill="#FFFFFF" stroke="#E2483D" stroke-width="5"/><text class="mono" x="0" y="12" text-anchor="middle" font-size="30" fill="#C2302A" letter-spacing="2">CARNE · PESCADO FRESCO</text></g>
+  <!-- calendario que pasa hojas -->
+  <g id="cal4" opacity="0">
+    <rect x="-150" y="-150" width="300" height="300" rx="26" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6" filter="url(#drop)"/>
+    <rect x="-150" y="-150" width="300" height="80" rx="26" fill="#E2483D"/><rect x="-150" y="-100" width="300" height="30" fill="#E2483D"/>
+    <text x="0" y="-96" text-anchor="middle" class="mono" font-size="34" fill="#FFFFFF" letter-spacing="4">DICIEMBRE</text>
+    <text id="calN" x="0" y="80" text-anchor="middle" class="blk" font-size="150" fill="#1B232B">15</text>
+    <g id="calFlip"><rect x="-150" y="-70" width="300" height="220" rx="0" fill="#F1ECE2" stroke="#2D3A46" stroke-width="4"/></g>
+  </g>
+  <g id="stamp4" opacity="0"><rect x="-300" y="-80" width="600" height="160" rx="22" fill="#FFFFFF" fill-opacity=".9" stroke="#E2483D" stroke-width="14"/><text x="0" y="36" text-anchor="middle" class="blk" font-size="100" fill="#E2483D" letter-spacing="2">NO SE COME</text></g>
+</g>
+
+<!-- ===== escena 5: chuleta ===== -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="930" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#FFC23D"/><rect x="60" y="400" width="960" height="50" fill="#FFC23D"/>
+    <text id="chTitle" x="540" y="375" text-anchor="middle" class="blk" font-size="60" fill="#1B232B">FECHAS DE LA ETIQUETA</text>
+    <text class="mono" x="540" y="425" text-anchor="middle" font-size="30" fill="#7A2B12" letter-spacing="3">QUÉ SE TIRA Y QUÉ NO</text>
+    <g id="rules"></g>
+    <text id="chFoot" class="mono" x="540" y="1190" text-anchor="middle" font-size="22" fill="#6B7682">*AESAN 2024 · EFSA · Comisión Europea · no es consejo médico</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1270" width="960" height="150" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1345)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text id="sendTxt1" x="590" y="1335" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">MÁNDASELO A QUIEN</text>
+    <text id="sendTxt2" x="590" y="1395" text-anchor="middle" class="blk" font-size="50" fill="#FFC23D">TIRA TODO POR LA FECHA</text>
+  </g>
+  <g id="ctaC">
+    <rect x="240" y="1460" width="600" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1535" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">SÍGUEME</text>
+    <text class="mono" x="540" y="1640" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(930 101)"><rect x="-90" y="-26" width="180" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="4">FECHAS</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#4A5561" opacity="0"></text>
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" class="blk" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 71; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function pop(id, t, t0, x, y, d = .4, s0 = 1) { const e = typeof id === "string" ? $(id) : id; const p = eb((t - t0) / d); e.setAttribute("opacity", t < t0 ? 0 : clamp((t - t0) / .15)); e.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p) * s0})`); }
+const fit = (e, w) => { e.removeAttribute("textLength"); if (e.getComputedTextLength() > w) { e.setAttribute("textLength", w); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+
+// ---------- estáticos ----------
+for (const id of ["grid1", "grid3"]) { for (let x = 0; x <= 1080; x += 60) mk("line", { x1: x, y1: 0, x2: x, y2: 1920 }, $(id)); for (let y = 0; y <= 1920; y += 60) mk("line", { x1: 0, y1: y, x2: 1080, y2: y }, $(id)); }
+// líneas de "puaj" alrededor del turrón (escena 0)
+const FX = []; for (let i = 0; i < 4; i++) FX.push(mk("path", { d: "M0 0 q-18 -20 0 -40", stroke: "#9AA3AD", "stroke-width": 7, fill: "none", "stroke-linecap": "round", opacity: 0 }, $("fx0")));
+// 10 bolsas (escena 1)
+const BG = []; for (let i = 0; i < 10; i++) { const c = i % 5, r = Math.floor(i / 5);
+  const g = mk("g", {}, $("bags1")); mk("use", { href: "#bolsa" }, g);
+  const hot = i === 9 ? mk("g", { opacity: 0 }, g) : null;
+  if (hot) { mk("path", { d: "M-62 -40 Q-80 40 -60 78 Q0 98 60 78 Q80 40 62 -40 Q30 -60 0 -56 Q-30 -60 -62 -40Z", fill: "#FFC23D", stroke: "#B8861F", "stroke-width": 4 }, hot); mk("use", { href: "#cal", transform: "translate(0 18) scale(1.3)" }, hot); }
+  BG.push({ g, hot, x: 156 + c * 192, y: 760 + r * 230 }); }
+// estrellas de sabor (escena 3)
+const ST = []; for (let i = 0; i < 5; i++) ST.push(mk("use", { href: "#star", fill: "#FFC23D", stroke: "#B8861F", "stroke-width": 2, transform: `translate(${(i - 2) * 70} 0) scale(1.4)` }, $("stars3")));
+// chuleta
+const FITS = [];
+const RULES = [["icoClock", "«Preferentemente»: calidad", "pasada, se puede comer si estaba bien guardado"], ["icoShield", "«Caducidad»: seguridad", "pasada, NO se come (carne, pescado fresco…)"], ["icoEye", "Preferente pasado: revísalo", "míralo, huélelo y pruébalo antes (EFSA)"], ["icoSnow", "¿Caduca pronto? Congélalo", "antes de la fecha de caducidad (AESAN)"]];
+RULES.forEach((r, i) => { const g = mk("g", { transform: `translate(0 ${545 + i * 168})` }, $("rules"));
+  if (i) mk("line", { x1: 110, y1: -84, x2: 970, y2: -84, stroke: "#E9E1D2", "stroke-width": 3 }, g);
+  mk("use", { href: "#" + r[0], transform: "translate(160 0) scale(1.35)" }, g);
+  const a = mk("text", { x: 240, y: -6, class: "blk", "font-size": 50, fill: "#1B232B" }, g); a.textContent = r[1]; FITS.push([a, 740]);
+  const b = mk("text", { class: "mono", x: 242, y: 44, "font-size": 27, fill: "#4A5561" }, g); b.textContent = r[2]; FITS.push([b, 730]); });
+FITS.push([$("sendTxt1"), 790], [$("sendTxt2"), 790], [$("chFoot"), 900], [$("chTitle"), 900], [$("bub0T"), 420], [$("pill1T"), 700], [$("sub1"), 940], [$("notSeg3"), 940], [$("ob3T"), 520]);
+let fitted = false;
+
+// ---------- karaoke ----------
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;»]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", class: "blk", "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); ts.textContent = (j ? " " : "") + (/^(Europa|Turrón)/.test(w[0]) ? w[0] : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  if (bb.width > 960) { txt.setAttribute("textLength", 960); txt.setAttribute("lengthAdjust", "spacingAndGlyphs"); }
+  const b2 = txt.getBBox();
+  cap.insertBefore(mk("rect", { x: b2.x - pad, y: b2.y - 14, width: b2.width + pad * 2, height: b2.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1760 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// ---------- gancho ----------
+const HOOK = window.__HOOK || ["TIRAS COMIDA BUENA", "POR UNA *PALABRA*"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+const arcPath = k => { if (k <= 0.001) return ""; const a = -Math.PI / 2 + k * Math.PI * 2 * .9999; const x = 90 * Math.cos(a), y = 90 * Math.sin(a); return `M0 -90 A90 90 0 ${k > .5 ? 1 : 0} 1 ${x.toFixed(1)} ${y.toFixed(1)}`; };
+
+window.render = function (t) {
+  if (!fitted) { FITS.forEach(([e, w]) => fit(e, w)); fitted = true; }
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start;
+  ["g1", "g2", "g3", "g4", "g5"].forEach((id, i) => show(id, i + 1 === s));
+  show("world", s === 0); show("vignR", s === 0);
+  $("brandTxt").setAttribute("fill", s === 0 || s === 1 || s === 3 ? "#2D3A46" : "#FFFFFF");
+  const SRC = ["", "Fuente: Comisión Europea · EFSA (date marking)", "", "Fuente: AESAN, 2024 · EFSA", "Fuente: AESAN, 2024 · Reglamento (UE) 1169/2011", ""];
+  $("srcTxt").textContent = SRC[s]; $("srcTxt").setAttribute("opacity", SRC[s] ? 1 : 0); $("srcTxt").setAttribute("fill", s === 4 ? "#C9D2DB" : "#4A5561");
+  $("srcTxt").setAttribute("y", 1660);
+
+  if (s === 0) {
+    // el chico sujeta el turrón con asco sobre el cubo; el turrón se balancea
+    const sw = Math.sin(t * 4.2);
+    $("hand0").setAttribute("transform", `translate(${-300 + sw * 6} ${-70 + Math.abs(Math.sin(t * 2.1)) * 10})`);
+    $("turron0").setAttribute("transform", `translate(-40 110) rotate(${78 + sw * 7})`);
+    $("head").setAttribute("transform", `rotate(${-6 + Math.sin(t * 6) * 5} 0 10)`);
+    $("mouth0").setAttribute("d", `M-16 ${56 + Math.sin(t * 9) * 2} q16 ${-12 - 4 * Math.abs(Math.sin(t * 5))} 32 0`);
+    $("lid0").setAttribute("transform", `translate(-120 -10) rotate(${-62 + Math.sin(t * 7) * 6}) translate(120 0)`);
+    $("dateRing").setAttribute("opacity", (.55 + .45 * Math.abs(Math.sin(t * 5))).toFixed(2));
+    $("cabDoor").setAttribute("transform", `skewY(${Math.sin(t * 1.5) * 1.5})`);
+    FX.forEach((f, i) => { const q = (t * 1.6 + i / 4) % 1; f.setAttribute("opacity", (Math.sin(q * Math.PI) * .7).toFixed(2)); const side = i % 2 ? 1 : -1; f.setAttribute("transform", `translate(${430 + side * (120 + q * 20)} ${1080 + Math.floor(i / 2) * 60}) scale(${side} 1)`); });
+    $("bubble0").setAttribute("transform", `translate(700 ${820 + Math.sin(t * 3) * 4}) scale(${1 + .02 * Math.sin(t * 5)})`);
+    $("tag0").setAttribute("transform", `translate(540 1560) scale(${1.3 + .04 * Math.sin(t * 6)})`);
+  }
+  if (s === 1) {
+    pop("card1", t, L[1].start, 540, 420, .45);
+    const tb = L[1].start + .05, te = W(1, 2) - .05;
+    BG.forEach((b, i) => { const born = tb + i * (te - tb) / 10; const k = eb((t - born) / .35);
+      b.g.setAttribute("opacity", t > born ? 1 : 0);
+      const hot = i === 9 && t > W(1, 2);
+      const wob = hot ? Math.sin(t * 10) * 5 : 0;
+      b.g.setAttribute("transform", `translate(${b.x} ${lerp(b.y - 260, b.y, eo((t - born) / .35)) + Math.sin(t * 3 + i) * 3}) rotate(${wob}) scale(${Math.max(.01, k) * (hot ? 1.25 + .05 * Math.sin(t * 8) : 1.05)})`);
+      if (b.hot) b.hot.setAttribute("opacity", clamp((t - W(1, 2)) / .2)); });
+    const tc = W(1, 1), n = Math.round(10 * eo((t - tc) / .5));
+    $("cnt1").textContent = n + " %"; $("cnt1").setAttribute("opacity", t > tc ? 1 : 0); $("cnt1L").setAttribute("opacity", t > tc ? 1 : 0);
+    $("cnt1").setAttribute("transform", `translate(540 1330) scale(${1 + .04 * Math.sin(t * 6)}) translate(-540 -1330)`);
+    pop("pill1", t, W(1, 12) - .1, 540, 1540, .35, 1 + .02 * Math.sin(t * 7));
+    $("sub1").setAttribute("opacity", clamp((t - W(1, 7)) / .3));
+  }
+  if (s === 2) {
+    pop("tag2", t, L[2].start, 540, 320, .35);
+    $("tur2").setAttribute("transform", `translate(540 ${700 + Math.sin(t * 2.4) * 10}) rotate(${-6 + Math.sin(t * 1.6) * 4}) scale(${eb((t - L[2].start) / .5)})`);
+    $("stk2").setAttribute("opacity", clamp((t - W(2, 3)) / .2));
+    $("spot2").setAttribute("opacity", (.7 + .3 * Math.sin(t * 4)).toFixed(2));
+    pop("optA", t, W(2, 6) - .1, 540, 1060, .35);
+    pop("optB", t, W(2, 9) - .1, 540, 1230, .35);
+    const t0 = W(2, 5), t1 = L[2].start + L[2].dur;
+    const k = clamp((t - t0) / (t1 - t0));
+    $("timer2").setAttribute("opacity", clamp((t - t0) / .2));
+    $("timer2").setAttribute("transform", `translate(540 1480) scale(${1 + .05 * Math.sin(t * 12)})`);
+    $("timerArc").setAttribute("d", arcPath(1 - k));
+    $("timerN").textContent = Math.max(1, 3 - Math.floor(k * 3));
+    // las opciones parpadean como en un concurso
+    const blink = Math.floor(t * 4) % 2;
+    $("optA").querySelector("rect").setAttribute("stroke", t > W(2, 11) && blink ? "#FFC23D" : "#9AA3AD");
+    $("optB").querySelector("rect").setAttribute("stroke", t > W(2, 11) && !blink ? "#FFC23D" : "#9AA3AD");
+  }
+  if (s === 3) {
+    $("lbl3").setAttribute("transform", `translate(540 ${640 + Math.sin(t * 2) * 6}) scale(${eb((t - L[3].start) / .4)})`);
+    const tl = L[3].start + .1, th = W(3, 2);
+    const lk = clamp((t - tl) / (th - tl + .4));
+    $("lens3").setAttribute("opacity", clamp((t - tl) / .2) * (1 - clamp((t - W(3, 4)) / .3)));
+    $("lens3").setAttribute("transform", `translate(${lerp(200, 560, eio(lk)) + Math.sin(t * 5) * 6} ${lerp(580, 670, eio(lk))}) rotate(${Math.sin(t * 3) * 6})`);
+    $("hl3").setAttribute("opacity", clamp((t - th) / .2) * .95);
+    $("hl3").setAttribute("width", 740 * eo((t - th) / .35));
+    pop("pill3", t, W(3, 4) - .1, 540, 950, .35, 1 + .02 * Math.sin(t * 7));
+    $("notSeg3").setAttribute("opacity", clamp((t - W(3, 4) - .3) / .3));
+    pop("optB3", t, W(3, 7) - .1, 540, 1230, .35);
+    // turrón y estrellas: pierde un poco de sabor
+    const tm = W(3, 10) - .1;
+    $("meter3").setAttribute("opacity", clamp((t - tm) / .2));
+    $("meter3").setAttribute("transform", `translate(640 1480)`);
+    $("tur3").setAttribute("opacity", clamp((t - tm) / .2));
+    $("tur3").setAttribute("transform", `translate(190 ${1480 + Math.sin(t * 3) * 6}) rotate(${Math.sin(t * 2) * 5})`);
+    const lost = clamp((t - W(3, 11)) / .5);
+    ST.forEach((e, i) => { const dim = i === 4 ? lost : 0; e.setAttribute("opacity", 1 - dim * .75); e.setAttribute("transform", `translate(${(i - 2) * 80} ${dim * 14}) scale(${1.4 * (1 + .06 * Math.sin(t * 6 + i))})`); });
+  }
+  if (s === 4) {
+    $("tray4").setAttribute("transform", `translate(540 ${640 + Math.sin(t * 2) * 6}) rotate(${Math.sin(t * 1.4) * 2}) scale(${eb((t - L[4].start) / .45) * 1.25})`);
+    const th = W(4, 2);
+    $("hl4").setAttribute("opacity", clamp((t - th) / .2)); $("hl4").setAttribute("width", 220 * eo((t - th) / .35));
+    pop("pill4", t, W(4, 2) + .35, 540, 1000, .35, 1 + .02 * Math.sin(t * 7));
+    pop("tag4", t, W(4, 6) - .1, 540, 1120, .35);
+    // calendario: 15 → 16 → 17
+    const tc = W(4, 10) - .2;
+    pop("cal4", t, tc, 540, 1390, .35, .9);
+    const fk = (t - W(4, 11)) / .45, day = 15 + Math.max(0, Math.min(2, Math.floor(fk) + 1));
+    $("calN").textContent = t < W(4, 11) ? 15 : day;
+    $("calN").setAttribute("fill", t > W(4, 11) ? "#E2483D" : "#1B232B");
+    const ff = fk - Math.floor(fk);
+    $("calFlip").setAttribute("opacity", t > W(4, 11) && fk < 2 ? (1 - ff) : 0);
+    $("calFlip").setAttribute("transform", `translate(0 -70) scale(1 ${Math.max(.01, 1 - ff)}) translate(0 70)`);
+    const sk = clamp((t - W(4, 14) + .05) / .22);
+    $("stamp4").setAttribute("opacity", sk); $("stamp4").setAttribute("transform", `translate(540 660) rotate(-7) scale(${2.2 - 1.2 * eo(sk)})`);
+  }
+  if (s === 5) {
+    const p = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p) * 120})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .3));
+    $("sendStrip").setAttribute("opacity", clamp((t - L[5].start - .2) / .3));
+    $("ctaC").setAttribute("opacity", clamp((t - W(5, 8) + .1) / .3));
+  }
+  const cut = (s > 0 && lt < .12);
+  $("flash").setAttribute("opacity", (cut && s !== 5 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  if (s === 5) $("cap").innerHTML = ""; else caption(t);
+};
+</script>
+</body></html>
