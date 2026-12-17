@@ -63,3 +63,7 @@
 ## 2026-12-16
 - https://www.instagram.com/reel/Dg-PmOpIaiG/ (farmaceuticofernandez, comer comida podrida para "desmentir" la teoría de los gérmenes)
 - https://www.instagram.com/reel/Dg-1kZlBZvc/ (marinajimeneznutri, qué come en un día una nutricionista: chía, ensalada con sardinillas, verduras en freidora de aire)
+
+## 2026-12-17
+- https://www.instagram.com/reel/DhCHoMRGw19/ (soyrafacarbajal, congéneres: por qué brandy o vino tinto dan peor resaca)
+- https://www.instagram.com/reel/DhA4-iSIQo8/ (farmaceuticofernandez, no descongelar la carne de Nochebuena en la encimera)

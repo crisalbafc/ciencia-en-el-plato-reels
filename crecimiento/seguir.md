@@ -63,6 +63,8 @@
 - lau_dietista (Laura Ibáñez, dietista-nutricionista, Almería; recetas fáciles y desmonta mitos de "comida de bote", creatina y batidos; pequeña, activa)
 
 ## Vistas pero no propuestas aún (revisar antes)
+- (17/12: "conservación y cocina segura" (2K-500K) y "bulos de alimentación y salud" (2K-50K) no dieron ninguna cuenta nueva útil: tuplanz_oficial es de preparación ante emergencias (fuera de tema), reubenfergusoncoaching en inglés; el resto ya seguidas o dudosas. Hoy 0 propuestas, siguen 12 huecos hasta 50 (llevas 38))
+- forjapeak (ForjaPeak, 3.9K, "mitos de hábitos, gym y nutrición", reel diario; muñeco animado, pero más gym y app de hábitos que comida: dudosa)
 - (16/12: "divulgación alimentación farmacéutica" (2K-500K) solo devolvió ya seguidas; "recetas saludables dietista-nutricionista" dio 1 nueva útil. farmagemma (Gemma del Caño) existe pero su último reel es del 16/10: revisar actividad. Hoy 1 propuesta, quedan 12 huecos hasta 50)
 - sole.nutricion (María Soledad Bueno, nutricionista, 23K; activa, pero se presenta como "coach ontológico": dudosa)
 - Descartadas 16/12: recetas.paradiabetico.200 y recetas.dulce.balance (recetarios tipo granja de contenido), espejimeneztrainer (coach de pérdida de grasa)
