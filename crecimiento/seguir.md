@@ -62,7 +62,13 @@
 ## 2026-12-16 (1)
 - lau_dietista (Laura Ibáñez, dietista-nutricionista, Almería; recetas fáciles y desmonta mitos de "comida de bote", creatina y batidos; pequeña, activa)
 
+## 2026-12-18 (1)
+- lavozdelasalud_ (La Voz de la Salud, sección de salud de La Voz de Galicia; nutrición y salud con expertos; grande, verificado)
+
 ## Vistas pero no propuestas aún (revisar antes)
+- (18/12: "dietista-nutricionista desmonta mitos" (2K-500K) solo devolvió ya seguidas/dudosas y whoeurope (OMS Europa, en inglés); "divulgación científica cotidiana" dio 1 útil. Hoy 1 propuesta, llevas 39, quedan 11 huecos hasta 50)
+- fisicadesarmada (Física Desarmada, 219K) y fission_boy (Marc Altés, 147K): divulgación de física en España, muy virales pero fuera de la alimentación
+- espacio_tiiempo (César Varela, 35K) y albajiin (Alba, 5K): ciencia general, temática por revisar
 - (17/12: "conservación y cocina segura" (2K-500K) y "bulos de alimentación y salud" (2K-50K) no dieron ninguna cuenta nueva útil: tuplanz_oficial es de preparación ante emergencias (fuera de tema), reubenfergusoncoaching en inglés; el resto ya seguidas o dudosas. Hoy 0 propuestas, siguen 12 huecos hasta 50 (llevas 38))
 - forjapeak (ForjaPeak, 3.9K, "mitos de hábitos, gym y nutrición", reel diario; muñeco animado, pero más gym y app de hábitos que comida: dudosa)
 - (16/12: "divulgación alimentación farmacéutica" (2K-500K) solo devolvió ya seguidas; "recetas saludables dietista-nutricionista" dio 1 nueva útil. farmagemma (Gemma del Caño) existe pero su último reel es del 16/10: revisar actividad. Hoy 1 propuesta, quedan 12 huecos hasta 50)

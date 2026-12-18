@@ -67,3 +67,7 @@
 ## 2026-12-17
 - https://www.instagram.com/reel/DhCHoMRGw19/ (soyrafacarbajal, congéneres: por qué brandy o vino tinto dan peor resaca)
 - https://www.instagram.com/reel/DhA4-iSIQo8/ (farmaceuticofernandez, no descongelar la carne de Nochebuena en la encimera)
+
+## 2026-12-18
+- https://www.instagram.com/reel/DhEzSUvgWE_/ (soyrafacarbajal, bulo de la sal rosa del Himalaya como "carne de gigantes petrificada")
+- https://www.instagram.com/reel/DhD3PphOqcq/ (cristinasanchez.md, test Galleri de sangre para detectar varios cánceres aprobado por la FDA)
