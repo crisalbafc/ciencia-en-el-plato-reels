@@ -181,3 +181,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 37
 | desayuno (17/12 20:10, 1 h) | 129 | 32 % | 50 % | 0 | 0 |
 | huevo flota (16/12) | 1.167 | 48 % | 35 % | 0 | 1 |
 | kilos Navidad (16/12) | 1.254 | 47 % | 27 % | 0 | 1 |
+
+## 18/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 39
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| turrón / fechas (18/12 14:15) | 1.316 | 48 % | 29 % | 1 | 3 |
+| grasa respirando (18/12 20:04, 1 h) | 257 | 39 % | 36 % | 0 | 0 |
+| desayuno (17/12) | 143 | 32 % | 46 % | 0 | 0 |
+| copa de vino (17/12) | 288 | — | 40 % | 0 | 1 |

@@ -37,5 +37,5 @@
 - 2026-12-15-1313-huevo-flota.txt · publicado 16/12 20:05 · https://www.instagram.com/reel/DhBUA2mMCX-/
 - 2026-12-16-1313-copa-vino.txt · publicado 17/12 14:05 · https://www.instagram.com/reel/DhDPqjXxXOk/
 - 2026-12-13-1313-desayuno-adelgaza.txt · publicado 17/12 20:10 · https://www.instagram.com/reel/DhD5VurF5uh/
-- 2026-12-17-0913-turron-caducado.txt · programado en vidIQ 18/12 14:00 (postId 27a07a9a-57f6-4076-b628-e10158975d85)
-- 2026-12-17-1313-grasa-respirar.txt · programado en vidIQ 18/12 20:00 (postId 41c2361b-b115-4ecb-aefc-38785dd3e442)
+- 2026-12-17-0913-turron-caducado.txt · publicado 18/12 14:15 · https://www.instagram.com/reel/DhF0vd8FdIc/
+- 2026-12-17-1313-grasa-respirar.txt · publicado 18/12 20:04 · https://www.instagram.com/reel/DhGdeBVnoW7/
