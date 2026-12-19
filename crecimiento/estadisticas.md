@@ -190,3 +190,10 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 39
 | grasa respirando (18/12 20:04, 1 h) | 257 | 39 % | 36 % | 0 | 0 |
 | desayuno (17/12) | 143 | 32 % | 46 % | 0 | 0 |
 | copa de vino (17/12) | 288 | — | 40 % | 0 | 1 |
+
+## 19/12 (22:15) — hoy no se publicó (sin aprobación anoche)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 39
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| grasa respirando (18/12) | 1.197 | 35 % | 39 % | 0 | 4 |
+| turrón / fechas (18/12) | 1.320 | 47 % | 29 % | 1 | 3 |
