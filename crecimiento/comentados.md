@@ -71,3 +71,7 @@
 ## 2026-12-18
 - https://www.instagram.com/reel/DhEzSUvgWE_/ (soyrafacarbajal, bulo de la sal rosa del Himalaya como "carne de gigantes petrificada")
 - https://www.instagram.com/reel/DhD3PphOqcq/ (cristinasanchez.md, test Galleri de sangre para detectar varios cánceres aprobado por la FDA)
+
+## 2026-12-19
+- https://www.instagram.com/reel/DhHVu-2ptxg/ (soyrafacarbajal, nuggets congelados con moho: rotura de la cadena de frío)
+- https://www.instagram.com/reel/DhGBnKWBYAB/ (raquelobaton, gordofobia y cultura de dietas afectan más a las mujeres)

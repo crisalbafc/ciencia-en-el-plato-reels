@@ -65,7 +65,12 @@
 ## 2026-12-18 (1)
 - lavozdelasalud_ (La Voz de la Salud, sección de salud de La Voz de Galicia; nutrición y salud con expertos; grande, verificado)
 
+## 2026-12-19 (1)
+- ingdetusalimentos (Mariana Zapién, México; ingeniera en alimentos, desmonta mitos de ultraprocesados y etiquetas; muy grande, verificada, publica casi a diario)
+
 ## Vistas pero no propuestas aún (revisar antes)
+- (19/12: "divulgación nutrición salud pública" (2K-500K) y "curiosidades ciencia de la comida" (2K-1M) solo dieron 1 cuenta nueva útil; el resto ya seguidas o descartadas (coachyaralyb, brioxencasa, chef.explains, themindfulflavors). iccadubai_iccaabudhabi es escuela de cocina de Dubái, en inglés. Hoy 1 propuesta, llevas 40, quedan 10 huecos hasta 50)
+- carolinarossiok (Carolina Rossi, 40K, verificada, activa; temática sin comprobar: revisar)
 - (18/12: "dietista-nutricionista desmonta mitos" (2K-500K) solo devolvió ya seguidas/dudosas y whoeurope (OMS Europa, en inglés); "divulgación científica cotidiana" dio 1 útil. Hoy 1 propuesta, llevas 39, quedan 11 huecos hasta 50)
 - fisicadesarmada (Física Desarmada, 219K) y fission_boy (Marc Altés, 147K): divulgación de física en España, muy virales pero fuera de la alimentación
 - espacio_tiiempo (César Varela, 35K) y albajiin (Alba, 5K): ciencia general, temática por revisar
