@@ -39,3 +39,5 @@
 - 2026-12-13-1313-desayuno-adelgaza.txt · publicado 17/12 20:10 · https://www.instagram.com/reel/DhD5VurF5uh/
 - 2026-12-17-0913-turron-caducado.txt · publicado 18/12 14:15 · https://www.instagram.com/reel/DhF0vd8FdIc/
 - 2026-12-17-1313-grasa-respirar.txt · publicado 18/12 20:04 · https://www.instagram.com/reel/DhGdeBVnoW7/
+- 2026-12-18-0913-chupito-frio.txt · programado en vidIQ 20/12 14:00 (postId 3789f0d2-d504-4810-9809-8086c9fdc483)
+- 2026-12-18-1313-sobras-navidad.txt · programado en vidIQ 20/12 20:00 (postId 04af3489-da50-4610-9382-8d3f62e04e04)
