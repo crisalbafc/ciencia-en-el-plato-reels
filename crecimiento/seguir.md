@@ -69,6 +69,7 @@
 - ingdetusalimentos (Mariana Zapién, México; ingeniera en alimentos, desmonta mitos de ultraprocesados y etiquetas; muy grande, verificada, publica casi a diario)
 
 ## Vistas pero no propuestas aún (revisar antes)
+- (20/12: "nutrición basada en evidencia" (2K-50K, España) y "tecnología de los alimentos y química culinaria" (2K-500K) no dieron ninguna cuenta nueva útil: millanfdez es coach de fitness; el resto ya seguidas o descartadas (macafrutis, sugarfree_org, tatsquezada, chef.explains). carolinarossiok vuelve a salir con métricas raras (miles de vistas y 3 "me gusta", 327 comentarios: posible sorteo): dudosa. Hoy 0 propuestas, llevas 40, quedan 10 huecos hasta 50. El descubrimiento de vidIQ está agotado: probar handles concretos de España)
 - (19/12: "divulgación nutrición salud pública" (2K-500K) y "curiosidades ciencia de la comida" (2K-1M) solo dieron 1 cuenta nueva útil; el resto ya seguidas o descartadas (coachyaralyb, brioxencasa, chef.explains, themindfulflavors). iccadubai_iccaabudhabi es escuela de cocina de Dubái, en inglés. Hoy 1 propuesta, llevas 40, quedan 10 huecos hasta 50)
 - carolinarossiok (Carolina Rossi, 40K, verificada, activa; temática sin comprobar: revisar)
 - (18/12: "dietista-nutricionista desmonta mitos" (2K-500K) solo devolvió ya seguidas/dudosas y whoeurope (OMS Europa, en inglés); "divulgación científica cotidiana" dio 1 útil. Hoy 1 propuesta, llevas 39, quedan 11 huecos hasta 50)

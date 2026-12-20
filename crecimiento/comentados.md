@@ -75,3 +75,7 @@
 ## 2026-12-19
 - https://www.instagram.com/reel/DhHVu-2ptxg/ (soyrafacarbajal, nuggets congelados con moho: rotura de la cadena de frío)
 - https://www.instagram.com/reel/DhGBnKWBYAB/ (raquelobaton, gordofobia y cultura de dietas afectan más a las mujeres)
+
+## 2026-12-20
+- https://www.instagram.com/reel/DhKh4ECPyEq/ (farmaceuticofernandez, patatas con brotes: solanina y chaconina, no se van al cocinar)
+- https://www.instagram.com/reel/DhJ7KpqiYQP/ (soyrafacarbajal, bulos de IA: espuma del pollo, jugo rojo de la carne picada y color del té)
