@@ -41,3 +41,5 @@
 - 2026-12-17-1313-grasa-respirar.txt · publicado 18/12 20:04 · https://www.instagram.com/reel/DhGdeBVnoW7/
 - 2026-12-18-0913-chupito-frio.txt · publicado 20/12 14:03 · https://www.instagram.com/reel/DhK9vc7KEbc/
 - 2026-12-18-1313-sobras-navidad.txt · publicado 20/12 20:03 · https://www.instagram.com/reel/DhLm9N6hO-r/
+- 2026-12-19-1313-langostinos-manchas.txt · programado en vidIQ 21/12 14:00 (postId 7366cd33-50f9-4be7-9320-9b1d1d5901a1)
+- 2026-12-19-0913-cafe-bano.txt · programado en vidIQ 21/12 20:00 (postId 5ec0c1ba-6354-4c7e-8ab6-40f5f36b58b2)
