@@ -197,3 +197,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 39
 |---|---|---|---|---|---|
 | grasa respirando (18/12) | 1.197 | 35 % | 39 % | 0 | 4 |
 | turrón / fechas (18/12) | 1.320 | 47 % | 29 % | 1 | 3 |
+
+## 20/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 41
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| chupito (20/12 14:03) | 1.228 | 36 % | 34 % | 0 | 0 |
+| sobras Navidad (20/12 20:03, 1 h) | 120 | 31 % | 43 % | 0 | 0 |
+| grasa respirando (18/12) | 1.202 | 35 % | 39 % | 0 | 4 |
+| turrón / fechas (18/12) | 1.321 | 47 % | 29 % | 1 | 3 |
