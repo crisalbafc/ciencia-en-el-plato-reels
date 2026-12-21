@@ -68,7 +68,11 @@
 ## 2026-12-19 (1)
 - ingdetusalimentos (Mariana Zapién, México; ingeniera en alimentos, desmonta mitos de ultraprocesados y etiquetas; muy grande, verificada, publica casi a diario)
 
+## 2026-12-21 (1)
+- sheirenaskasi (Sheiren Askasi, microbióloga; Salmonella, salchichas caseras, mito del vinagre con bicarbonato; pequeña, 16K, muy activa)
+
 ## Vistas pero no propuestas aún (revisar antes)
+- (21/12: "seguridad alimentaria consejos" y "nutricionista compra supermercado" (2K-500K, España) solo dieron 1 cuenta nueva útil. Descartadas: santiagomora.health (embudo "comenta TEA", receta secreta), sandralordenfit (entrenadora online), giginutrifit (nutrición y entrenamiento, más fitness). farmagemma sigue sin reels desde el 16/10 y dimequecomes desde el 15/11. Hoy 1 propuesta, llevas 41, quedan 9 huecos hasta 50)
 - (20/12: "nutrición basada en evidencia" (2K-50K, España) y "tecnología de los alimentos y química culinaria" (2K-500K) no dieron ninguna cuenta nueva útil: millanfdez es coach de fitness; el resto ya seguidas o descartadas (macafrutis, sugarfree_org, tatsquezada, chef.explains). carolinarossiok vuelve a salir con métricas raras (miles de vistas y 3 "me gusta", 327 comentarios: posible sorteo): dudosa. Hoy 0 propuestas, llevas 40, quedan 10 huecos hasta 50. El descubrimiento de vidIQ está agotado: probar handles concretos de España)
 - (19/12: "divulgación nutrición salud pública" (2K-500K) y "curiosidades ciencia de la comida" (2K-1M) solo dieron 1 cuenta nueva útil; el resto ya seguidas o descartadas (coachyaralyb, brioxencasa, chef.explains, themindfulflavors). iccadubai_iccaabudhabi es escuela de cocina de Dubái, en inglés. Hoy 1 propuesta, llevas 40, quedan 10 huecos hasta 50)
 - carolinarossiok (Carolina Rossi, 40K, verificada, activa; temática sin comprobar: revisar)

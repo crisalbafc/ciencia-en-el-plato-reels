@@ -79,3 +79,7 @@
 ## 2026-12-20
 - https://www.instagram.com/reel/DhKh4ECPyEq/ (farmaceuticofernandez, patatas con brotes: solanina y chaconina, no se van al cocinar)
 - https://www.instagram.com/reel/DhJ7KpqiYQP/ (soyrafacarbajal, bulos de IA: espuma del pollo, jugo rojo de la carne picada y color del té)
+
+## 2026-12-21
+- https://www.instagram.com/reel/DhMhrWYpHn7/ (soyrafacarbajal, por qué se lava la manteca para los tamales: aire y textura, no desinfección)
+- https://www.instagram.com/reel/DhLc1l9PnVR/ (farmaceuticofernandez, alcohol en las heridas)
