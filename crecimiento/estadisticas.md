@@ -206,3 +206,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 41
 | sobras Navidad (20/12 20:03, 1 h) | 120 | 31 % | 43 % | 0 | 0 |
 | grasa respirando (18/12) | 1.202 | 35 % | 39 % | 0 | 4 |
 | turrón / fechas (18/12) | 1.321 | 47 % | 29 % | 1 | 3 |
+
+## 21/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 43
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| langostinos manchas (21/12 14:03) | 1.505 (récord) | 46 % | 26 % | 0 | 0 |
+| café = baño (21/12 20:04, 1 h) | 131 | 30 % | 39 % | 0 | 1 |
+| chupito (20/12) | 1.233 | 35 % | 34 % | 0 | 0 |
+| sobras Navidad (20/12) | 146 | 32 % | 44 % | 0 | 0 |
