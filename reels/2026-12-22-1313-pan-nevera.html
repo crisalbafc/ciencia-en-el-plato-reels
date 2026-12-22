@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+.bld{font-family:Inter;font-weight:700}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8EC5F0"/><stop offset="1" stop-color="#D8ECFA"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="fridgeG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DDE3EA"/><stop offset=".3" stop-color="#FAFCFE"/><stop offset="1" stop-color="#C6CED8"/></linearGradient>
+  <linearGradient id="fridgeIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF6FF"/><stop offset="1" stop-color="#C7E1F5"/></linearGradient>
+  <linearGradient id="crustG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3B867"/><stop offset=".45" stop-color="#D98B32"/><stop offset="1" stop-color="#A4581C"/></linearGradient>
+  <linearGradient id="crustOld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6D2A8"/><stop offset=".5" stop-color="#C2A579"/><stop offset="1" stop-color="#8F7550"/></linearGradient>
+  <linearGradient id="woodG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C98A52"/><stop offset=".5" stop-color="#A86A36"/><stop offset="1" stop-color="#7E4C22"/></linearGradient>
+  <linearGradient id="woodLid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDA16A"/><stop offset="1" stop-color="#B57842"/></linearGradient>
+  <linearGradient id="iceG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9F7FF"/><stop offset=".5" stop-color="#BFE4FA"/><stop offset="1" stop-color="#8CC6EC"/></linearGradient>
+  <linearGradient id="bagG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset=".3" stop-color="#FFFFFF" stop-opacity=".25"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".5"/></linearGradient>
+  <linearGradient id="ovenG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A5560"/><stop offset="1" stop-color="#2A323A"/></linearGradient>
+  <radialGradient id="ovenGlow" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#FFD27A"/><stop offset=".6" stop-color="#FF8A2B"/><stop offset="1" stop-color="#B8441A"/></radialGradient>
+  <linearGradient id="goldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE38A"/><stop offset=".5" stop-color="#FFC23D"/><stop offset="1" stop-color="#D99512"/></linearGradient>
+  <linearGradient id="silverG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2F5F8"/><stop offset=".5" stop-color="#C9D1DA"/><stop offset="1" stop-color="#8E99A6"/></linearGradient>
+  <linearGradient id="bronzeG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0B27A"/><stop offset=".5" stop-color="#D08A4E"/><stop offset="1" stop-color="#9C5C2A"/></linearGradient>
+  <radialGradient id="crumbG" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#FFF3D6"/><stop offset=".7" stop-color="#F0D9A8"/><stop offset="1" stop-color="#D9B87D"/></radialGradient>
+  <radialGradient id="coldG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#BFE6FF" stop-opacity=".7"/><stop offset="1" stop-color="#BFE6FF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <radialGradient id="lensG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/><stop offset=".6" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="spot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".75"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="blur8" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <clipPath id="lensClip"><circle cx="540" cy="720" r="250"/></clipPath>
+  <!-- barra de pan (origen en el centro) -->
+  <g id="bread">
+    <path d="M-150 0 C-150 -40 -100 -46 0 -46 C100 -46 150 -40 150 0 C150 36 100 42 0 42 C-100 42 -150 36 -150 0Z" fill="url(#crustG)" stroke="#5E3210" stroke-width="5"/>
+    <g stroke="#F9D9A0" stroke-width="7" fill="none" stroke-linecap="round" opacity=".9">
+      <path d="M-105 -18 q22 10 40 26"/><path d="M-45 -24 q22 10 40 28"/><path d="M15 -24 q22 10 40 28"/><path d="M75 -20 q20 10 34 24"/>
+    </g>
+    <path d="M-120 -26 Q0 -40 120 -26" stroke="#FFFFFF" stroke-width="6" fill="none" opacity=".35" stroke-linecap="round"/>
+  </g>
+  <g id="breadOld">
+    <path d="M-150 0 C-150 -40 -100 -46 0 -46 C100 -46 150 -40 150 0 C150 36 100 42 0 42 C-100 42 -150 36 -150 0Z" fill="url(#crustOld)" stroke="#5E4A2C" stroke-width="5"/>
+    <g stroke="#EFE3C6" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8">
+      <path d="M-115 -18 q22 10 40 26"/><path d="M85 -20 q20 10 34 24"/>
+    </g>
+    <!-- cara de pan viejo -->
+    <path d="M-48 -20 q14 -8 26 0 M22 -20 q14 -8 26 0" stroke="#F4F4F4" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M-46 -4 q10 6 20 0 M24 -4 q10 6 20 0" stroke="#3B2A1A" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M-14 20 q14 -10 28 0" stroke="#3B2A1A" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <g stroke="#6E5634" stroke-width="3.5" fill="none" stroke-linecap="round" opacity=".85">
+      <path d="M-64 -8 l-10 -4 M-64 0 l-12 0 M-64 8 l-10 4"/><path d="M64 -8 l10 -4 M64 0 l12 0 M64 8 l10 4"/>
+      <path d="M-20 -30 q8 -4 16 0 M4 -32 q8 -4 16 0"/>
+    </g>
+  </g>
+  <!-- rebanada -->
+  <g id="slice">
+    <path d="M-44 40 V-14 Q-50 -48 -18 -50 Q0 -64 18 -50 Q50 -48 44 -14 V40Z" fill="#E6A257" stroke="#6B3C14" stroke-width="4"/>
+    <path d="M-34 32 V-12 Q-38 -38 -14 -40 Q0 -52 14 -40 Q38 -38 34 -12 V32Z" fill="url(#crumbG)"/>
+    <g fill="#D8B678"><circle cx="-12" cy="-10" r="4"/><circle cx="10" cy="4" r="3"/><circle cx="-4" cy="16" r="3.5"/><circle cx="16" cy="-18" r="3"/></g>
+  </g>
+  <g id="flake" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round">
+    <line x1="0" y1="-16" x2="0" y2="16"/><line x1="-14" y1="-8" x2="14" y2="8"/><line x1="-14" y1="8" x2="14" y2="-8"/>
+  </g>
+  <g id="flakeB" stroke="#3A86FF" stroke-width="5" stroke-linecap="round">
+    <line x1="0" y1="-16" x2="0" y2="16"/><line x1="-14" y1="-8" x2="14" y2="8"/><line x1="-14" y1="8" x2="14" y2="-8"/>
+  </g>
+</defs>
+
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <g filter="url(#drop)">
+    <rect x="70" y="230" width="400" height="400" rx="18" fill="#FFFFFF"/>
+    <rect x="88" y="248" width="364" height="364" rx="10" fill="url(#sky)"/>
+    <circle id="sunDisc" cx="380" cy="330" r="46" fill="#FFD36B"/>
+    <path d="M88 560 Q180 500 270 548 T452 530 V612 H88Z" fill="#9CC79A" opacity=".9"/>
+    <rect x="266" y="248" width="10" height="364" fill="#FFFFFF"/><rect x="88" y="424" width="364" height="10" fill="#FFFFFF"/>
+    <rect x="52" y="630" width="436" height="22" rx="8" fill="#FFFFFF"/>
+  </g>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#tiles)"/>
+  <rect x="0" y="760" width="1080" height="420" fill="url(#wall)" opacity=".25"/>
+
+  <!-- personaje (escena 0) -->
+  <g id="person" transform="translate(250 960)">
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-60 140 Q0 175 60 140" stroke="#2A4E9F" stroke-width="6" fill="none"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="pArm">
+      <path d="M80 150 Q170 120 230 40" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+      <circle cx="236" cy="30" r="22" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <path d="M244 18 l26 -14" stroke="#E2A57D" stroke-width="14" stroke-linecap="round"/>
+    </g>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="-76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <circle cx="-14" cy="20" r="11" fill="#22160F"/><circle cx="38" cy="20" r="11" fill="#22160F"/>
+      <circle cx="-10" cy="16" r="3.5" fill="#FFFFFF"/><circle cx="42" cy="16" r="3.5" fill="#FFFFFF"/>
+      <path d="M-30 -8 q12 -12 26 -4 M24 -12 q12 -8 26 2" stroke="#22160F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-30" cy="46" rx="13" ry="7" fill="#F08E86" opacity=".5"/><ellipse cx="48" cy="46" rx="13" ry="7" fill="#F08E86" opacity=".5"/>
+      <ellipse id="mouthO" cx="14" cy="56" rx="11" ry="14" fill="#7A2E22" stroke="#5A2015" stroke-width="3"/>
+    </g>
+  </g>
+
+  <!-- escena 0: nevera abierta con el pan "abuelo" -->
+  <g id="g0">
+    <ellipse cx="770" cy="1650" rx="300" ry="30" fill="#000" opacity=".35" filter="url(#soft)"/>
+    <rect x="540" y="640" width="480" height="1010" rx="34" fill="url(#fridgeG)" stroke="#2D3A46" stroke-width="7" filter="url(#drop)"/>
+    <rect x="566" y="676" width="428" height="934" rx="20" fill="url(#fridgeIn)" stroke="#2D3A46" stroke-width="5"/>
+    <g stroke="#9DB8CF" stroke-width="8"><line x1="574" y1="900" x2="986" y2="900"/><line x1="574" y1="1130" x2="986" y2="1130"/><line x1="574" y1="1360" x2="986" y2="1360"/></g>
+    <ellipse cx="780" cy="700" rx="150" ry="36" fill="#FFFFFF" opacity=".6" filter="url(#blur8)"/>
+    <!-- otras cosas de la nevera -->
+    <g transform="translate(640 860)"><rect x="-34" y="-80" width="68" height="80" rx="10" fill="#FFFFFF" stroke="#2D3A46" stroke-width="4"/><rect x="-34" y="-56" width="68" height="22" fill="#3A86FF"/></g>
+    <g transform="translate(900 1330)"><rect x="-60" y="-50" width="120" height="50" rx="12" fill="#F4FAFF" stroke="#2D3A46" stroke-width="4"/><rect x="-66" y="-62" width="132" height="16" rx="7" fill="#2A9D8F" stroke="#2D3A46" stroke-width="4"/></g>
+    <g id="oldBread0"><use href="#breadOld"/></g>
+    <g id="frost0" fill="#FFFFFF"></g>
+    <path d="M540 640 L420 690 L420 1600 L540 1650Z" fill="#E9EEF3" stroke="#2D3A46" stroke-width="7"/>
+    <rect x="440" y="980" width="16" height="140" rx="8" fill="#9AA6B2"/>
+    <g id="cold0"></g>
+  </g>
+
+  <!-- encimera + muebles -->
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <rect x="470" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/><rect x="596" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/>
+  <g id="g0front">
+    <rect x="540" y="1170" width="480" height="480" fill="url(#fridgeG)" stroke="#2D3A46" stroke-width="7"/>
+    <rect x="566" y="1170" width="428" height="440" fill="url(#fridgeIn)" stroke="#2D3A46" stroke-width="5"/>
+    <line x1="574" y1="1360" x2="986" y2="1360" stroke="#9DB8CF" stroke-width="8"/>
+    <path d="M540 1170 L420 1170 L420 1600 L540 1650Z" fill="#E9EEF3" stroke="#2D3A46" stroke-width="7"/>
+    <g transform="translate(900 1330)"><rect x="-60" y="-50" width="120" height="50" rx="12" fill="#F4FAFF" stroke="#2D3A46" stroke-width="4"/><rect x="-66" y="-62" width="132" height="16" rx="7" fill="#2A9D8F" stroke="#2D3A46" stroke-width="4"/></g>
+  </g>
+
+  <!-- PODIO (escenas 2-4) -->
+  <g id="podium">
+    <ellipse cx="540" cy="1478" rx="480" ry="22" fill="#000" opacity=".35" filter="url(#soft)"/>
+    <rect x="90" y="1200" width="300" height="270" rx="10" fill="url(#silverG)" stroke="#2D3A46" stroke-width="6"/>
+    <rect x="690" y="1290" width="300" height="180" rx="10" fill="url(#bronzeG)" stroke="#2D3A46" stroke-width="6"/>
+    <rect x="390" y="1080" width="300" height="390" rx="10" fill="url(#goldG)" stroke="#2D3A46" stroke-width="6"/>
+    <rect x="404" y="1092" width="40" height="366" rx="10" fill="#FFFFFF" opacity=".3"/>
+    <text x="240" y="1385" text-anchor="middle" class="blk" font-size="120" fill="#5D6672">2</text>
+    <text x="840" y="1425" text-anchor="middle" class="blk" font-size="110" fill="#6B3A14">3</text>
+    <text x="540" y="1330" text-anchor="middle" class="blk" font-size="150" fill="#8A5A00">1</text>
+    <g id="items"></g>
+  </g>
+</g>
+
+<rect width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- objetos del ranking (se dibujan con la base en 0,0) -->
+<g id="it3" opacity="0">
+  <ellipse cx="0" cy="0" rx="190" ry="18" fill="#000" opacity=".3" filter="url(#soft)"/>
+  <rect x="-170" y="-480" width="340" height="480" rx="30" fill="url(#fridgeG)" stroke="#2D3A46" stroke-width="7"/>
+  <rect x="-148" y="-456" width="296" height="420" rx="18" fill="url(#fridgeIn)" stroke="#2D3A46" stroke-width="5"/>
+  <line x1="-140" y1="-300" x2="140" y2="-300" stroke="#9DB8CF" stroke-width="7"/>
+  <line x1="-140" y1="-150" x2="140" y2="-150" stroke="#9DB8CF" stroke-width="7"/>
+  <g transform="translate(0 -212) scale(.86)"><use href="#breadOld"/></g>
+  <g transform="translate(-80 -350)"><rect x="-26" y="-50" width="52" height="50" rx="8" fill="#FFFFFF" stroke="#2D3A46" stroke-width="4"/><rect x="-26" y="-34" width="52" height="14" fill="#E2483D"/></g>
+  <g id="it3frost"></g>
+  <g transform="translate(110 -420)"><rect x="-52" y="-24" width="104" height="48" rx="24" fill="#3A86FF" stroke="#2D3A46" stroke-width="4"/><text class="mono" x="0" y="11" text-anchor="middle" font-size="28" fill="#FFFFFF">4 °C</text></g>
+</g>
+<g id="it2" opacity="0">
+  <ellipse cx="0" cy="0" rx="240" ry="18" fill="#000" opacity=".3" filter="url(#soft)"/>
+  <rect x="-220" y="-230" width="440" height="230" rx="26" fill="url(#woodG)" stroke="#4A2A10" stroke-width="7"/>
+  <g stroke="#8E5A2C" stroke-width="4" opacity=".6"><line x1="-200" y1="-150" x2="200" y2="-150"/><line x1="-200" y1="-80" x2="200" y2="-80"/></g>
+  <path id="it2lid" d="M-224 -226 Q-224 -330 0 -330 Q224 -330 224 -226Z" fill="url(#woodLid)" stroke="#4A2A10" stroke-width="7"/>
+  <rect x="-40" y="-246" width="80" height="26" rx="13" fill="#3B2A1A"/>
+  <g transform="translate(0 -110) scale(.62)"><use href="#bread"/></g>
+  <circle cx="0" cy="-110" r="0" fill="none"/>
+</g>
+<g id="it1" opacity="0">
+  <ellipse cx="0" cy="0" rx="240" ry="18" fill="#000" opacity=".3" filter="url(#soft)"/>
+  <rect x="-220" y="-330" width="440" height="330" rx="26" fill="url(#iceG)" stroke="#2D3A46" stroke-width="7"/>
+  <rect x="-190" y="-300" width="380" height="40" rx="14" fill="#FFFFFF" opacity=".55"/>
+  <!-- bolsa hermética con rebanadas -->
+  <g transform="translate(0 -40)">
+    <rect x="-150" y="-220" width="300" height="210" rx="16" fill="url(#bagG)" stroke="#5E7A92" stroke-width="5"/>
+    <rect x="-150" y="-220" width="300" height="22" rx="8" fill="#3A86FF" stroke="#2D3A46" stroke-width="4"/>
+    <use href="#slice" transform="translate(-80 -95) rotate(-8)"/><use href="#slice" transform="translate(0 -90)"/><use href="#slice" transform="translate(80 -95) rotate(8)"/>
+  </g>
+  <g id="it1flakes"></g>
+  <g id="medal" opacity="0">
+    <path d="M-30 -60 L-50 -130 H-14 L0 -80 L14 -130 H50 L30 -60Z" fill="#E2483D" stroke="#2D3A46" stroke-width="4"/>
+    <circle cx="0" cy="-30" r="52" fill="url(#goldG)" stroke="#8A5A00" stroke-width="6"/>
+    <circle cx="0" cy="-30" r="36" fill="none" stroke="#FFF2C2" stroke-width="4"/>
+    <text x="0" y="-6" text-anchor="middle" class="blk" font-size="62" fill="#8A5A00">1</text>
+  </g>
+</g>
+<g id="itOven" opacity="0">
+  <ellipse cx="0" cy="0" rx="250" ry="18" fill="#000" opacity=".3" filter="url(#soft)"/>
+  <rect x="-230" y="-440" width="460" height="440" rx="30" fill="url(#ovenG)" stroke="#1B232B" stroke-width="7"/>
+  <rect x="-230" y="-440" width="460" height="80" rx="30" fill="#5D6874" stroke="#1B232B" stroke-width="7"/>
+  <g fill="#C9D1DA" stroke="#1B232B" stroke-width="4"><circle cx="-150" cy="-400" r="18"/><circle cx="-90" cy="-400" r="18"/><circle cx="150" cy="-400" r="18"/></g>
+  <rect x="30" y="-414" width="70" height="28" rx="6" fill="#0E1620"/><text class="mono" x="65" y="-392" text-anchor="middle" font-size="22" fill="#FF8A2B">200°</text>
+  <rect id="ovenWin" x="-190" y="-330" width="380" height="270" rx="20" fill="url(#ovenGlow)" stroke="#1B232B" stroke-width="6"/>
+  <g stroke="#7A3A12" stroke-width="5" opacity=".7"><line x1="-180" y1="-150" x2="180" y2="-150"/></g>
+  <g id="ovenBread" transform="translate(0 -190) scale(.95)"><use href="#bread"/></g>
+  <rect x="-190" y="-330" width="380" height="60" rx="20" fill="#FFFFFF" opacity=".15"/>
+  <rect x="-160" y="-46" width="320" height="18" rx="9" fill="#C9D1DA" stroke="#1B232B" stroke-width="4"/>
+  <g id="crack" stroke="#FFC23D" stroke-width="8" stroke-linecap="round" opacity="0">
+    <line x1="-250" y1="-250" x2="-300" y2="-280"/><line x1="-250" y1="-190" x2="-310" y2="-190"/><line x1="-250" y1="-130" x2="-300" y2="-100"/>
+    <line x1="250" y1="-250" x2="300" y2="-280"/><line x1="250" y1="-190" x2="310" y2="-190"/><line x1="250" y1="-130" x2="300" y2="-100"/>
+  </g>
+</g>
+
+<!-- escena 1: el almidón bajo la lupa + carrera -->
+<g id="g1">
+  <rect width="1080" height="1920" fill="#0E1620" opacity=".82"/>
+  <g clip-path="url(#lensClip)">
+    <rect x="280" y="460" width="520" height="520" fill="url(#crumbG)"/>
+    <g id="pores" fill="#D7B677" opacity=".7"></g>
+    <g id="chains" fill="none" stroke-linecap="round"></g>
+    <rect id="crystGlow" x="280" y="460" width="520" height="520" fill="#7FD0FF" opacity="0"/>
+  </g>
+  <circle cx="540" cy="720" r="250" fill="url(#lensG)"/>
+  <circle cx="540" cy="720" r="250" fill="none" stroke="#2D3A46" stroke-width="24"/>
+  <circle cx="540" cy="720" r="264" fill="none" stroke="#5D6B78" stroke-width="6"/>
+  <rect x="740" y="900" width="56" height="230" rx="28" fill="#2D3A46" transform="rotate(-42 768 1015)"/>
+  <text class="mono" x="540" y="1095" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="3">LO RÁPIDO QUE SE ENDURECE</text>
+  <g id="race"></g>
+</g>
+
+<!-- escena 5: CHULETA -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="930" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#C46A22"/><rect x="60" y="400" width="960" height="50" fill="#C46A22"/>
+    <use href="#bread" transform="translate(140 375) rotate(-28) scale(.34)"/>
+    <text x="600" y="378" text-anchor="middle" class="blk" font-size="56" fill="#FFFFFF">DÓNDE GUARDAR EL PAN</text>
+    <text class="mono" x="600" y="428" text-anchor="middle" font-size="28" fill="#4A2508" letter-spacing="3">PARA QUE NO SE PONGA DURO</text>
+    <g id="rules"></g>
+    <text class="mono" x="540" y="1196" text-anchor="middle" font-size="22" fill="#6B7682">*Aguirre et al., Stärke 2011 · Quadram Institute · Maldita Ciencia</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1270" width="960" height="150" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1345)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text x="590" y="1335" text-anchor="middle" class="blk" font-size="50" fill="#FFFFFF">MÁNDASELO A QUIEN METE</text>
+    <text x="590" y="1395" text-anchor="middle" class="blk" font-size="50" fill="#FFC23D">EL PAN EN LA NEVERA</text>
+  </g>
+  <g id="ctaC">
+    <rect x="240" y="1460" width="600" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1535" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">SÍGUEME</text>
+    <text class="mono" x="540" y="1640" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<g id="tags"></g>
+
+<g id="rankPill" transform="translate(540 230)">
+  <rect x="-260" y="-44" width="520" height="88" rx="44" fill="#1B232B" stroke="#FFC23D" stroke-width="5"/>
+  <text x="0" y="16" text-anchor="middle" class="blk" font-size="44" fill="#FFC23D" letter-spacing="2">EL PODIO DEL PAN</text>
+</g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(930 101)"><rect x="-90" y="-26" width="180" height="52" rx="26" fill="#FFF6E5" stroke="#E9A23B" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#C77C12" letter-spacing="8">PAN</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0"></text>
+<!-- GANCHO / PORTADA: banda oscura arriba con el titular (estilo portada de la serie). Cambia HOOK en hook.json. -->
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 23; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function popEl(e, t, t0, x, y, d = .4) { const p = eb((t - t0) / d); e.setAttribute("opacity", clamp((t - t0) / .15)); e.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p)})`); }
+
+// ---- etiquetas (mono, borde de color) ----
+const TAGS = {};
+function tag(id, text, color, icon, dark) {
+  const g = mk("g", { opacity: 0 }, $("tags"));
+  const w = text.length * 20 + (icon ? 110 : 70);
+  mk("rect", { x: -w / 2, y: -38, width: w, height: 76, rx: 38, fill: dark ? "#1B2550" : "#FFFFFF", stroke: color, "stroke-width": 5, filter: "url(#drop)" }, g);
+  const tx = icon ? 22 : 0;
+  if (icon) { const ig = mk("g", { transform: `translate(${-w / 2 + 44} 0)` }, g);
+    if (icon === "ok") { mk("circle", { r: 20, fill: color }, ig); mk("path", { d: "M-9 0 l6 7 l12 -14", stroke: "#FFFFFF", "stroke-width": 5, fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round" }, ig); }
+    if (icon === "no") { mk("circle", { r: 20, fill: color }, ig); mk("path", { d: "M-8 -8 L8 8 M8 -8 L-8 8", stroke: "#FFFFFF", "stroke-width": 5, "stroke-linecap": "round" }, ig); }
+    if (icon === "snow") { mk("use", { href: "#flakeB", transform: "scale(1.1)" }, ig); }
+    if (icon === "lock") { mk("rect", { x: -16, y: -4, width: 32, height: 24, rx: 5, fill: color }, ig); mk("path", { d: "M-10 -4 V-12 a10 10 0 0 1 20 0 V-4", stroke: color, "stroke-width": 5, fill: "none" }, ig); }
+    if (icon === "cal") { mk("rect", { x: -18, y: -16, width: 36, height: 34, rx: 5, fill: "#FFFFFF", stroke: color, "stroke-width": 4 }, ig); mk("rect", { x: -18, y: -16, width: 36, height: 10, fill: color }, ig); }
+    if (icon === "fire") { mk("path", { d: "M0 -22 C14 -6 18 6 10 18 C4 24 -4 24 -10 18 C-18 6 -12 -6 0 -22Z", fill: "#FF8A2B" }, ig); }
+    if (icon === "mold") { for (let i = 0; i < 6; i++) mk("circle", { cx: Math.cos(i) * 9, cy: Math.sin(i * 1.7) * 9, r: 8, fill: "#5FA84A" }, ig); }
+  }
+  const te = mk("text", { class: "mono", x: tx, y: 11, "text-anchor": "middle", "font-size": 32, fill: dark ? "#FFFFFF" : color, "letter-spacing": 1 }, g); te.textContent = text;
+  TAGS[id] = g; return g;
+}
+tag("t4c", "4 °C", "#3A86FF", "snow");
+tag("tDuro", "SE PONE DURO", "#E2483D", "no");
+tag("tAlm", "ALMIDÓN", "#C77C12", null);
+tag("tCrist", "SE CRISTALIZA", "#3A86FF", null);
+tag("tMoho", "FRENA EL MOHO", "#2A9D8F", "ok");
+tag("tDuro2", "LO ENDURECE", "#E2483D", "no");
+tag("tCerr", "BIEN CERRADO", "#C77C12", "lock");
+tag("tPronto", "CÓMELO PRONTO", "#3A86FF", "cal");
+tag("tBolsa", "BOLSA HERMÉTICA", "#3A86FF", "lock");
+tag("tHorno", "AL HORNO", "#E2483D", "fire");
+tag("tCruje", "¡VUELVE A CRUJIR!", "#C77C12", null);
+
+// ---- estáticos ----
+const FR0 = []; for (let i = 0; i < 26; i++) FR0.push({ x: 580 + rnd() * 400, y: 700 + rnd() * 900, r: 2 + rnd() * 4, ph: rnd() * 6, el: mk("circle", { fill: "#FFFFFF" }, $("frost0")) });
+const COLD = []; for (let i = 0; i < 6; i++) COLD.push({ ph: rnd() * 6, y: 760 + i * 140, el: mk("ellipse", { fill: "url(#coldG)", rx: 120, ry: 50 }, $("cold0")) });
+const FL0 = []; for (let i = 0; i < 8; i++) FL0.push({ x: 380 + rnd() * 160, y: 700 + rnd() * 700, ph: rnd() * 6, el: mk("use", { href: "#flake", opacity: .9 }, $("cold0")) });
+for (let i = 0; i < 40; i++) mk("circle", { cx: 290 + rnd() * 500, cy: 470 + rnd() * 500, r: 6 + rnd() * 16 }, $("pores"));
+const CH = []; for (let i = 0; i < 13; i++) { const e = mk("path", { stroke: i % 2 ? "#8C5A2B" : "#B8742E", "stroke-width": 9 }, $("chains"));
+  CH.push({ e, y0: 500 + rnd() * 440, ph: rnd() * 6, amp: 40 + rnd() * 40, ang: (rnd() - .5) * 2.4, yT: 560 + i * 26 + Math.floor(i / 4) * 40 }); }
+const RACE = [["NEVERA 4 °C", "#E2483D", 1.0], ["ENCIMERA 25 °C", "#F2A23B", .5], ["CONGELADOR −18 °C", "#3A86FF", .14]].map((r, i) => {
+  const g = mk("g", { opacity: 0 }, $("race")); const y = 1160 + i * 108;
+  const lt = mk("text", { class: "mono", x: 70, y: y + 12, "font-size": 30, fill: "#FFFFFF" }, g); lt.textContent = r[0];
+  mk("rect", { x: 470, y: y - 30, width: 540, height: 60, rx: 30, fill: "#25313C" }, g);
+  const bar = mk("rect", { x: 470, y: y - 30, width: 60, height: 60, rx: 30, fill: r[1] }, g);
+  const tip = mk("g", {}, g);
+  if (i === 0) { const f = mk("g", { transform: "translate(0 0)", opacity: 0 }, g); mk("rect", { x: -6, y: -62, width: 6, height: 62, fill: "#FFFFFF" }, f);
+    for (let a = 0; a < 3; a++) for (let b = 0; b < 2; b++) mk("rect", { x: a * 14, y: -62 + b * 14, width: 14, height: 14, fill: (a + b) % 2 ? "#FFFFFF" : "#1B232B" }, f);
+    r.flag = f; }
+  return { g, bar, rate: r[2], flag: r.flag, y };
+});
+const F1 = []; for (let i = 0; i < 7; i++) F1.push({ x: -200 + rnd() * 400, ph: rnd() * 6, sp: .5 + rnd() * .5, el: mk("use", { href: "#flake" }, $("it1flakes")) });
+const F3 = []; for (let i = 0; i < 10; i++) F3.push({ x: -140 + rnd() * 280, y: -440 + rnd() * 400, r: 3 + rnd() * 4, ph: rnd() * 6, el: mk("circle", { fill: "#FFFFFF" }, $("it3frost")) });
+// chuleta
+const RULES = [
+  ["fridge", "NEVERA: LA PEOR", "Se endurece antes (solo frena el moho)", "#E2483D"],
+  ["box", "ENCIMERA: BIEN", "Bien cerrado, si te lo comes pronto", "#C77C12"],
+  ["snow", "CONGELADOR: EL MEJOR", "En bolsa hermética, aún tierno", "#3A86FF"],
+  ["fire", "PARA COMERLO: AL HORNO", "La corteza vuelve a crujir", "#E2483D"]];
+const RG = RULES.map((r, i) => {
+  const g = mk("g", { transform: `translate(0 ${560 + i * 162})`, opacity: 0 }, $("rules"));
+  if (i) mk("line", { x1: 100, y1: -81, x2: 980, y2: -81, stroke: "#E6DED0", "stroke-width": 3 }, g);
+  const ic = mk("g", { transform: "translate(160 0)" }, g);
+  mk("circle", { r: 52, fill: r[3] }, ic);
+  if (r[0] === "fridge") { mk("rect", { x: -20, y: -32, width: 40, height: 64, rx: 6, fill: "#FFFFFF" }, ic); mk("line", { x1: -20, y1: -10, x2: 20, y2: -10, stroke: r[3], "stroke-width": 4 }, ic);
+    mk("path", { d: "M-34 -34 L34 34", stroke: "#1B232B", "stroke-width": 8, "stroke-linecap": "round" }, ic); }
+  if (r[0] === "box") { mk("rect", { x: -30, y: -6, width: 60, height: 32, rx: 6, fill: "#FFFFFF" }, ic); mk("path", { d: "M-30 -6 Q-30 -30 0 -30 Q30 -30 30 -6Z", fill: "#FFE2C8" }, ic); }
+  if (r[0] === "snow") mk("use", { href: "#flake", transform: "scale(1.7)" }, ic);
+  if (r[0] === "fire") mk("path", { d: "M2 -34 C8 -18 24 -8 22 10 C20 28 8 34 0 34 C-8 34 -22 28 -22 10 C-22 -4 -14 -8 -10 -18 C-6 -6 -2 -4 2 -10 C4 -18 4 -26 2 -34Z", fill: "#FFFFFF" }, ic); mk("path", { d: "M0 6 C6 14 8 22 0 28 C-8 22 -6 14 0 6Z", fill: "#E2483D" }, ic);
+  const t1 = mk("text", { x: 240, y: -10, class: "blk", "font-size": 46, fill: "#1B232B" }, g); t1.textContent = r[1];
+  const t2 = mk("text", { x: 240, y: 38, class: "bld", "font-size": 34, fill: "#4A5560" }, g); t2.textContent = r[2];
+  return g; });
+
+// ---- subtítulos karaoke ----
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); ts.textContent = (j ? " " : "") + w[0].toLowerCase(); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1580 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// GANCHO (portada)
+const HOOK = window.__HOOK || ["LA NEVERA", "*ENVEJECE* TU PAN"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+// posiciones del podio
+const BIG = [540, 870];
+const STEP = { it3: [840, 1290, .5], it2: [240, 1200, .52], it1: [540, 1080, .5] };
+// item: aparece grande en su escena (tIn), vuela a su escalón en tFly
+function item(id, t, tIn, tFly) {
+  const e = $(id);
+  if (t < tIn) { e.setAttribute("opacity", 0); return; }
+  e.setAttribute("opacity", 1);
+  const [sx, sy, ss] = STEP[id];
+  const pin = eb((t - tIn) / .45), pf = eio((t - tFly) / .6);
+  const bob = t < tFly ? Math.sin(t * 3) * 6 : 0;
+  const x = BIG[0] + (sx - BIG[0]) * pf, y = BIG[1] + (sy - BIG[1]) * pf - Math.sin(pf * Math.PI) * 120 + bob;
+  const sc = (1 + (ss - 1) * pf) * Math.max(.01, t < tFly ? pin : 1);
+  e.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${sc.toFixed(3)})`);
+}
+
+window.render = function (t) {
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start, D = L[s].dur;
+  show("g0", s === 0); show("g0front", s === 0); show("person", s === 0);
+  show("g1", s === 1); show("g5", s === 5);
+  show("podium", s >= 2 && s <= 4); show("rankPill", s >= 2 && s <= 4);
+  ["it3", "it2", "it1", "itOven"].forEach(id => show(id, s >= 2 && s <= 4));
+  Object.values(TAGS).forEach(g => g.setAttribute("opacity", 0));
+  show("cap", s !== 5);
+  const SRC = ["", "Fuente: Aguirre et al., Stärke (2011)", "Fuente: Quadram Institute (Reino Unido)", "Fuente: Quadram Institute (Reino Unido)", "Fuentes: Quadram Institute · Maldita Ciencia", ""];
+  $("srcTxt").textContent = SRC[s]; $("srcTxt").setAttribute("opacity", SRC[s] ? 1 : 0);
+  $("brandTxt").setAttribute("fill", s === 1 || s === 5 ? "#FFFFFF" : "#2D3A46");
+  let zoom = 1 + .04 * clamp(lt / D);
+
+  if (s === 0) {
+    // pan viejo que tiembla de frío y se arruga
+    const sh = Math.sin(t * 38) * 2.2;
+    $("oldBread0").setAttribute("transform", `translate(${780 + sh} 1060) rotate(${Math.sin(t * 2) * 2}) scale(1.15)`);
+    FR0.forEach(f => { f.el.setAttribute("cx", f.x + Math.sin(t * 1.3 + f.ph) * 10); f.el.setAttribute("cy", f.y + ((t * 30 + f.ph * 40) % 60) - 30); f.el.setAttribute("r", f.r); f.el.setAttribute("opacity", (.5 + .5 * Math.sin(t * 3 + f.ph)).toFixed(2)); });
+    COLD.forEach((c, i) => { const k = (t * .6 + c.ph / 6) % 1; c.el.setAttribute("cx", 480 - k * 260); c.el.setAttribute("cy", c.y + Math.sin(t + c.ph) * 20); c.el.setAttribute("opacity", (Math.sin(k * Math.PI) * .9).toFixed(2)); });
+    FL0.forEach(f => { const k = (t * .5 + f.ph / 6) % 1; f.el.setAttribute("transform", `translate(${f.x - k * 200} ${f.y + Math.sin(t * 2 + f.ph) * 20}) rotate(${t * 90 + f.ph * 50}) scale(.8)`); f.el.setAttribute("opacity", Math.sin(k * Math.PI).toFixed(2)); });
+    $("head").setAttribute("transform", `rotate(${Math.sin(t * 1.6) * 3} 0 10) translate(0 ${-Math.abs(Math.sin(t * 2.4)) * 6})`);
+    $("pArm").setAttribute("transform", `rotate(${Math.sin(t * 5) * 3} 80 150)`);
+    $("mouthO").setAttribute("ry", 12 + Math.sin(t * 6) * 3);
+    TAGS.t4c.setAttribute("opacity", 1); TAGS.t4c.setAttribute("transform", `translate(780 ${620 + Math.sin(t * 3) * 6}) scale(${1 + .04 * Math.sin(t * 5)})`);
+    TAGS.tDuro.setAttribute("opacity", 1); TAGS.tDuro.setAttribute("transform", `translate(780 ${1210 + Math.sin(t * 3 + 1) * 6})`);
+  }
+  if (s === 1) {
+    zoom = 1;
+    const k = eio((t - W(1, 4)) / 2.2);           // las cadenas de almidón se ordenan (retrogradación)
+    CH.forEach((c, i) => {
+      let d = ""; for (let j = 0; j <= 12; j++) { const u = j / 12;
+        const xW = 300 + u * 480, yW = c.y0 + Math.sin(u * 7 + c.ph + t * 2.2) * c.amp + (u - .5) * 300 * c.ang;
+        const xT = 320 + u * 440, yT = c.yT;
+        const x = xW + (xT - xW) * k, y = yW + (yT - yW) * k; d += (j ? " L" : "M") + x.toFixed(1) + " " + y.toFixed(1); }
+      c.e.setAttribute("d", d); c.e.setAttribute("stroke", k > .7 ? (i % 2 ? "#3A86FF" : "#7FB8FF") : (i % 2 ? "#8C5A2B" : "#B8742E")); });
+    $("crystGlow").setAttribute("opacity", (clamp((k - .7) / .3) * (.18 + .06 * Math.sin(t * 6))).toFixed(3));
+    popEl(TAGS.tAlm, t, W(1, 4), 540, 440);
+    popEl(TAGS.tCrist, t, W(1, 6), 540, 1000);
+    const starts = [W(1, 1), W(1, 12), W(1, 15)];
+    RACE.forEach((r, i) => { const t0 = starts[i]; r.g.setAttribute("opacity", clamp((t - t0) / .2));
+      const dd = i === 0 ? 3.0 : .8, pr = eo((t - t0 - .15) / dd);
+      const w = 60 + 480 * r.rate * pr * (1 + .015 * Math.sin(t * 9)); r.bar.setAttribute("width", w.toFixed(1));
+      if (r.flag) { r.flag.setAttribute("opacity", w > 520 ? 1 : 0); r.flag.setAttribute("transform", `translate(1000 ${r.y - 30})`); } });
+  }
+  if (s >= 2 && s <= 4) {
+    zoom = 1;
+    const pu = eo((t - L[2].start) / .5);
+    $("podium").setAttribute("transform", `translate(0 ${(1 - pu) * 600})`);
+    $("rankPill").setAttribute("transform", `translate(540 ${230 - (1 - eb((t - L[2].start) / .4)) * 140}) scale(${1 + .03 * Math.sin(t * 4)})`);
+    // 3º: nevera
+    item("it3", t, L[2].start + .15, W(2, 12) + .45);
+    F3.forEach(f => { f.el.setAttribute("cx", f.x + Math.sin(t * 2 + f.ph) * 8); f.el.setAttribute("cy", f.y + Math.cos(t * 1.6 + f.ph) * 8); f.el.setAttribute("r", f.r); f.el.setAttribute("opacity", (.5 + .5 * Math.sin(t * 4 + f.ph)).toFixed(2)); });
+    // 2º: panera
+    item("it2", t, L[3].start + .05, W(3, 9) + .15);
+    const lidOpen = t < W(3, 3) ? .6 * Math.abs(Math.sin((t - L[3].start) * 5)) : 0;   // la tapa se cierra al decir "bien cerrado"
+    $("it2lid").setAttribute("transform", `translate(0 ${-lidOpen * 30}) rotate(${-lidOpen * 10} -224 -226)`);
+    // 1º: congelador
+    item("it1", t, L[4].start + .05, W(4, 8) - .1);
+    F1.forEach(f => { const k = (t * f.sp + f.ph / 6) % 1; f.el.setAttribute("transform", `translate(${f.x + Math.sin(t * 2 + f.ph) * 14} ${-520 + k * 480}) rotate(${t * 80 + f.ph * 40})`); f.el.setAttribute("opacity", (Math.sin(k * Math.PI) * .95).toFixed(2)); });
+    const mp = eb((t - W(4, 2)) / .45);
+    $("medal").setAttribute("opacity", t >= W(4, 2) ? 1 : 0);
+    $("medal").setAttribute("transform", `translate(170 ${-300 - (1 - Math.min(1, mp)) * 200}) rotate(${Math.sin(t * 4) * 8}) scale(${Math.max(.01, mp)})`);
+    // horno
+    const ov = $("itOven"), tO = W(4, 11) - .45;
+    if (s === 4 && t >= tO) { const p = eb((t - tO) / .45); ov.setAttribute("opacity", 1);
+      ov.setAttribute("transform", `translate(${BIG[0]} ${BIG[1] + Math.sin(t * 3) * 5}) scale(${Math.max(.01, p)})`);
+      $("ovenWin").setAttribute("opacity", (.85 + .15 * Math.sin(t * 9)).toFixed(2));
+      const c = t >= W(4, 13); $("crack").setAttribute("opacity", c ? (.6 + .4 * Math.sin(t * 20)).toFixed(2) : 0);
+      $("ovenBread").setAttribute("transform", `translate(0 ${-190 + (c ? Math.sin(t * 30) * 3 : 0)}) scale(${.95 + (c ? .03 * Math.sin(t * 18) : 0)})`);
+    } else ov.setAttribute("opacity", 0);
+    // etiquetas
+    if (s === 2) { popEl(TAGS.tMoho, t, W(2, 6), 270, 975); popEl(TAGS.tDuro2, t, W(2, 11), 810, 975); }
+    if (s === 3) { popEl(TAGS.tCerr, t, W(3, 3), 290, 975); popEl(TAGS.tPronto, t, W(3, 8), 790, 975); }
+    if (s === 4) { if (t < tO) popEl(TAGS.tBolsa, t, W(4, 6), 540, 975);
+      else { popEl(TAGS.tHorno, t, W(4, 11), 230, 975); popEl(TAGS.tCruje, t, W(4, 13), 760, 975); } }
+  }
+  if (s === 5) {
+    zoom = 1;
+    const p0 = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p0) * 80})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .25));
+    RG.forEach((g, i) => { const t0 = L[5].start + .2 + i * .12, p = eo((t - t0) / .35); g.setAttribute("opacity", clamp((t - t0) / .2)); g.setAttribute("transform", `translate(${(1 - p) * 120} ${560 + i * 162})`); });
+    const ps = eo((t - W(5, 0)) / .4); $("sendStrip").setAttribute("opacity", clamp((t - W(5, 0)) / .2)); $("sendStrip").setAttribute("transform", `translate(0 ${(1 - ps) * 60})`);
+    const tc = W(5, 0) + .45, pc = eb((t - tc) / .4); $("ctaC").setAttribute("opacity", clamp((t - tc) / .15)); $("ctaC").setAttribute("transform", `translate(540 1515) scale(${Math.max(.01, pc)}) translate(-540 -1515)`);
+  }
+  $("world").setAttribute("transform", `translate(540 960) scale(${zoom}) translate(-540 -960)`);
+  $("flash").setAttribute("opacity", (s > 0 && lt < .12 ? .5 * (1 - lt / .12) : 0).toFixed(2));
+  caption(t);
+};
+</script>
+</body></html>
