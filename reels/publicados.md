@@ -43,5 +43,5 @@
 - 2026-12-18-1313-sobras-navidad.txt · publicado 20/12 20:03 · https://www.instagram.com/reel/DhLm9N6hO-r/
 - 2026-12-19-1313-langostinos-manchas.txt · publicado 21/12 14:03 · https://www.instagram.com/reel/DhNig9hsD_Z/
 - 2026-12-19-0913-cafe-bano.txt · publicado 21/12 20:04 · https://www.instagram.com/reel/DhOLwu7hOSA/
-- 2026-12-21-1313-salmon-ahumado.txt · programado en vidIQ 22/12 14:00 (postId 7a547e30-1694-42c5-ac49-b88b29f9f72c)
-- 2026-12-21-0913-cucharilla-cava.txt · programado en vidIQ 22/12 20:00 (postId 95475771-1fb6-4554-bbbb-34e6ea6862b3)
+- 2026-12-21-1313-salmon-ahumado.txt · publicado 22/12 14:03 · https://www.instagram.com/reel/DhQHU69C4tS/
+- 2026-12-21-0913-cucharilla-cava.txt · publicado 22/12 20:04 · https://www.instagram.com/reel/DhQwjSah2U8/

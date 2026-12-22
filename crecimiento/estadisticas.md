@@ -215,3 +215,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 43
 | café = baño (21/12 20:04, 1 h) | 131 | 30 % | 39 % | 0 | 1 |
 | chupito (20/12) | 1.233 | 35 % | 34 % | 0 | 0 |
 | sobras Navidad (20/12) | 146 | 32 % | 44 % | 0 | 0 |
+
+## 22/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 45
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| cucharilla cava (22/12 20:04, 2 h) | 1.124 | 48 % | 24 % (récord) | 0 | 0 |
+| salmón ahumado (22/12 14:03) | 170 | 30 % | 36 % | 0 | 0 |
+| langostinos manchas (21/12) | 1.507 | 46 % | 26 % | 0 | 0 |
+| café = baño (21/12) | 155 | 31 % | 39 % | 0 | 1 |
