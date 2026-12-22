@@ -83,3 +83,7 @@
 ## 2026-12-21
 - https://www.instagram.com/reel/DhMhrWYpHn7/ (soyrafacarbajal, por qué se lava la manteca para los tamales: aire y textura, no desinfección)
 - https://www.instagram.com/reel/DhLc1l9PnVR/ (farmaceuticofernandez, alcohol en las heridas)
+
+## 2026-12-22
+- https://www.instagram.com/reel/DhOPJt5Pk2Z/ (cristinasanchez.md, el chal que le tejió una paciente: el peso de acompañar en oncología)
+- https://www.instagram.com/reel/DhLnGn-IvCI/ (boticariagarcia, creatina y menopausia: no crea músculo, permite entrenar más)
