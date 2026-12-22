@@ -45,3 +45,5 @@
 - 2026-12-19-0913-cafe-bano.txt · publicado 21/12 20:04 · https://www.instagram.com/reel/DhOLwu7hOSA/
 - 2026-12-21-1313-salmon-ahumado.txt · publicado 22/12 14:03 · https://www.instagram.com/reel/DhQHU69C4tS/
 - 2026-12-21-0913-cucharilla-cava.txt · publicado 22/12 20:04 · https://www.instagram.com/reel/DhQwjSah2U8/
+- 2026-12-22-0913-zanahoria-vista.txt · programado en vidIQ 23/12 14:00 (postId 7472e23f-3eca-4542-aa74-4774e1d58c4b)
+- 2026-12-22-1313-pan-nevera.txt · programado en vidIQ 23/12 20:00 (postId 5116b28b-ef3e-4cfc-834d-dad635d5feaf)
