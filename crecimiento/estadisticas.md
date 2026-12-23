@@ -224,3 +224,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 45
 | salmón ahumado (22/12 14:03) | 170 | 30 % | 36 % | 0 | 0 |
 | langostinos manchas (21/12) | 1.507 | 46 % | 26 % | 0 | 0 |
 | café = baño (21/12) | 155 | 31 % | 39 % | 0 | 1 |
+
+## 23/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 47
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| zanahoria (23/12 14:03) | 114 | 24 % | 56 % | 0 | 0 |
+| pan nevera (23/12 20:03, 1 h) | 111 | 21 % | 47 % | 0 | 0 |
+| cucharilla cava (22/12) | 1.344 | 49 % | 29 % | 0 | 0 |
+| salmón ahumado (22/12) | 282 | 30 % | 36 % | 0 | 0 |
