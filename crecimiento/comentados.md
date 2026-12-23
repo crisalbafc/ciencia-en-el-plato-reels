@@ -87,3 +87,7 @@
 ## 2026-12-22
 - https://www.instagram.com/reel/DhOPJt5Pk2Z/ (cristinasanchez.md, el chal que le tejió una paciente: el peso de acompañar en oncología)
 - https://www.instagram.com/reel/DhLnGn-IvCI/ (boticariagarcia, creatina y menopausia: no crea músculo, permite entrenar más)
+
+## 2026-12-23
+- https://www.instagram.com/reel/DhRrNsjpFEz/ (soyrafacarbajal, estudio de Profeco sobre leches en polvo: leche vs. producto lácteo combinado)
+- https://www.instagram.com/reel/DhQedroi4x2/ (eva.nutriskin, alerta por semillas de Abrus precatorius en pimienta rosa)

@@ -71,7 +71,11 @@
 ## 2026-12-21 (1)
 - sheirenaskasi (Sheiren Askasi, microbióloga; Salmonella, salchichas caseras, mito del vinagre con bicarbonato; pequeña, 16K, muy activa)
 
+## 2026-12-23 (1)
+- eva.nutriskin (Eva, farmacéutica y nutricionista, España; alerta de Abrus en pimienta rosa, pitaya, higos y avispas; mediana, 18K, verificada, reels muy virales)
+
 ## Vistas pero no propuestas aún (revisar antes)
+- (23/12: "nutrición embarazo y lactancia" (2K-500K, España) solo dio ritual (marca de suplementos, en inglés: descartada); "dietista-nutricionista divulgación España" (2K-100K) dio 1 nueva útil, el resto ya seguidas o dudosas. Hoy 1 propuesta, llevas 42, quedan 8 huecos hasta 50)
 - (22/12: "cocina de aprovechamiento" y "dietista-nutricionista oncología y salud" (2K-500K, España) no dieron ninguna cuenta nueva útil: brokeneggs_uk, juliasaylorsmd y greenlightnutrition en inglés; cristinasanchez.md ya seguida. Hoy 0 propuestas, llevas 41, quedan 9 huecos hasta 50)
 - (21/12: "seguridad alimentaria consejos" y "nutricionista compra supermercado" (2K-500K, España) solo dieron 1 cuenta nueva útil. Descartadas: santiagomora.health (embudo "comenta TEA", receta secreta), sandralordenfit (entrenadora online), giginutrifit (nutrición y entrenamiento, más fitness). farmagemma sigue sin reels desde el 16/10 y dimequecomes desde el 15/11. Hoy 1 propuesta, llevas 41, quedan 9 huecos hasta 50)
 - (20/12: "nutrición basada en evidencia" (2K-50K, España) y "tecnología de los alimentos y química culinaria" (2K-500K) no dieron ninguna cuenta nueva útil: millanfdez es coach de fitness; el resto ya seguidas o descartadas (macafrutis, sugarfree_org, tatsquezada, chef.explains). carolinarossiok vuelve a salir con métricas raras (miles de vistas y 3 "me gusta", 327 comentarios: posible sorteo): dudosa. Hoy 0 propuestas, llevas 40, quedan 10 huecos hasta 50. El descubrimiento de vidIQ está agotado: probar handles concretos de España)
