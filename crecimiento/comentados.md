@@ -91,3 +91,7 @@
 ## 2026-12-23
 - https://www.instagram.com/reel/DhRrNsjpFEz/ (soyrafacarbajal, estudio de Profeco sobre leches en polvo: leche vs. producto lácteo combinado)
 - https://www.instagram.com/reel/DhQedroi4x2/ (eva.nutriskin, alerta por semillas de Abrus precatorius en pimienta rosa)
+
+## 2026-12-24
+- https://www.instagram.com/reel/DhTD6wmu8Lq/ (farmaceuticofernandez, omeprazol antes de la cena de Navidad: no protege, reduce el ácido)
+- https://www.instagram.com/reel/DhUuaGTlbvV/ (boticariagarcia, snacks de ejercicio en Navidad: talones y silla invisible para la glucosa)
