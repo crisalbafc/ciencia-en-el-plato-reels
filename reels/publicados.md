@@ -47,5 +47,5 @@
 - 2026-12-21-0913-cucharilla-cava.txt · publicado 22/12 20:04 · https://www.instagram.com/reel/DhQwjSah2U8/
 - 2026-12-22-0913-zanahoria-vista.txt · publicado 23/12 14:03 · https://www.instagram.com/reel/DhSsHF4ouMl/
 - 2026-12-22-1313-pan-nevera.txt · publicado 23/12 20:03 · https://www.instagram.com/reel/DhTVWldhM0z/
-- 2026-12-23-1313-ostras-limon.txt · programado en vidIQ 24/12 14:00 (postId e833178b-ee97-48fe-a48b-e72504dc7797)
-- 2026-12-23-0913-pimienta-abrus.txt · programado en vidIQ 24/12 20:00 (postId 1623bbf6-7e72-4651-a503-d75acf183094)
+- 2026-12-23-1313-ostras-limon.txt · publicado 24/12 14:04 · https://www.instagram.com/reel/DhVQ9gYQdRw/
+- 2026-12-23-0913-pimienta-abrus.txt · publicado 24/12 20:05 · https://www.instagram.com/reel/DhV6NaRHxpI/

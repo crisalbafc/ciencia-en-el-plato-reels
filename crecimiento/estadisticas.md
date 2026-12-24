@@ -233,3 +233,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 47
 | pan nevera (23/12 20:03, 1 h) | 111 | 21 % | 47 % | 0 | 0 |
 | cucharilla cava (22/12) | 1.344 | 49 % | 29 % | 0 | 0 |
 | salmón ahumado (22/12) | 282 | 30 % | 36 % | 0 | 0 |
+
+## 24/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 49
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| ostras limón (24/12 14:04) | 534 | 39 % | 30 % | 0 | 1 |
+| pimienta Abrus (24/12 20:05, 1 h) | 132 | 29 % | 54 % | 0 | 0 |
+| pan nevera (23/12) | 111 | 21 % | 47 % | 0 | 0 |
+| zanahoria (23/12) | 114 | 24 % | 56 % | 0 | 0 |
