@@ -49,3 +49,5 @@
 - 2026-12-22-1313-pan-nevera.txt · publicado 23/12 20:03 · https://www.instagram.com/reel/DhTVWldhM0z/
 - 2026-12-23-1313-ostras-limon.txt · publicado 24/12 14:04 · https://www.instagram.com/reel/DhVQ9gYQdRw/
 - 2026-12-23-0913-pimienta-abrus.txt · publicado 24/12 20:05 · https://www.instagram.com/reel/DhV6NaRHxpI/
+- 2026-12-24-1313-recongelar.txt · programado en vidIQ 26/12 14:00 (postId ceddddd1-634d-49d8-9637-b95375cd02d4)
+- 2026-12-25-0913-canela-cassia.txt · programado en vidIQ 26/12 20:00 (postId ce769ebe-fe3b-447f-9a1c-0bf5777bdee5)
