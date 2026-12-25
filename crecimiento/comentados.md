@@ -95,3 +95,7 @@
 ## 2026-12-24
 - https://www.instagram.com/reel/DhTD6wmu8Lq/ (farmaceuticofernandez, omeprazol antes de la cena de Navidad: no protege, reduce el ácido)
 - https://www.instagram.com/reel/DhUuaGTlbvV/ (boticariagarcia, snacks de ejercicio en Navidad: talones y silla invisible para la glucosa)
+
+## 2026-12-25
+- https://www.instagram.com/reel/DhVudERzpQp/ (farmaceuticofernandez, la "caca" del langostino: es el intestino y comerlo no es peligroso)
+- https://www.instagram.com/reel/DhV05RbgKgn/ (juanmartin.nutricion, convencer a un culturista argentino de comer legumbres)
