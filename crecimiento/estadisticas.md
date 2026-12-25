@@ -242,3 +242,10 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 49
 | pimienta Abrus (24/12 20:05, 1 h) | 132 | 29 % | 54 % | 0 | 0 |
 | pan nevera (23/12) | 111 | 21 % | 47 % | 0 | 0 |
 | zanahoria (23/12) | 114 | 24 % | 56 % | 0 | 0 |
+
+## 25/12 (22:15) — hoy no se publicó (sin aprobación anoche)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 49
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| pimienta Abrus (24/12) | 1.280 | 39 % | 40 % | 7 (récord) | 0 |
+| ostras limón (24/12) | 1.171 | 39 % | 33 % | 0 | 1 |
