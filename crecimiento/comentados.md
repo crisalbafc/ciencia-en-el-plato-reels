@@ -99,3 +99,7 @@
 ## 2026-12-25
 - https://www.instagram.com/reel/DhVudERzpQp/ (farmaceuticofernandez, la "caca" del langostino: es el intestino y comerlo no es peligroso)
 - https://www.instagram.com/reel/DhV05RbgKgn/ (juanmartin.nutricion, convencer a un culturista argentino de comer legumbres)
+
+## 2026-12-26
+- https://www.instagram.com/reel/DhZGL2Hm28X/ (soyrafacarbajal, filetes marinados con agua y aditivos: legal y seguro, pero leer la etiqueta y cocinar bien)
+- https://www.instagram.com/reel/DhYSjwvuT6p/ (farmaceuticofernandez, helado con dolor de garganta: el frío alivia la inflamación)
