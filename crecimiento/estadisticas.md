@@ -249,3 +249,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 49
 |---|---|---|---|---|---|
 | pimienta Abrus (24/12) | 1.280 | 39 % | 40 % | 7 (récord) | 0 |
 | ostras limón (24/12) | 1.171 | 39 % | 33 % | 0 | 1 |
+
+## 26/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 51
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| recongelar (26/12 14:03) | 1.311 | 41 % | 32 % | 0 | 1 |
+| canela cassia (26/12 20:04, 1 h) | 221 | 40 % | 38 % | 0 | 0 |
+| pimienta Abrus (24/12) | 1.283 | 39 % | 40 % | 7 | 0 |
+| ostras limón (24/12) | 1.171 | 39 % | 33 % | 0 | 1 |
