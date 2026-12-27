@@ -53,3 +53,5 @@
 - 2026-12-25-0913-canela-cassia.txt · publicado 26/12 20:04 · https://www.instagram.com/reel/DhbD2ICv1rL/
 - 2026-12-24-0913-hidratos-noche.txt · publicado 27/12 20:05 · https://www.instagram.com/reel/DhdoxzGqerr/
 - 2026-12-26-1313-cerveza-vino.txt · publicado 27/12 14:32 · https://www.instagram.com/reel/DhdCo5LBA0R/
+- 2026-12-25-1313-comer-despacio.txt · programado en vidIQ 28/12 14:00 (postId a2fd63fa-4891-413d-96fc-01f998b3534e)
+- 2026-12-26-0913-cafe-ayunas.txt · programado en vidIQ 28/12 20:00 (postId b86afd36-e1bd-4342-9a8a-61fde456a755)
