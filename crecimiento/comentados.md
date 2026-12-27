@@ -103,3 +103,7 @@
 ## 2026-12-26
 - https://www.instagram.com/reel/DhZGL2Hm28X/ (soyrafacarbajal, filetes marinados con agua y aditivos: legal y seguro, pero leer la etiqueta y cocinar bien)
 - https://www.instagram.com/reel/DhYSjwvuT6p/ (farmaceuticofernandez, helado con dolor de garganta: el frío alivia la inflamación)
+
+## 2026-12-27
+- https://www.instagram.com/reel/Dhb_lueJjic/ (soyrafacarbajal, espina de pescado atorada: nada de pan ni plátano, toser y si no, urgencias)
+- https://www.instagram.com/reel/DhahKmHzOPq/ (farmaceuticofernandez, "de algo hay que morir": años de vida que quitan los malos hábitos)

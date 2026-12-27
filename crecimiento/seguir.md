@@ -74,7 +74,12 @@
 ## 2026-12-23 (1)
 - eva.nutriskin (Eva, farmacéutica y nutricionista, España; alerta de Abrus en pimienta rosa, pitaya, higos y avispas; mediana, 18K, verificada, reels muy virales)
 
+## 2026-12-27 (2)
+- marcgomeznutricion (Marc Gómez, dietista-nutricionista de ciclismo, España; pequeña, 4K, activa)
+- nutreconlucy (Lucía, dietista-nutricionista de gimnasia rítmica: baja disponibilidad energética y presión del peso; pequeña, 6K, reels muy virales)
+
 ## Vistas pero no propuestas aún (revisar antes)
+- (27/12: "nutrición infantil y familiar" (2K-500K, España) y "nutrición deportiva evidencia" (2K-200K) dieron 2 nuevas útiles. Descartadas: pablomuelascc (diario personal de ciclista con diabetes, no divulgación), millanfdez (coach fitness), yummy_babyrecipes (en inglés). Hoy 2 propuestas, llevas 44, quedan 6 huecos hasta 50)
 - (26/12: "nutrición y salud divulgación" (2K-80K, España) y "divulgación agroalimentaria" (2K-500K) no dieron ninguna cuenta nueva útil: alexa_170577 ("bienestar natural": dudosa), grupo_frusur, la_melino, javier_ropero1984 y albertobenitoibericos (empresas o ganadería/jamón comerciales); el resto ya seguidas o descartadas. Hoy 0 propuestas, llevas 42, quedan 8 huecos hasta 50)
 - (25/12: "nutrición y cocina navideña saludable" (2K-500K, España) y "dietista-nutricionista colegiada consejos" (2K-50K) no dieron ninguna cuenta nueva útil. Descartadas: soniacarrascosadiaz (foodie de "lo que como", no divulgación), raquelsousa.nutricionista (Portugal, en portugués, "pierde peso"), monicavernet (health coach), medclinic.rd (clínica de R. Dominicana), nicojamones (venta de jamón), kellyjonesrd y antoniaosbornenutrition (en inglés). Hoy 0 propuestas, llevas 42, quedan 8 huecos hasta 50)
 - (24/12: "ciencia de los alimentos" y "química cotidiana divulgación" (2K-500K, España) no dieron ninguna cuenta nueva útil: regresa.alonatural (enfoque "natural", sin comentarios: dudosa), nezenicosmetics (marca de cosmética), fission_boy (física, ya vista); el resto ya seguidas o descartadas. Hoy 0 propuestas, llevas 42, quedan 8 huecos hasta 50)
