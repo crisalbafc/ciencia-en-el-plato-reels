@@ -258,3 +258,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 51
 | canela cassia (26/12 20:04, 1 h) | 221 | 40 % | 38 % | 0 | 0 |
 | pimienta Abrus (24/12) | 1.283 | 39 % | 40 % | 7 | 0 |
 | ostras limón (24/12) | 1.171 | 39 % | 33 % | 0 | 1 |
+
+## 27/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 53
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| cerveza sobre vino (27/12 14:32) | 756 | 37 % | 40 % | 1 | 1 |
+| hidratos noche (27/12 20:05, 1 h) | 123 | 31 % | 42 % | 0 | 0 |
+| canela cassia (26/12) | 1.291 | 44 % | 38 % | 0 | 4 |
+| recongelar (26/12) | 1.313 | 41 % | 32 % | 0 | 1 |

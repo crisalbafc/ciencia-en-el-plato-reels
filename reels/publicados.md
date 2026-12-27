@@ -51,5 +51,5 @@
 - 2026-12-23-0913-pimienta-abrus.txt · publicado 24/12 20:05 · https://www.instagram.com/reel/DhV6NaRHxpI/
 - 2026-12-24-1313-recongelar.txt · publicado 26/12 14:03 · https://www.instagram.com/reel/DhaalTbBQd4/
 - 2026-12-25-0913-canela-cassia.txt · publicado 26/12 20:04 · https://www.instagram.com/reel/DhbD2ICv1rL/
-- 2026-12-24-0913-hidratos-noche.txt · programado en vidIQ 27/12 20:00 (postId 9d88086d-60c0-4837-8358-f452422a10e7)
+- 2026-12-24-0913-hidratos-noche.txt · publicado 27/12 20:05 · https://www.instagram.com/reel/DhdoxzGqerr/
 - 2026-12-26-1313-cerveza-vino.txt · publicado 27/12 14:32 · https://www.instagram.com/reel/DhdCo5LBA0R/
