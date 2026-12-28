@@ -267,3 +267,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 53
 | hidratos noche (27/12 20:05, 1 h) | 123 | 31 % | 42 % | 0 | 0 |
 | canela cassia (26/12) | 1.291 | 44 % | 38 % | 0 | 4 |
 | recongelar (26/12) | 1.313 | 41 % | 32 % | 0 | 1 |
+
+## 28/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 55
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| comer despacio (28/12 14:04) | 1.310 | 47 % | 29 % | 1 | 2 |
+| café en ayunas (28/12 20:05, 1 h) | 114 | 22 % | 53 % | 0 | 0 |
+| cerveza sobre vino (27/12) | 1.149 | 37 % | 41 % | 1 | 1 |
+| hidratos noche (27/12) | 188 | 30 % | 41 % | 0 | 0 |
