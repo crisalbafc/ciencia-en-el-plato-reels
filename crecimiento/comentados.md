@@ -107,3 +107,7 @@
 ## 2026-12-27
 - https://www.instagram.com/reel/Dhb_lueJjic/ (soyrafacarbajal, espina de pescado atorada: nada de pan ni plátano, toser y si no, urgencias)
 - https://www.instagram.com/reel/DhahKmHzOPq/ (farmaceuticofernandez, "de algo hay que morir": años de vida que quitan los malos hábitos)
+
+## 2026-12-28
+- https://www.instagram.com/reel/Dhc8PoRTOfX/ (farmaceuticofernandez, la chalaza del huevo: no es esperma ni cordón, es comestible)
+- https://www.instagram.com/reel/DhekScYpfbq/ (soyrafacarbajal, alcohol con suavizante en las sábanas no desinfecta ni quita ácaros)
