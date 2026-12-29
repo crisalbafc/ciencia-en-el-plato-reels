@@ -276,3 +276,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 55
 | café en ayunas (28/12 20:05, 1 h) | 114 | 22 % | 53 % | 0 | 0 |
 | cerveza sobre vino (27/12) | 1.149 | 37 % | 41 % | 1 | 1 |
 | hidratos noche (27/12) | 188 | 30 % | 41 % | 0 | 0 |
+
+## 29/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 57
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| uvas peques (29/12 14:05) | 130 | 28 % | 52 % | 0 | 0 |
+| metabolismo 40 (29/12 20:05, 1 h) | 91 | 24 % | 37 % | 0 | 0 |
+| café en ayunas (28/12) | 120 | 22 % | 53 % | 0 | 0 |
+| comer despacio (28/12) | 1.322 | 47 % | 29 % | 1 | 2 |
