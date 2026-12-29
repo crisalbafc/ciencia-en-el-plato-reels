@@ -111,3 +111,7 @@
 ## 2026-12-28
 - https://www.instagram.com/reel/Dhc8PoRTOfX/ (farmaceuticofernandez, la chalaza del huevo: no es esperma ni cordón, es comestible)
 - https://www.instagram.com/reel/DhekScYpfbq/ (soyrafacarbajal, alcohol con suavizante en las sábanas no desinfecta ni quita ácaros)
+
+## 2026-12-29
+- https://www.instagram.com/reel/DhhJJSfpECq/ (soyrafacarbajal, 60 masas madre en la nevera: sobrefermentación y gluten roto)
+- https://www.instagram.com/reel/Dhfj3dBOtLo/ (farmaceuticofernandez, inocentada: "el agua fría engorda")
