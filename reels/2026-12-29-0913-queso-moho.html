@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+.bld{font-family:Inter;font-weight:700}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F4A47"/><stop offset="1" stop-color="#4C6660"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="chTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE7A0"/><stop offset="1" stop-color="#F5C95A"/></linearGradient>
+  <linearGradient id="chFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9D46E"/><stop offset="1" stop-color="#E3AE3C"/></linearGradient>
+  <linearGradient id="chRind" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C98A2E"/><stop offset="1" stop-color="#9C6318"/></linearGradient>
+  <linearGradient id="chCut" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE08E"/><stop offset="1" stop-color="#EDBE52"/></linearGradient>
+  <linearGradient id="whiteC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E9E4DA"/></linearGradient>
+  <linearGradient id="boardG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9A86C"/><stop offset="1" stop-color="#A9743F"/></linearGradient>
+  <linearGradient id="bladeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F7FA"/><stop offset="1" stop-color="#A9B4BF"/></linearGradient>
+  <linearGradient id="panelL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D3A33"/><stop offset="1" stop-color="#14261F"/></linearGradient>
+  <linearGradient id="panelR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2026"/><stop offset="1" stop-color="#25151A"/></linearGradient>
+  <linearGradient id="goldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset=".5" stop-color="#FFC23D"/><stop offset="1" stop-color="#D99A1C"/></linearGradient>
+  <linearGradient id="binG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5E6B78"/><stop offset=".5" stop-color="#8794A1"/><stop offset="1" stop-color="#4A5560"/></linearGradient>
+  <radialGradient id="moldG" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#E6FFF6"/><stop offset=".35" stop-color="#7FD6B9"/><stop offset=".8" stop-color="#3E8F86"/><stop offset="1" stop-color="#2F6F74"/></radialGradient>
+  <radialGradient id="glowY" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE08A" stop-opacity=".85"/><stop offset="1" stop-color="#FFE08A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5FD0A0" stop-opacity=".8"/><stop offset="1" stop-color="#5FD0A0" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowR" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF6B5E" stop-opacity=".75"/><stop offset="1" stop-color="#FF6B5E" stop-opacity="0"/></radialGradient>
+  <radialGradient id="lampG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD27A" stop-opacity=".5"/><stop offset="1" stop-color="#FFD27A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="fuzz" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <clipPath id="slabClip"><rect x="140" y="760" width="800" height="560" rx="18"/></clipPath>
+</defs>
+
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <circle cx="420" cy="760" r="440" fill="url(#lampG)"/>
+  <g stroke="#FFFFFF" stroke-opacity=".05" stroke-width="3"><path d="M0 700 H1080 M0 820 H1080 M0 940 H1080 M0 1060 H1080 M180 580 V1180 M360 580 V1180 M540 580 V1180 M720 580 V1180 M900 580 V1180"/></g>
+  <!-- nevera abierta al fondo a la derecha -->
+  <g transform="translate(930 760)">
+    <rect x="-110" y="-200" width="220" height="420" rx="18" fill="#DDE5EC" stroke="#8C99A6" stroke-width="5"/>
+    <rect x="-96" y="-186" width="192" height="392" rx="10" fill="#F4FAFF"/>
+    <circle cx="0" cy="-60" r="160" fill="#BFE6FF" opacity=".35" filter="url(#soft)"/>
+    <line x1="-96" y1="-60" x2="96" y2="-60" stroke="#B9C7D3" stroke-width="5"/><line x1="-96" y1="60" x2="96" y2="60" stroke="#B9C7D3" stroke-width="5"/>
+    <rect x="-70" y="-110" width="60" height="50" rx="6" fill="#FF8FB1"/><rect x="10" y="-100" width="70" height="40" rx="8" fill="#9FD4FF"/>
+    <rect x="-60" y="10" width="110" height="50" rx="10" fill="#FFFFFF" stroke="#C9D2DB" stroke-width="3"/>
+  </g>
+  <!-- personaje -->
+  <g id="person" transform="translate(260 960)">
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-60 140 Q0 175 60 140" stroke="#2A4E9F" stroke-width="6" fill="none"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="-76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <g id="eyes"><circle cx="-4" cy="18" r="11" fill="#22160F"/><circle cx="46" cy="18" r="11" fill="#22160F"/><circle cx="0" cy="14" r="3.5" fill="#FFFFFF"/><circle cx="50" cy="14" r="3.5" fill="#FFFFFF"/></g>
+      <path d="M-20 -6 q12 -8 26 -2 M32 -4 q14 -6 26 2" stroke="#22160F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-30" cy="46" rx="20" ry="13" fill="#F0605A" opacity=".35"/><ellipse cx="62" cy="46" rx="20" ry="13" fill="#F0605A" opacity=".35"/>
+      <path id="mouth" d="M4 52 q18 16 36 0" stroke="#3A120B" stroke-width="6" fill="#7A2318" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- bocadillo -->
+  <g id="bubble" transform="translate(330 690)">
+    <rect x="-270" y="-56" width="540" height="112" rx="30" fill="#FFFFFF" stroke="#1B232B" stroke-width="5" filter="url(#drop)"/>
+    <path d="M-60 54 L-50 98 L-14 54Z" fill="#FFFFFF" stroke="#1B232B" stroke-width="5" stroke-linejoin="round"/><rect x="-64" y="46" width="54" height="12" fill="#FFFFFF"/>
+    <text y="16" text-anchor="middle" class="blk" font-size="42" fill="#1B232B">«LO RASPO Y <tspan fill="#1F7A6E">LISTO</tspan>»</text>
+  </g>
+  <!-- encimera -->
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <rect x="470" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/><rect x="596" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/>
+  <!-- tabla + cuña de queso con moho -->
+  <g id="board0" transform="translate(640 1168)">
+    <ellipse cx="0" cy="4" rx="270" ry="18" fill="#000" opacity=".3" filter="url(#soft)"/>
+    <rect x="-260" y="-26" width="520" height="30" rx="12" fill="url(#boardG)" stroke="#6E4520" stroke-width="4"/>
+    <g id="wedge0" transform="translate(-10 -26) scale(1.35)"></g>
+    <g id="flakes0"></g>
+  </g>
+  <!-- cuchillo -->
+  <g id="knife0">
+    <path d="M0 -14 L190 -8 Q214 0 190 8 L0 10Z" fill="url(#bladeG)" stroke="#5E6B78" stroke-width="3"/>
+    <rect x="-120" y="-16" width="124" height="30" rx="12" fill="#3B2A22" stroke="#22160F" stroke-width="3"/>
+    <circle cx="-90" cy="-1" r="4" fill="#C9D2DB"/><circle cx="-40" cy="-1" r="4" fill="#C9D2DB"/>
+  </g>
+  <path id="armR" d="" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+  <circle id="handR" r="27" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+  <path id="armL" d="" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+  <circle id="handL" r="27" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+</g>
+
+<rect width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- fondo oscuro común -->
+<g id="gDark"><rect width="1080" height="1920" fill="#13211D"/>
+  <g id="bgDots"></g>
+  <g id="badge" transform="translate(540 250)">
+    <rect x="-380" y="-50" width="760" height="100" rx="50" fill="#1B232B" stroke="#FFC23D" stroke-width="5"/>
+    <text id="badgeT" x="0" y="20" text-anchor="middle" class="blk" font-size="54" fill="#FFC23D" letter-spacing="1">POR DENTRO</text>
+  </g>
+</g>
+
+<!-- escena 1: corte del queso, raíces del moho -->
+<g id="g1">
+  <circle cx="540" cy="900" r="420" fill="url(#glowG)" opacity=".12"/>
+  <g id="slab">
+    <rect x="130" y="750" width="820" height="580" rx="24" fill="#000" opacity=".35" filter="url(#soft)"/>
+    <g clip-path="url(#slabClip)">
+      <rect x="140" y="760" width="800" height="560" fill="url(#chCut)"/>
+      <rect x="140" y="760" width="800" height="34" fill="url(#chRind)"/>
+      <g id="holes1"></g>
+      <g id="roots1"></g>
+    </g>
+    <rect x="140" y="760" width="800" height="560" rx="18" fill="none" stroke="#8E5A1E" stroke-width="6"/>
+    <g id="colony1"></g>
+  </g>
+  <!-- línea de superficie -->
+  <line id="surf1" x1="100" y1="777" x2="980" y2="777" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="16 12" opacity="0"/>
+  <g id="lupa1">
+    <circle r="110" fill="#BFE6FF" opacity=".18"/>
+    <circle r="110" fill="none" stroke="#E9EEF3" stroke-width="16"/>
+    <circle r="110" fill="none" stroke="#5E6B78" stroke-width="4"/>
+    <path d="M78 78 L170 170" stroke="#3B2A22" stroke-width="34" stroke-linecap="round"/>
+    <path d="M-60 -50 q30 -30 70 -30" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/>
+  </g>
+</g>
+
+<!-- escenas 2 y 3: A vs B pantalla partida -->
+<g id="gVS">
+  <g id="colL">
+    <rect x="40" y="370" width="490" height="1150" rx="36" fill="url(#panelL)" stroke="#5FD0A0" stroke-width="6"/>
+    <rect x="40" y="370" width="490" height="130" rx="36" fill="#1F7A6E"/><rect x="40" y="460" width="490" height="40" fill="#1F7A6E"/>
+    <text x="285" y="432" text-anchor="middle" class="mono" font-size="28" fill="#BDF0DB" letter-spacing="4">A</text>
+    <text x="285" y="482" text-anchor="middle" class="blk" font-size="56" fill="#FFFFFF">CURADO</text>
+    <text x="285" y="560" text-anchor="middle" class="mono" font-size="26" fill="#9ED9C3" letter-spacing="2">DURO · SEMICURADO</text>
+    <g id="wedgeL" transform="translate(270 1000)"></g>
+    <g id="cutL"></g>
+    <g id="chunkL"></g>
+    <g id="rulerL"></g>
+    <g id="knifeL">
+      <path d="M0 -12 L150 -7 Q170 0 150 7 L0 9Z" fill="url(#bladeG)" stroke="#5E6B78" stroke-width="3"/>
+      <rect x="-96" y="-14" width="100" height="26" rx="11" fill="#3B2A22" stroke="#22160F" stroke-width="3"/>
+    </g>
+  </g>
+  <g id="colR">
+    <rect x="550" y="370" width="490" height="1150" rx="36" fill="url(#panelR)" stroke="#E2483D" stroke-width="6"/>
+    <rect x="550" y="370" width="490" height="130" rx="36" fill="#B23A31"/><rect x="550" y="460" width="490" height="40" fill="#B23A31"/>
+    <text x="795" y="432" text-anchor="middle" class="mono" font-size="28" fill="#FFD3CE" letter-spacing="4">B</text>
+    <text x="795" y="482" text-anchor="middle" class="blk" font-size="56" fill="#FFFFFF">BLANDO</text>
+    <text x="795" y="560" text-anchor="middle" class="mono" font-size="26" fill="#F2A9A2" letter-spacing="2">FRESCO · UNTAR · RALLADO</text>
+    <g id="itemsR"></g>
+    <g id="veinsR"></g>
+    <g id="binR" transform="translate(795 1370)"></g>
+    <g id="qR"><circle cx="795" cy="960" r="120" fill="#000" opacity=".25"/><text x="795" y="1000" text-anchor="middle" class="blk" font-size="140" fill="#F2A9A2">?</text></g>
+  </g>
+  <g id="dimR"><rect x="550" y="370" width="490" height="1150" rx="36" fill="#0B1310" opacity=".55"/></g>
+  <g id="dimL"><rect x="40" y="370" width="490" height="1150" rx="36" fill="#0B1310" opacity=".45"/></g>
+  <g id="vsMid" transform="translate(540 940)"><circle r="54" fill="#FFC23D" stroke="#1B232B" stroke-width="6"/><text y="17" text-anchor="middle" class="blk" font-size="46" fill="#1B232B">VS</text></g>
+  <g id="crownL" transform="translate(285 640)"><path d="M-60 0 L-70 -60 L-30 -30 L0 -76 L30 -30 L70 -60 L60 0Z" fill="url(#goldG)" stroke="#A16207" stroke-width="5" stroke-linejoin="round"/><circle cx="0" cy="-80" r="9" fill="#FFC23D"/></g>
+  <g id="stampL" transform="translate(285 1350) rotate(-8)"><rect x="-190" y="-58" width="380" height="116" rx="18" fill="none" stroke="#5FD0A0" stroke-width="10"/><text y="22" text-anchor="middle" class="blk" font-size="62" fill="#5FD0A0">SE SALVA</text></g>
+  <g id="stampR" transform="translate(795 1000) rotate(-12)"><rect x="-215" y="-70" width="430" height="140" rx="20" fill="#E2483D" fill-opacity=".12" stroke="#E2483D" stroke-width="12"/><text y="-2" text-anchor="middle" class="blk" font-size="56" fill="#FF6B5E">TODO A LA</text><text y="52" text-anchor="middle" class="blk" font-size="56" fill="#FF6B5E">BASURA</text></g>
+</g>
+
+<!-- escena 4: no lo huelas -->
+<g id="g4">
+  <circle id="glow4" cx="540" cy="880" r="420" fill="url(#glowR)" opacity=".16"/>
+  <g id="face4" transform="translate(250 900)">
+    <circle cx="0" cy="0" r="250" fill="url(#skin)" stroke="#7A4A33" stroke-width="7"/>
+    <path d="M-250 -20 Q-262 -250 0 -250 Q190 -258 236 -90 Q150 -170 40 -160 Q-80 -190 -160 -110 Q-220 -60 -250 -20Z" fill="#3B2A22" stroke="#22160F" stroke-width="5"/>
+    <path d="M60 -40 q30 -14 60 0" stroke="#22160F" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M180 -50 q24 -10 46 4" stroke="#22160F" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path id="nose4" d="M218 -10 Q300 60 290 96 Q282 122 236 112" fill="url(#skin)" stroke="#7A4A33" stroke-width="7" stroke-linejoin="round"/>
+    <ellipse cx="258" cy="104" rx="10" ry="6" fill="#7A4A33"/>
+    <path id="mouth4" d="M150 170 q30 -14 60 4" stroke="#3A120B" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <ellipse cx="120" cy="110" rx="36" ry="22" fill="#F0605A" opacity=".3"/>
+  </g>
+  <g id="cheese4" transform="translate(800 1240)"></g>
+  <g id="spores4"></g>
+  <g id="no4" transform="translate(560 1010)">
+    <circle r="150" fill="none" stroke="#E2483D" stroke-width="26"/>
+    <path d="M-106 -106 L106 106" stroke="#E2483D" stroke-width="26" stroke-linecap="round"/>
+  </g>
+</g>
+
+<!-- escena 5: CHULETA -->
+<g id="g5">
+  <rect width="1080" height="1920" fill="#0E1A17"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="880" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#1F7A6E"/><rect x="60" y="400" width="960" height="50" fill="#1F7A6E"/>
+    <g id="chIcon" transform="translate(150 410) scale(.36)"></g>
+    <text x="600" y="376" text-anchor="middle" class="blk" font-size="62" fill="#FFFFFF">QUESO CON MOHO</text>
+    <text class="mono" x="600" y="428" text-anchor="middle" font-size="26" fill="#BDF0DB" letter-spacing="2">¿CORTAR O TIRAR?</text>
+    <g id="rules"></g>
+    <text class="mono" x="540" y="1118" text-anchor="middle" font-size="21" fill="#6B7682">Azul o brie: su moho es de fábrica. Si sale otro, estas reglas.</text>
+    <text class="mono" x="540" y="1148" text-anchor="middle" font-size="21" fill="#6B7682">*USDA-FSIS, «Molds on Food: Are They Dangerous?»</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1215" width="960" height="150" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1290)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text x="590" y="1280" text-anchor="middle" class="blk" font-size="56" fill="#FFFFFF">MÁNDASELO A PAPÁ</text>
+    <text x="590" y="1340" text-anchor="middle" class="blk" font-size="40" fill="#FFC23D">«EL QUE RASPA EL MOHO»</text>
+  </g>
+  <g id="ctaC">
+    <rect x="190" y="1410" width="700" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1485" text-anchor="middle" class="blk" font-size="58" fill="#1B232B">COMENTA NEVERA</text>
+    <text class="mono" x="540" y="1572" text-anchor="middle" font-size="28" fill="#FFFFFF" letter-spacing="3">GUÍA GRATIS: SOBRAS SIN RIESGOS</text>
+    <text class="mono" x="540" y="1640" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">SÍGUEME · CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<g id="tags"></g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(880 101)"><rect x="-142" y="-26" width="284" height="52" rx="26" fill="#F6EBDD" stroke="#B97A46" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#8E5A2E" letter-spacing="3">QUESO</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0"></text>
+<!-- GANCHO / PORTADA -->
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 61; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function popEl(e, t, t0, x, y, d = .4) { const p = eb((t - t0) / d); e.setAttribute("opacity", clamp((t - t0) / .15)); e.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p)})`); }
+function txt(parent, attrs, s) { const e = mk("text", attrs, parent); e.textContent = s; return e; }
+
+// ---- etiquetas ----
+const TAGS = {};
+function tag(id, text, color, icon, dark) {
+  const g = mk("g", { opacity: 0 }, $("tags"));
+  const w = text.length * 20 + (icon ? 110 : 70);
+  mk("rect", { x: -w / 2, y: -38, width: w, height: 76, rx: 38, fill: dark ? "#1B2550" : "#FFFFFF", stroke: color, "stroke-width": 5, filter: "url(#drop)" }, g);
+  const tx = icon ? 22 : 0;
+  if (icon) { const ig = mk("g", { transform: `translate(${-w / 2 + 44} 0)` }, g);
+    if (icon === "ok") { mk("circle", { r: 20, fill: color }, ig); mk("path", { d: "M-9 0 l6 7 l12 -14", stroke: "#FFFFFF", "stroke-width": 5, fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round" }, ig); }
+    if (icon === "warn") { mk("path", { d: "M0 -20 L20 16 H-20Z", fill: color }, ig); mk("rect", { x: -2.5, y: -8, width: 5, height: 13, fill: "#FFFFFF" }, ig); mk("circle", { cy: 10, r: 3, fill: "#FFFFFF" }, ig); }
+    if (icon === "q") { mk("circle", { r: 20, fill: color }, ig); txt(ig, { y: 9, "text-anchor": "middle", class: "blk", "font-size": 28, fill: "#FFFFFF" }, "?"); }
+    if (icon === "x") { mk("circle", { r: 20, fill: color }, ig); mk("path", { d: "M-8 -8 L8 8 M8 -8 L-8 8", stroke: "#FFFFFF", "stroke-width": 5, "stroke-linecap": "round" }, ig); }
+  }
+  txt(g, { class: "mono", x: tx, y: 11, "text-anchor": "middle", "font-size": 32, fill: dark ? "#FFFFFF" : color, "letter-spacing": 1 }, text);
+  TAGS[id] = g; return g;
+}
+tag("tMoho", "MOHO", "#2F8F7E", "warn");
+tag("tSeg", "¿SEGURO?", "#E2483D", "q");
+tag("tVes", "LO QUE VES", "#FFC23D", null, true);
+tag("tNoVes", "LO QUE NO VES", "#5FD0A0", "warn", true);
+tag("tCuch", "CUCHILLO FUERA DEL MOHO", "#5FD0A0", "ok", true);
+tag("tHum", "MÁS HUMEDAD: SE EXTIENDE", "#FF6B5E", "warn", true);
+tag("tResp", "PROBLEMAS RESPIRATORIOS", "#FF6B5E", "warn", true);
+
+// ---- moho peludo ----
+function mold(parent, cx, cy, r, n = 9) {
+  const g = mk("g", { transform: `translate(${cx} ${cy})` }, parent);
+  const inner = mk("g", { filter: "url(#fuzz)" }, g);
+  for (let i = 0; i < n; i++) { const a = rnd() * 6.28, d = rnd() * r * .55; mk("circle", { cx: Math.cos(a) * d, cy: Math.sin(a) * d * .7, r: r * (.35 + rnd() * .35), fill: "url(#moldG)" }, inner); }
+  for (let i = 0; i < 6; i++) mk("circle", { cx: (rnd() - .5) * r, cy: (rnd() - .5) * r * .6, r: 2 + rnd() * 3, fill: "#E6FFF6", opacity: .9 }, g);
+  return g;
+}
+// ---- cuña de queso (vista 3/4) ----
+function wedge(parent, s = 1, molds = true) {
+  const g = mk("g", { transform: `scale(${s})` }, parent);
+  mk("path", { d: "M-190 0 L110 0 L180 -40 L180 -200 L110 -160Z", fill: "url(#chRind)", stroke: "#7A4A12", "stroke-width": 5, "stroke-linejoin": "round" }, g);
+  mk("path", { d: "M-190 0 L110 -160 L180 -200 L-120 -40Z", fill: "url(#chTop)", stroke: "#B9832A", "stroke-width": 5, "stroke-linejoin": "round" }, g);
+  mk("path", { d: "M-190 0 L110 0 L110 -160Z", fill: "url(#chFront)", stroke: "#B9832A", "stroke-width": 5, "stroke-linejoin": "round" }, g);
+  [[40, -30, 16], [80, -80, 12], [-30, -14, 10], [70, -128, 9], [0, -50, 7]].forEach(h => mk("ellipse", { cx: h[0], cy: h[1], rx: h[2], ry: h[2] * .8, fill: "#D9A23A", stroke: "#B9832A", "stroke-width": 2 }, g));
+  let m = [];
+  if (molds) { m.push(mold(g, 60, -128, 34)); m.push(mold(g, -40, -58, 22, 6)); m.push(mold(g, 150, -150, 18, 5)); }
+  return { g, m };
+}
+const W0 = wedge($("wedge0"), 1);
+const WL = wedge($("wedgeL"), 1.05, false);
+const moldL = mold(WL.g, 70, -120, 34);
+// cuchillos
+const BG = []; for (let i = 0; i < 26; i++) BG.push({ x: rnd() * 1080, y: rnd() * 1920, v: 10 + rnd() * 30, el: mk("circle", { r: 2 + rnd() * 4, fill: "#5FD0A0", opacity: .14 }, $("bgDots")) });
+// esporas que salen al raspar
+const FL0 = []; for (let i = 0; i < 16; i++) FL0.push({ k: rnd(), dx: (rnd() - .3) * 260, el: mk("circle", { r: 4 + rnd() * 6, fill: rnd() > .5 ? "#7FD6B9" : "#3E8F86", opacity: 0 }, $("flakes0")) });
+
+// ---- escena 1: bloque cortado con raíces ----
+for (let i = 0; i < 16; i++) mk("ellipse", { cx: 180 + rnd() * 720, cy: 880 + rnd() * 400, rx: 10 + rnd() * 26, ry: 8 + rnd() * 20, fill: "#E3AE3C", opacity: .65 }, $("holes1"));
+const ROOTS = [];
+function root(x, y, ang, len, depth, t0) {
+  const x2 = x + Math.cos(ang) * len, y2 = y + Math.sin(ang) * len;
+  const mx = (x + x2) / 2 + (rnd() - .5) * 40, my = (y + y2) / 2;
+  const p = mk("path", { d: `M${x.toFixed(0)} ${y.toFixed(0)} Q${mx.toFixed(0)} ${my.toFixed(0)} ${x2.toFixed(0)} ${y2.toFixed(0)}`, stroke: depth < 2 ? "#2F6F74" : "#3E8F86", "stroke-width": Math.max(2, 9 - depth * 2.2), fill: "none", "stroke-linecap": "round" }, $("roots1"));
+  const lenPx = len * 1.08; p.setAttribute("stroke-dasharray", `${lenPx} ${lenPx}`);
+  ROOTS.push({ p, t0, lenPx });
+  if (depth < 3) { const n = depth === 0 ? 3 : 2; for (let i = 0; i < n; i++) root(x2, y2, ang + (rnd() - .5) * 1.1, len * (.55 + rnd() * .25), depth + 1, t0 + .35); }
+}
+[[330, 1.62], [430, 1.45], [540, 1.57], [640, 1.7], [750, 1.5]].forEach((r, i) => root(r[0], 790, r[1], 150 + rnd() * 60, 0, i * .05));
+const COL1 = mold($("colony1"), 540, 768, 120, 16);
+const COL1b = mold($("colony1"), 380, 772, 60, 8);
+const COL1c = mold($("colony1"), 720, 772, 70, 8);
+
+// ---- escena 2: corte de 2,5 cm ----
+// zona de corte alrededor y debajo del moho (coordenadas del panel)
+const CUT = mk("path", { d: "M300 840 Q300 800 340 790 L430 770 Q470 768 470 810 L470 905 Q470 935 440 935 L330 935 Q300 935 300 905Z", fill: "#E2483D", "fill-opacity": .12, stroke: "#FF6B5E", "stroke-width": 7, "stroke-dasharray": "20 12" }, $("cutL"));
+const RUL = $("rulerL");
+mk("rect", { x: 110, y: 1130, width: 360, height: 70, rx: 12, fill: "#FFE7A0", stroke: "#B9832A", "stroke-width": 4 }, RUL);
+for (let i = 0; i <= 10; i++) mk("line", { x1: 130 + i * 32, y1: 1130, x2: 130 + i * 32, y2: i % 5 ? 1150 : 1164, stroke: "#7A4A12", "stroke-width": 3 }, RUL);
+txt(RUL, { x: 290, y: 1188, "text-anchor": "middle", class: "blk", "font-size": 30, fill: "#7A4A12" }, "≥ 2,5 CM");
+const ARR = mk("path", { d: "M130 1100 H450 M130 1086 V1114 M450 1086 V1114", stroke: "#FFFFFF", "stroke-width": 5 }, RUL);
+txt(RUL, { x: 285, y: 1262, "text-anchor": "middle", class: "blk", "font-size": 32, fill: "#FF6B5E" }, "ALREDEDOR Y DEBAJO");
+// trozo que sale (moho + margen)
+const CHUNK = mk("g", {}, $("chunkL"));
+mk("path", { d: "M300 840 Q300 800 340 790 L430 770 Q470 768 470 810 L470 905 Q470 935 440 935 L330 935 Q300 935 300 905Z", fill: "url(#chTop)", stroke: "#B9832A", "stroke-width": 4 }, CHUNK);
+mold(CHUNK, 390, 820, 36);
+
+// ---- escena 3: quesos blandos ----
+const ITEMS = [];
+function item(kind, x, y, label) {
+  const g = mk("g", { opacity: 0 }, $("itemsR")); const inner = mk("g", {}, g);
+  if (kind === "fresco") { mk("ellipse", { cx: 0, cy: 40, rx: 110, ry: 30, fill: "#D8D2C6" }, inner); mk("rect", { x: -110, y: -20, width: 220, height: 60, fill: "url(#whiteC)" }, inner); mk("ellipse", { cx: 0, cy: -20, rx: 110, ry: 30, fill: "#FFFFFF", stroke: "#C9C2B4", "stroke-width": 4 }, inner);
+    [[-50, 0], [30, 14], [60, -20]].forEach(h => mk("circle", { cx: h[0], cy: h[1], r: 4, fill: "#DCD5C8" }, inner)); }
+  if (kind === "untar") { mk("path", { d: "M-100 -30 L100 -30 L84 60 L-84 60Z", fill: "#3A86FF", stroke: "#1F4E99", "stroke-width": 4 }, inner); mk("ellipse", { cx: 0, cy: -30, rx: 100, ry: 26, fill: "#FFFFFF", stroke: "#C9D2DB", "stroke-width": 4 }, inner);
+    mk("path", { d: "M-60 -34 q30 -18 60 -2 q30 -16 50 4", stroke: "#E9E4DA", "stroke-width": 8, fill: "none", "stroke-linecap": "round" }, inner); txt(inner, { y: 30, "text-anchor": "middle", class: "blk", "font-size": 26, fill: "#FFFFFF" }, "CREMA"); }
+  if (kind === "rallado") { for (let i = 0; i < 34; i++) { const a = rnd() * 3.14, r = rnd() * 100; mk("rect", { x: Math.cos(a) * r * 1.05 - 14, y: 50 - Math.sin(a) * r * .7, width: 30, height: 7, rx: 3, fill: rnd() > .4 ? "#FBE08E" : "#EDBE52", transform: `rotate(${(rnd() - .5) * 90} ${Math.cos(a) * r} ${50 - Math.sin(a) * r * .7})` }, inner); } }
+  if (kind === "lonchas") { for (let i = 0; i < 4; i++) mk("rect", { x: -100 + i * 8, y: -40 + i * 22, width: 190, height: 34, rx: 6, fill: i % 2 ? "#F9D46E" : "#FBE08E", stroke: "#C99A3A", "stroke-width": 3, transform: `rotate(${-4 + i * 2})` }, inner); }
+  const mm = mold(g, kind === "rallado" ? 10 : 20, kind === "lonchas" ? 10 : -10, 26, 6);
+  txt(g, { y: 110, "text-anchor": "middle", class: "blk", "font-size": 34, fill: "#FFFFFF" }, label);
+  ITEMS.push({ g, x, y, mm }); return g;
+}
+item("fresco", 795, 700, "FRESCO");
+item("untar", 795, 890, "DE UNTAR");
+item("rallado", 795, 1060, "RALLADO");
+item("lonchas", 795, 1230, "EN LONCHAS");
+// raíces que se extienden por todo
+const VEINS = []; for (let i = 0; i < 26; i++) { const x = 600 + rnd() * 390, y = 620 + rnd() * 720; const p = mk("path", { d: `M${x.toFixed(0)} ${y.toFixed(0)} q${((rnd() - .5) * 120).toFixed(0)} ${(30 + rnd() * 60).toFixed(0)} ${((rnd() - .5) * 160).toFixed(0)} ${(60 + rnd() * 90).toFixed(0)}`, stroke: "#5FD0A0", "stroke-width": 4 + rnd() * 3, fill: "none", "stroke-linecap": "round", opacity: .8, "stroke-dasharray": "260 260", "stroke-dashoffset": 260 }, $("veinsR")); VEINS.push({ p, k: rnd() }); }
+// cubo de basura
+(function () { const b = $("binR");
+  mk("path", { d: "M-90 -60 L90 -60 L76 110 L-76 110Z", fill: "url(#binG)", stroke: "#2D3A46", "stroke-width": 5 }, b);
+  [-40, 0, 40].forEach(x => mk("line", { x1: x, y1: -40, x2: x * .9, y2: 92, stroke: "#2D3A46", "stroke-width": 5, opacity: .5 }, b));
+  const lid = mk("g", { id: "lidR" }, b); mk("rect", { x: -104, y: -84, width: 208, height: 26, rx: 10, fill: "#8794A1", stroke: "#2D3A46", "stroke-width": 5 }, lid); mk("rect", { x: -26, y: -102, width: 52, height: 20, rx: 8, fill: "#5E6B78", stroke: "#2D3A46", "stroke-width": 4 }, lid);
+})();
+
+// ---- escena 4 ----
+const CH4 = wedge($("cheese4"), 1.15);
+const SP4 = []; for (let i = 0; i < 30; i++) SP4.push({ k: rnd(), ph: rnd() * 6.28, el: mk("circle", { r: 4 + rnd() * 7, fill: rnd() > .5 ? "#9FE6CC" : "#4FA899", opacity: 0 }, $("spores4")) });
+
+// ---- chuleta ----
+const RULES = [
+  ["cut", "CURADO: CORTA 2,5 CM", "Alrededor y por debajo del moho*", "#1F7A6E"],
+  ["knife", "CUCHILLO FUERA DEL MOHO", "Y envuélvelo en film nuevo*", "#3A86FF"],
+  ["bin", "BLANDO O RALLADO: TÍRALO", "Fresco, de untar, rallado o en lonchas*", "#E2483D"],
+  ["nose", "NO LO HUELAS", "Puede darte problemas respiratorios*", "#D97706"]];
+const RG = RULES.map((r, i) => {
+  const g = mk("g", { transform: `translate(0 ${545 + i * 148})`, opacity: 0 }, $("rules"));
+  if (i) mk("line", { x1: 100, y1: -74, x2: 980, y2: -74, stroke: "#E6DED0", "stroke-width": 3 }, g);
+  const ic = mk("g", { transform: "translate(160 0)" }, g);
+  mk("circle", { r: 52, fill: r[3] }, ic);
+  if (r[0] === "cut") { mk("path", { d: "M-28 18 L18 18 L30 -16 Z", fill: "#FFE7A0" }, ic); mk("rect", { x: -16, y: -30, width: 26, height: 26, rx: 6, fill: "none", stroke: "#FFFFFF", "stroke-width": 5, "stroke-dasharray": "7 5" }, ic); }
+  if (r[0] === "knife") { mk("path", { d: "M-30 6 L22 -14 Q34 -16 28 -6 L-24 14Z", fill: "#FFFFFF" }, ic); mk("rect", { x: -36, y: 4, width: 22, height: 14, rx: 4, fill: "#3B2A22", transform: "rotate(-20 -25 11)" }, ic); }
+  if (r[0] === "bin") { mk("path", { d: "M-20 -12 L20 -12 L16 26 L-16 26Z", fill: "#FFFFFF" }, ic); mk("rect", { x: -26, y: -22, width: 52, height: 8, rx: 3, fill: "#FFFFFF" }, ic); mk("rect", { x: -8, y: -30, width: 16, height: 8, rx: 3, fill: "#FFFFFF" }, ic); }
+  if (r[0] === "nose") { mk("path", { d: "M-6 -26 Q18 6 14 16 Q10 24 -6 20", fill: "none", stroke: "#FFFFFF", "stroke-width": 6, "stroke-linecap": "round", "stroke-linejoin": "round" }, ic); mk("path", { d: "M-30 -30 L30 30", stroke: "#FFFFFF", "stroke-width": 6, "stroke-linecap": "round" }, ic); }
+  txt(g, { x: 245, y: -8, class: "blk", "font-size": 46, fill: "#1B232B" }, r[1]);
+  txt(g, { x: 245, y: 40, class: "bld", "font-size": 32, fill: "#4A5560" }, r[2]);
+  return g; });
+const CHI = wedge($("chIcon"), 1);
+function fitText() { document.querySelectorAll("#rules text, #sendStrip text").forEach(e => { if (e.closest("#rules") && e.parentNode.getAttribute("transform") === "translate(160 0)") return; const lim = e.closest("#rules") ? 730 : 820; const w = e.getBBox().width; if (w > lim) { e.setAttribute("textLength", lim); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } }); }
+let fitted = false;
+
+// ---- subtítulos karaoke ----
+const KEEP = new Set(["NEVERA"]);
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;»]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const tx = mk("text", { x: 0, y: 0, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, tx); const bare = w[0].replace(/[¿?.,:;!¡«»]/g, ""); ts.textContent = (j ? " " : "") + (KEEP.has(bare) ? w[0] : w[0].toLowerCase()); });
+  const bb = tx.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), tx);
+  cap.setAttribute("transform", `translate(540 ${1660 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// GANCHO (portada)
+const HOOK = window.__HOOK || ["RASPAR EL MOHO", "DEL QUESO NO *BASTA*"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, s) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (s || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+window.render = function (t) {
+  if (!fitted) { fitText(); fitted = true; }
+  hook(t);
+  // la escena 0 (cocina) dura hasta que sale la portada
+  let s = sceneAt(t);
+  const lt = t - L[s].start;
+  show("world", s === 0);
+  show("gDark", s >= 1 && s <= 4);
+  show("g1", s === 1); show("gVS", s === 2 || s === 3); show("g4", s === 4); show("g5", s === 5);
+  Object.values(TAGS).forEach(g => g.setAttribute("opacity", 0));
+  show("cap", s !== 5);
+  const SRC = ["", "Fuente: USDA-FSIS, «Molds on Food: Are They Dangerous?»", "Fuente: USDA-FSIS · quesos duros", "Fuente: USDA-FSIS · quesos blandos, rallados y en lonchas", "Fuente: USDA-FSIS", ""];
+  $("srcTxt").textContent = SRC[s]; $("srcTxt").setAttribute("opacity", SRC[s] ? 1 : 0);
+  let zoom = 1;
+
+  if (s >= 1 && s <= 4) {
+    BG.forEach(b => { b.el.setAttribute("cx", b.x.toFixed(0)); b.el.setAttribute("cy", ((b.y - t * b.v) % 1920 + 1920) % 1920); });
+    const bt = ["", "POR DENTRO", "A · QUESO CURADO", "B · QUESO BLANDO", "Y UN ÚLTIMO ERROR"][s];
+    $("badgeT").textContent = bt; $("badgeT").removeAttribute("textLength"); if ($("badgeT").getBBox().width > 700) { $("badgeT").setAttribute("textLength", 700); $("badgeT").setAttribute("lengthAdjust", "spacingAndGlyphs"); }
+    const pb = eb(lt / .4);
+    $("badge").setAttribute("transform", `translate(540 ${250 - (1 - pb) * 120}) scale(${(1 + .03 * Math.sin(t * 5)).toFixed(3)})`);
+  }
+
+  if (s === 0) {
+    zoom = 1 + .05 * clamp(t / 2.1);
+    // raspado: el cuchillo va y viene sobre la mancha
+    const sw = Math.sin(t * 11);
+    const kx = 760 + sw * 46, ky = 1168 - 26 - 178 + Math.abs(Math.cos(t * 11)) * 6;
+    $("knife0").setAttribute("transform", `translate(${(kx - 150).toFixed(0)} ${ky.toFixed(0)}) rotate(${(-14 + sw * 4).toFixed(1)})`);
+    const hx = kx - 150 - 80, hy = ky - 6;
+    $("handR").setAttribute("transform", `translate(${hx.toFixed(0)} ${hy.toFixed(0)})`);
+    $("armR").setAttribute("d", `M340 1110 Q380 1060 ${hx.toFixed(0)} ${hy.toFixed(0)}`);
+    // la otra mano sujeta la cuña
+    $("handL").setAttribute("transform", `translate(${(470 + Math.sin(t * 3) * 3).toFixed(0)} 1120)`);
+    $("armL").setAttribute("d", `M170 1110 Q300 1170 ${(470 + Math.sin(t * 3) * 3).toFixed(0)} 1120`);
+    // motas de moho que saltan
+    FL0.forEach((f, i) => { const ph = ((t * 1.6 + f.k) % 1); f.el.setAttribute("cx", (75 + f.dx * ph).toFixed(0)); f.el.setAttribute("cy", (-200 - 120 * ph + 260 * ph * ph).toFixed(0)); f.el.setAttribute("opacity", (ph < .9 ? .9 * (1 - ph) : 0).toFixed(2)); });
+    W0.m.forEach((m, i) => m.setAttribute("transform", m.getAttribute("transform").replace(/ scale\([^)]*\)/, "") + ` scale(${(1 + .06 * Math.sin(t * 6 + i)).toFixed(3)})`));
+    $("head").setAttribute("transform", `rotate(${(Math.sin(t * 2.2) * 3 + 6).toFixed(1)} 0 60)`);
+    $("bubble").setAttribute("transform", `translate(330 ${(690 + Math.sin(t * 3) * 6).toFixed(0)}) scale(${(1 + .03 * Math.sin(t * 5)).toFixed(3)})`);
+    TAGS.tMoho.setAttribute("opacity", 1); TAGS.tMoho.setAttribute("transform", `translate(760 ${(800 + Math.sin(t * 3) * 6).toFixed(0)}) scale(${(1 + .04 * Math.sin(t * 6)).toFixed(3)})`);
+    TAGS.tSeg.setAttribute("opacity", 1); TAGS.tSeg.setAttribute("transform", `translate(780 ${(1400 + Math.sin(t * 3 + 1) * 6).toFixed(0)})`);
+  }
+  if (s === 1) {
+    const ps = eo(lt / .45);
+    $("slab").setAttribute("transform", `translate(0 ${((1 - ps) * 300).toFixed(0)}) translate(540 1040) scale(${(.9 + .1 * ps + .01 * Math.sin(t * 3)).toFixed(3)}) translate(-540 -1040)`);
+    $("slab").setAttribute("opacity", clamp(lt / .2));
+    [COL1, COL1b, COL1c].forEach((c, i) => { const base = c.getAttribute("transform").replace(/ scale\([^)]*\)/, ""); c.setAttribute("transform", base + ` scale(${(1 + .05 * Math.sin(t * 5 + i)).toFixed(3)})`); });
+    const tr = W(1, 2);
+    ROOTS.forEach(r => { const k = eo((t - tr - r.t0) / .55); r.p.setAttribute("stroke-dashoffset", (r.lenPx * (1 - k)).toFixed(0)); });
+    $("surf1").setAttribute("opacity", clamp((t - W(1, 0)) / .2) * .8);
+    popEl(TAGS.tVes, t, W(1, 0) + .1, 300, 690);
+    popEl(TAGS.tNoVes, t, W(1, 6), 540, 1420);
+    // lupa que recorre las raíces
+    const lk = clamp((t - W(1, 3)) / 1.8);
+    $("lupa1").setAttribute("opacity", clamp((t - W(1, 3)) / .2));
+    $("lupa1").setAttribute("transform", `translate(${lerp(360, 720, eio(lk)).toFixed(0)} ${(1060 + Math.sin(t * 4) * 30).toFixed(0)})`);
+  }
+  if (s === 2 || s === 3) {
+    const pin = eo((t - L[2].start) / .45);
+    $("colL").setAttribute("transform", `translate(${((1 - pin) * -560).toFixed(0)} 0)`);
+    $("colR").setAttribute("transform", `translate(${((1 - pin) * 560).toFixed(0)} 0)`);
+    $("vsMid").setAttribute("transform", `translate(540 940) scale(${(Math.max(.01, eb((t - L[2].start - .3) / .4)) * (1 + .06 * Math.sin(t * 8))).toFixed(3)})`);
+    show("dimR", s === 2); show("dimL", s === 3 && t < W(3, 11)); show("qR", s === 2);
+    // queso curado
+    $("wedgeL").setAttribute("transform", `translate(270 1000) scale(${(1 + .015 * Math.sin(t * 4)).toFixed(3)})`);
+    const tCut = W(2, 5), tDos = W(2, 6), tKn = W(2, 14);
+    const pc = eo((t - tCut) / .5);
+    $("cutL").setAttribute("opacity", s === 2 ? pc : 0);
+    $("cutL").setAttribute("transform", `translate(385 860) scale(${(Math.max(.01, eb((t - tCut) / .4)) * (1 + .02 * Math.sin(t * 9))).toFixed(3)}) translate(-385 -860)`);
+    $("rulerL").setAttribute("opacity", s === 2 ? clamp((t - tDos) / .2) : 0);
+    $("rulerL").setAttribute("transform", `translate(0 ${((1 - eo((t - tDos) / .4)) * 80).toFixed(0)})`);
+    // cuchillo: entra por fuera del moho y levanta el trozo
+    const pk = clamp((t - tKn) / .9);
+    $("knifeL").setAttribute("opacity", s === 2 ? clamp((t - tKn + .2) / .2) : 0);
+    $("knifeL").setAttribute("transform", `translate(${lerp(120, 300, eio(pk)).toFixed(0)} ${lerp(760, 945, eio(pk)).toFixed(0)}) rotate(${lerp(30, 0, pk).toFixed(0)})`);
+    const pu = eo((t - tKn - .8) / .6);
+    $("chunkL").setAttribute("opacity", t >= tKn + .8 ? 1 - clamp((t - tKn - 1.6) / .5) : 0);
+    $("chunkL").setAttribute("transform", `translate(${(pu * 40).toFixed(0)} ${(-pu * 150).toFixed(0)}) rotate(${(pu * 12).toFixed(1)} 385 860)`);
+    moldL.setAttribute("opacity", t >= tKn + .8 ? 0 : 1);
+    if (s === 2) popEl(TAGS.tCuch, t, W(2, 15), 540, 1545);
+    // quesos blandos
+    ITEMS.forEach((it, i) => { const ti = s === 3 ? [W(3, 2), W(3, 4), W(3, 5), W(3, 8)][i] : 1e9; const p = eb((t - ti) / .35);
+      it.g.setAttribute("opacity", clamp((t - ti) / .12)); it.g.setAttribute("transform", `translate(${it.x} ${(it.y + Math.sin(t * 4 + i) * 4).toFixed(0)}) scale(${(Math.max(.01, p) * .78).toFixed(3)})`);
+      const base = it.mm.getAttribute("transform").replace(/ scale\([^)]*\)/, ""); it.mm.setAttribute("transform", base + ` scale(${(1 + .3 * clamp((t - W(3, 13)) / .8) + .05 * Math.sin(t * 6 + i)).toFixed(3)})`); });
+    const tv = s === 3 ? W(3, 11) : 1e9;
+    VEINS.forEach(v => { const k = eo((t - tv - v.k * .6) / .6); v.p.setAttribute("stroke-dashoffset", (260 * (1 - k)).toFixed(0)); });
+    if (s === 3) popEl(TAGS.tHum, t, W(3, 12), 540, 1545);
+    const tb = s === 3 ? W(3, 9) : 1e9;
+    $("binR").setAttribute("opacity", clamp((t - tb) / .15));
+    $("binR").setAttribute("transform", `translate(795 1395) scale(${(Math.max(.01, eb((t - tb) / .4)) * .8).toFixed(3)})`);
+    const lid = $("lidR"); if (lid) lid.setAttribute("transform", `rotate(${(-25 * clamp((t - tb) / .3) * (1 + .2 * Math.sin(t * 8))).toFixed(1)} -100 -70)`);
+    const tsR = s === 3 ? W(3, 10) : 1e9, psR = eb((t - tsR) / .35);
+    $("stampR").setAttribute("opacity", clamp((t - tsR) / .1)); $("stampR").setAttribute("transform", `translate(795 960) rotate(-12) scale(${(t < tsR ? 1.8 : lerp(1.8, 1, psR)).toFixed(3)})`);
+    const tsL = s === 3 ? W(3, 11) : 1e9;
+    $("stampL").setAttribute("opacity", clamp((t - tsL) / .1)); $("stampL").setAttribute("transform", `translate(285 1370) rotate(-8) scale(${(t < tsL ? 1.8 : lerp(1.8, 1, eb((t - tsL) / .35))).toFixed(3)})`);
+    $("crownL").setAttribute("opacity", clamp((t - tsL - .2) / .15));
+    $("crownL").setAttribute("transform", `translate(285 ${(800 - (1 - eo((t - tsL - .2) / .4)) * 200 + Math.sin(t * 4) * 5).toFixed(0)}) rotate(${(Math.sin(t * 3) * 5).toFixed(1)})`);
+    if (s === 3) { const sh = t >= tsR && t < tsR + .25 ? Math.sin(t * 90) * 8 : 0; $("colR").setAttribute("transform", `translate(${sh.toFixed(1)} 0)`); }
+  }
+  if (s === 4) {
+    $("glow4").setAttribute("opacity", (.16 + .06 * Math.sin(t * 4)).toFixed(2));
+    const pf = eo(lt / .4);
+    $("face4").setAttribute("transform", `translate(${(250 - (1 - pf) * 500).toFixed(0)} 900) rotate(${(Math.sin(t * 2) * 2 + 4).toFixed(1)})`);
+    $("cheese4").setAttribute("transform", `translate(${(800 + (1 - pf) * 400).toFixed(0)} 1240) scale(${(1 + .02 * Math.sin(t * 5)).toFixed(3)})`);
+    // esporas que suben hacia la nariz
+    SP4.forEach(sp => { const ph = (t * .7 + sp.k) % 1; const x = lerp(860, 540, ph) + Math.sin(t * 3 + sp.ph) * 40, y = lerp(1060, 1000, ph) - Math.sin(ph * 3.14) * 160;
+      sp.el.setAttribute("cx", x.toFixed(0)); sp.el.setAttribute("cy", y.toFixed(0)); sp.el.setAttribute("opacity", (.85 * Math.sin(ph * 3.14)).toFixed(2)); });
+    const tn = W(4, 1), pn = eb((t - tn) / .35);
+    $("no4").setAttribute("opacity", clamp((t - tn) / .1));
+    $("no4").setAttribute("transform", `translate(560 1010) scale(${(t < tn ? 2 : lerp(2, 1, pn) * (1 + .04 * Math.sin(t * 9))).toFixed(3)})`);
+    popEl(TAGS.tResp, t, W(4, 6), 540, 1500);
+  }
+  if (s === 5) {
+    const p0 = eo((t - L[5].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p0) * 80})`); $("chuleta").setAttribute("opacity", clamp((t - L[5].start) / .25));
+    RG.forEach((g, i) => { const t0 = L[5].start + .2 + i * .12, p = eo((t - t0) / .35); g.setAttribute("opacity", clamp((t - t0) / .2)); g.setAttribute("transform", `translate(${(1 - p) * 120} ${545 + i * 148})`); });
+    const ps = eo((t - W(5, 0)) / .4); $("sendStrip").setAttribute("opacity", clamp((t - W(5, 0)) / .2)); $("sendStrip").setAttribute("transform", `translate(0 ${(1 - ps) * 60})`);
+    const tc = W(5, 3), pc = eb((t - tc) / .4); $("ctaC").setAttribute("opacity", clamp((t - tc) / .15)); $("ctaC").setAttribute("transform", `translate(540 1465) scale(${Math.max(.01, pc)}) translate(-540 -1465)`);
+  }
+  $("world").setAttribute("transform", `translate(540 960) scale(${zoom}) translate(-540 -960)`);
+  const cutT = [L[1].start, L[2].start, L[3].start, L[4].start, L[5].start];
+  let fl = 0; cutT.forEach(c => { if (t >= c && t - c < .12) fl = .5 * (1 - (t - c) / .12); });
+  $("flash").setAttribute("opacity", fl.toFixed(2));
+  caption(t);
+};
+</script>
+</body></html>
