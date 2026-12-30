@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:900;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf)}
+@font-face{font-family:Mono;font-weight:700;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;padding:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+.mono{font-family:Mono;font-weight:700}
+.blk{font-family:Inter;font-weight:900}
+.bld{font-family:Inter;font-weight:700}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE6"/><stop offset="1" stop-color="#E6DDCD"/></linearGradient>
+  <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A6B"/><stop offset=".35" stop-color="#B98756"/><stop offset="1" stop-color="#8E6239"/></linearGradient>
+  <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A57"/><stop offset="1" stop-color="#26313B"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C9A4"/><stop offset="1" stop-color="#E2A57D"/></linearGradient>
+  <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3561C4"/></linearGradient>
+  <linearGradient id="paperG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F3EEE4"/></linearGradient>
+  <linearGradient id="wineG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C2304A"/><stop offset="1" stop-color="#6E0F23"/></linearGradient>
+  <linearGradient id="glassG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".25"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".7"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".2"/></linearGradient>
+  <linearGradient id="bloodG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E1424"/><stop offset=".45" stop-color="#D23A4E"/><stop offset="1" stop-color="#7A0F1E"/></linearGradient>
+  <linearGradient id="tubeG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DDE9F2"/><stop offset=".4" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C5D6E4"/></linearGradient>
+  <linearGradient id="capG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B5E"/><stop offset="1" stop-color="#B5281E"/></linearGradient>
+  <linearGradient id="barGreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7BE3B5"/><stop offset="1" stop-color="#2A9D8F"/></linearGradient>
+  <linearGradient id="barRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A7A"/><stop offset="1" stop-color="#B5281E"/></linearGradient>
+  <linearGradient id="goldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset=".5" stop-color="#FFC23D"/><stop offset="1" stop-color="#D99A1C"/></linearGradient>
+  <linearGradient id="metalG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9EEF3"/><stop offset="1" stop-color="#A9B6C3"/></linearGradient>
+  <radialGradient id="glowY" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE08A" stop-opacity=".85"/><stop offset="1" stop-color="#FFE08A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowR" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF6B5E" stop-opacity=".75"/><stop offset="1" stop-color="#FF6B5E" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5FD0A0" stop-opacity=".8"/><stop offset="1" stop-color="#5FD0A0" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vign" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="drop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
+  <pattern id="tiles" width="90" height="60" patternUnits="userSpaceOnUse"><rect width="90" height="60" fill="#EDE6D8"/><rect x="2" y="2" width="86" height="56" rx="6" fill="#F7F3EA"/><rect x="6" y="6" width="40" height="8" rx="4" fill="#FFFFFF" opacity=".7"/></pattern>
+  <!-- copa de vino (base en 0,0; alto ~190) -->
+  <g id="wine">
+    <ellipse cx="0" cy="-4" rx="44" ry="10" fill="#000" opacity=".15"/>
+    <path d="M-40 -4 Q0 -18 40 -4 Q0 6 -40 -4Z" fill="#E6F1F8" stroke="#6B8499" stroke-width="4"/>
+    <rect x="-5" y="-92" width="10" height="86" fill="#E6F1F8" stroke="#6B8499" stroke-width="3"/>
+    <path d="M-58 -196 Q-62 -110 0 -92 Q62 -110 58 -196Z" fill="#EAF4FB" fill-opacity=".55" stroke="#6B8499" stroke-width="5"/>
+    <path d="M-55 -150 Q0 -140 55 -150 Q54 -108 0 -96 Q-54 -108 -55 -150Z" fill="url(#wineG)"/>
+    <path d="M-40 -186 Q-46 -140 -26 -112" stroke="#FFFFFF" stroke-width="7" fill="none" opacity=".7" stroke-linecap="round"/>
+  </g>
+  <!-- caña de cerveza -->
+  <g id="beer">
+    <path d="M-40 -150 L-34 0 H34 L40 -150Z" fill="#F2B233" stroke="#8A5A10" stroke-width="5"/>
+    <path d="M-46 -150 Q-40 -186 -10 -176 Q4 -196 24 -178 Q50 -184 46 -150Z" fill="#FFFFFF" stroke="#C9C1B0" stroke-width="4"/>
+    <circle cx="-12" cy="-80" r="5" fill="#FFF3C4"/><circle cx="10" cy="-50" r="4" fill="#FFF3C4"/><circle cx="4" cy="-110" r="3" fill="#FFF3C4"/>
+  </g>
+  <!-- tubo de análisis (centro arriba 0,0; alto ~360) -->
+  <g id="tube">
+    <rect x="-70" y="-10" width="140" height="70" rx="16" fill="url(#capG)" stroke="#7A1A14" stroke-width="5"/>
+    <rect x="-56" y="0" width="112" height="12" rx="6" fill="#FFFFFF" opacity=".35"/>
+    <path d="M-58 60 V300 Q-58 360 0 360 Q58 360 58 300 V60Z" fill="url(#tubeG)" stroke="#5B6773" stroke-width="5"/>
+  </g>
+  <!-- persona mini -->
+  <g id="pp"><circle cy="-14" r="10"/><path d="M-15 18 Q-15 0 0 0 Q15 0 15 18Z"/></g>
+  <!-- flecha abajo -->
+  <g id="down"><path d="M-14 -30 H14 V4 H30 L0 34 L-30 4 H-14Z"/></g>
+</defs>
+
+<g id="world">
+  <rect width="1080" height="1180" fill="url(#wall)"/>
+  <rect x="0" y="860" width="1080" height="320" fill="url(#tiles)"/>
+  <rect x="0" y="860" width="1080" height="320" fill="url(#wall)" opacity=".25"/>
+  <!-- ventana de noche -->
+  <g transform="translate(560 620)">
+    <rect x="-130" y="-150" width="260" height="300" rx="16" fill="#1B2A44" stroke="#7A5A3A" stroke-width="12"/>
+    <circle cx="60" cy="-80" r="30" fill="#FFF3C4"/><circle cx="74" cy="-90" r="26" fill="#1B2A44"/>
+    <g fill="#FFFFFF"><circle cx="-70" cy="-100" r="4"/><circle cx="-20" cy="-40" r="3"/><circle cx="40" cy="20" r="3"/><circle cx="-80" cy="40" r="3"/></g>
+    <path d="M0 -150 V150 M-130 0 H130" stroke="#7A5A3A" stroke-width="8"/>
+  </g>
+  <!-- guirnalda -->
+  <path d="M0 470 Q270 560 540 470 Q810 380 1080 470" stroke="#3B2A22" stroke-width="4" fill="none"/>
+  <g id="lights"></g>
+  <!-- tubo gigante -->
+  <g id="bigTube" transform="translate(860 700)">
+    <circle cx="0" cy="190" r="230" fill="url(#glowR)" opacity=".45"/>
+    <use href="#tube"/>
+    <path id="bloodLvl" d="" fill="url(#bloodG)"/>
+    <rect x="-58" y="150" width="116" height="110" fill="#FFFDF8" stroke="#8A96A3" stroke-width="3"/>
+    <text x="0" y="186" text-anchor="middle" class="mono" font-size="17" fill="#2D3A46">ANALÍTICA</text>
+    <g id="tubeRows"><rect x="-44" y="200" width="88" height="8" rx="4" fill="#C9D2DB"/><rect x="-44" y="218" width="64" height="8" rx="4" fill="#C9D2DB"/><rect x="-44" y="236" width="76" height="8" rx="4" fill="#C9D2DB"/></g>
+    <path d="M-40 80 V290" stroke="#FFFFFF" stroke-width="10" opacity=".55" stroke-linecap="round"/>
+  </g>
+  <!-- personaje -->
+  <g id="person" transform="translate(250 960)">
+    <path d="M-120 280 Q-120 120 0 110 Q120 120 120 280Z" fill="url(#shirt)" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-60 140 Q0 175 60 140" stroke="#2A4E9F" stroke-width="6" fill="none"/>
+    <rect x="-22" y="70" width="44" height="50" rx="16" fill="url(#skin)"/>
+    <g id="head">
+      <circle cx="0" cy="10" r="78" fill="url(#skin)" stroke="#7A4A33" stroke-width="5"/>
+      <path d="M-80 0 Q-86 -86 0 -84 Q78 -88 82 -10 Q60 -50 10 -46 Q-30 -60 -50 -30 Q-66 -12 -80 0Z" fill="#3B2A22" stroke="#22160F" stroke-width="4"/>
+      <circle cx="-76" cy="18" r="16" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+      <g id="eyes"><circle cx="-14" cy="16" r="11" fill="#22160F"/><circle cx="38" cy="16" r="11" fill="#22160F"/>
+      <circle cx="-10" cy="12" r="3.5" fill="#FFFFFF"/><circle cx="42" cy="12" r="3.5" fill="#FFFFFF"/></g>
+      <path d="M-32 -16 q12 -14 26 -8 M22 -24 q14 -4 26 4" stroke="#22160F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-34" cy="46" rx="20" ry="14" fill="#F08E86" opacity=".55"/><ellipse cx="54" cy="46" rx="20" ry="14" fill="#F08E86" opacity=".55"/>
+      <path id="mouth" d="M6 54 h22" stroke="#3A120B" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- bocadillo -->
+  <g id="bubble0">
+    <path d="M-170 -56 H170 Q196 -56 196 -30 V30 Q196 56 170 56 H-90 L-130 92 L-120 56 H-170 Q-196 56 -196 30 V-30 Q-196 -56 -170 -56Z" fill="#FFFFFF" stroke="#2D3A46" stroke-width="5" filter="url(#drop)"/>
+    <text y="16" text-anchor="middle" class="blk" font-size="46" fill="#1B232B">NO, GRACIAS</text>
+  </g>
+  <!-- encimera + muebles -->
+  <rect x="0" y="1170" width="1080" height="54" fill="url(#counter)"/>
+  <rect x="0" y="1170" width="1080" height="8" fill="#E2BA8C"/>
+  <rect x="0" y="1224" width="1080" height="696" fill="url(#cab)"/>
+  <rect x="0" y="1224" width="1080" height="16" fill="#000" opacity=".25"/>
+  <g stroke="#1B232B" stroke-width="6" fill="none" opacity=".9"><rect x="40" y="1270" width="480" height="560" rx="14"/><rect x="560" y="1270" width="480" height="560" rx="14"/></g>
+  <rect x="470" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/><rect x="596" y="1300" width="14" height="120" rx="7" fill="#9AA6B2"/>
+  <!-- copa que se aparta -->
+  <g id="wine0"><use href="#wine"/></g>
+  <!-- brazo que aparta -->
+  <path id="arm0" d="" stroke="#3561C4" stroke-width="44" fill="none" stroke-linecap="round"/>
+  <g id="palm0"><rect x="-26" y="-40" width="52" height="70" rx="22" fill="url(#skin)" stroke="#7A4A33" stroke-width="4"/>
+    <path d="M-14 -40 V-58 M0 -42 V-64 M14 -40 V-58" stroke="#E2A57D" stroke-width="12" stroke-linecap="round"/><path d="M-14 -40 V-58 M0 -42 V-64 M14 -40 V-58" stroke="#7A4A33" stroke-width="2" opacity="0"/></g>
+</g>
+
+<rect width="1080" height="1920" fill="url(#vign)"/>
+
+<!-- fondo oscuro común -->
+<g id="gDark"><rect width="1080" height="1920" fill="#14202B"/>
+  <g id="bgDots"></g>
+  <g id="badge" transform="translate(540 250)">
+    <rect x="-380" y="-50" width="760" height="100" rx="50" fill="#1B232B" stroke="#FFC23D" stroke-width="5"/>
+    <text id="badgeT" x="0" y="20" text-anchor="middle" class="blk" font-size="54" fill="#FFC23D" letter-spacing="1">EL ESTUDIO</text>
+  </g>
+</g>
+
+<!-- escena 1: 94 personas lo dejan -->
+<g id="g1">
+  <g id="crowd"></g>
+  <g id="noGlass"><circle r="78" fill="#1B232B" stroke="#E2483D" stroke-width="8"/><g transform="translate(0 70) scale(.62)"><use href="#wine"/></g><path d="M-52 52 L52 -52" stroke="#E2483D" stroke-width="12" stroke-linecap="round"/></g>
+  <g id="cnt1g"><text id="cnt1" x="540" y="1090" text-anchor="middle" class="blk" font-size="120" fill="#FFFFFF">94</text>
+    <text id="cnt1L" x="540" y="1145" text-anchor="middle" class="mono" font-size="32" fill="#FFC23D" letter-spacing="3">PERSONAS · 1 MES SIN ALCOHOL</text></g>
+</g>
+
+<!-- escena 2: día 30 + resistencia a la insulina -->
+<g id="g2">
+  <g id="ring2" transform="translate(540 560)">
+    <circle r="150" fill="url(#glowY)" opacity=".3"/>
+    <circle r="120" fill="#1B232B" stroke="#2D3A46" stroke-width="22"/>
+    <circle id="ringP" r="120" fill="none" stroke="#FFC23D" stroke-width="22" stroke-linecap="round" transform="rotate(-90)" stroke-dasharray="0 1000"/>
+    <text x="0" y="-26" text-anchor="middle" class="mono" font-size="30" fill="#8A96A3" letter-spacing="3">DÍA</text>
+    <text id="dayN" x="0" y="66" text-anchor="middle" class="blk" font-size="110" fill="#FFFFFF">0</text>
+  </g>
+  <g id="ins2">
+    <rect x="130" y="760" width="820" height="640" rx="32" fill="#1B232B" stroke="#4A5A68" stroke-width="4"/>
+    <text x="540" y="830" text-anchor="middle" class="blk" font-size="42" fill="#FFFFFF">RESISTENCIA A LA INSULINA</text>
+    <path d="M220 1300 H860" stroke="#8A96A3" stroke-width="5"/>
+    <rect id="barA" x="270" y="900" width="200" height="400" rx="16" fill="url(#barRed)"/>
+    <rect id="barB" x="610" y="900" width="200" height="400" rx="16" fill="url(#barGreen)"/>
+    <path id="ghostB" d="M610 900 H810" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="12 10" opacity="0"/>
+    <text x="370" y="1350" text-anchor="middle" class="mono" font-size="30" fill="#C9D2DB">ANTES</text>
+    <text x="710" y="1350" text-anchor="middle" class="mono" font-size="30" fill="#C9D2DB">DÍA 30</text>
+    <g id="pill2"><rect x="-130" y="-50" width="260" height="100" rx="50" fill="#5FD0A0" stroke="#FFFFFF" stroke-width="5"/><text y="22" text-anchor="middle" class="blk" font-size="64" fill="#0E3B2E">−26 %</text></g>
+  </g>
+</g>
+
+<!-- escena 3: tensiómetro + báscula -->
+<g id="g3">
+  <g id="bp3" transform="translate(290 860)">
+    <rect x="-220" y="-300" width="440" height="640" rx="34" fill="#1B232B" stroke="#4A5A68" stroke-width="4"/>
+    <text y="-240" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF">TENSIÓN</text>
+    <circle cy="-40" r="150" fill="url(#metalG)" stroke="#5B6773" stroke-width="8"/>
+    <circle cy="-40" r="128" fill="#FFFDF8"/>
+    <path d="M-110 -40 A110 110 0 0 1 110 -40" fill="none" stroke="#E6DED0" stroke-width="14"/>
+    <path d="M60 -132 A110 110 0 0 1 110 -40" fill="none" stroke="#E2483D" stroke-width="14"/>
+    <path d="M-110 -40 A110 110 0 0 1 -60 -132" fill="none" stroke="#5FD0A0" stroke-width="14"/>
+    <g id="bpTicks"></g>
+    <g id="needle3"><path d="M-6 0 L0 -104 L6 0Z" fill="#1B232B"/><circle r="14" fill="#1B232B"/></g>
+    <text id="bpVal" y="56" text-anchor="middle" class="mono" font-size="34" fill="#2D3A46" transform="translate(0 -40)">140</text>
+    <!-- manguito y pera -->
+    <path d="M0 110 Q-40 190 -110 200" stroke="#5B6773" stroke-width="10" fill="none"/>
+    <g id="bulb3" transform="translate(-130 205)"><ellipse rx="34" ry="44" fill="#1B232B" stroke="#5B6773" stroke-width="5"/></g>
+    <rect x="-30" y="150" width="190" height="100" rx="24" fill="#3561C4" stroke="#1F2F55" stroke-width="5"/>
+    <path d="M-10 170 H140 M-10 200 H140 M-10 230 H140" stroke="#5B8DEF" stroke-width="5"/>
+  </g>
+  <g id="sc3" transform="translate(790 860)">
+    <rect x="-220" y="-300" width="440" height="640" rx="34" fill="#1B232B" stroke="#4A5A68" stroke-width="4"/>
+    <text y="-240" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF">PESO</text>
+    <g id="scale3">
+      <rect x="-160" y="-150" width="320" height="320" rx="60" fill="url(#metalG)" stroke="#5B6773" stroke-width="8"/>
+      <rect x="-110" y="-120" width="220" height="90" rx="14" fill="#0E1620"/>
+      <text id="kg3" y="-58" text-anchor="middle" class="mono" font-size="52" fill="#5FD0A0">80.0</text>
+      <ellipse cx="-62" cy="70" rx="44" ry="64" fill="#C9D2DB"/><ellipse cx="62" cy="70" rx="44" ry="64" fill="#C9D2DB"/>
+    </g>
+    <text y="250" text-anchor="middle" class="mono" font-size="26" fill="#8A96A3">EJEMPLO: 80 KG</text>
+  </g>
+  <g id="pBp"><rect x="-150" y="-50" width="300" height="100" rx="50" fill="#5FD0A0" stroke="#FFFFFF" stroke-width="5"/><text y="22" text-anchor="middle" class="blk" font-size="60" fill="#0E3B2E">−6,6 %</text></g>
+  <g id="pKg"><rect x="-150" y="-50" width="300" height="100" rx="50" fill="#5FD0A0" stroke="#FFFFFF" stroke-width="5"/><text y="22" text-anchor="middle" class="blk" font-size="60" fill="#0E3B2E">−1,5 %</text></g>
+</g>
+
+<!-- escena 4: hoja de analítica + control -->
+<g id="g4">
+  <g id="sheet4">
+    <rect x="110" y="360" width="860" height="560" rx="26" fill="#FFFDF8" stroke="#2D3A46" stroke-width="5" filter="url(#drop)"/>
+    <rect x="110" y="360" width="860" height="110" rx="26" fill="#E2483D"/><rect x="110" y="430" width="860" height="40" fill="#E2483D"/>
+    <g transform="translate(180 415) scale(.22)"><use href="#tube"/></g>
+    <text x="230" y="432" class="blk" font-size="44" fill="#FFFFFF">RESULTADOS · DÍA 30</text>
+    <text x="160" y="525" class="mono" font-size="24" fill="#8A96A3">MARCADOR</text><text x="920" y="525" text-anchor="end" class="mono" font-size="24" fill="#8A96A3">CAMBIO</text>
+    <path d="M150 545 H930" stroke="#E6DED0" stroke-width="3"/>
+    <g id="row4a"><text x="160" y="630" class="blk" font-size="54" fill="#1B232B">VEGF</text><text x="160" y="670" class="bld" font-size="26" fill="#6B7682">factor de crecimiento</text>
+      <rect x="560" y="590" width="0" height="40" rx="20" fill="url(#barGreen)" id="b4a"/><text id="v4a" x="920" y="640" text-anchor="end" class="blk" font-size="54" fill="#1F7A6E">−42 %</text></g>
+    <path d="M150 710 H930" stroke="#E6DED0" stroke-width="3"/>
+    <g id="row4b"><text x="160" y="800" class="blk" font-size="54" fill="#1B232B">EGF</text><text x="160" y="840" class="bld" font-size="26" fill="#6B7682">factor de crecimiento</text>
+      <rect x="560" y="760" width="0" height="40" rx="20" fill="url(#barGreen)" id="b4b"/><text id="v4b" x="920" y="810" text-anchor="end" class="blk" font-size="54" fill="#1F7A6E">−74 %</text></g>
+    <g id="stamp4" opacity="0"><rect x="-210" y="-48" width="420" height="96" rx="16" fill="#FFFDF8" stroke="#2A9D8F" stroke-width="9"/><text y="18" text-anchor="middle" class="blk" font-size="50" fill="#2A9D8F">↓ BAJAN</text></g>
+  </g>
+  <g id="cmp4">
+    <g transform="translate(300 1200)"><rect x="-200" y="-190" width="400" height="380" rx="30" fill="#1B232B" stroke="#5FD0A0" stroke-width="5"/>
+      <text y="-130" text-anchor="middle" class="blk" font-size="36" fill="#5FD0A0">LO DEJARON</text><text y="-90" text-anchor="middle" class="mono" font-size="26" fill="#C9D2DB">94 PERSONAS</text>
+      <g id="arrs4" fill="#5FD0A0"></g></g>
+    <g transform="translate(780 1200)"><rect x="-200" y="-190" width="400" height="380" rx="30" fill="#1B232B" stroke="#E2483D" stroke-width="5"/>
+      <text y="-130" text-anchor="middle" class="blk" font-size="36" fill="#FF8A7A">SIGUIERON</text><text y="-90" text-anchor="middle" class="mono" font-size="26" fill="#C9D2DB">47 PERSONAS</text>
+      <g id="beer4" transform="translate(-80 130) scale(.75)"><use href="#beer"/></g>
+      <text id="eq4" x="60" y="80" text-anchor="middle" class="blk" font-size="150" fill="#C9D2DB">=</text></g>
+  </g>
+</g>
+
+<!-- escena 5: matiz -->
+<g id="g5">
+  <g id="card5">
+    <rect x="100" y="380" width="880" height="620" rx="34" fill="#FFFDF8" stroke="#FFC23D" stroke-width="6" filter="url(#drop)"/>
+    <text x="540" y="470" text-anchor="middle" class="blk" font-size="52" fill="#1B232B">ESTUDIO <tspan fill="#D97706">OBSERVACIONAL</tspan></text>
+    <path d="M160 510 H920" stroke="#E6DED0" stroke-width="3"/>
+    <g id="m5rows"></g>
+  </g>
+  <g id="cal5">
+    <rect x="-150" y="-150" width="300" height="300" rx="26" fill="#FFFFFF" stroke="#2D3A46" stroke-width="6"/>
+    <path d="M-150 -124 Q-150 -150 -124 -150 H124 Q150 -150 150 -124 V-70 H-150Z" fill="#E2483D"/>
+    <text y="-94" text-anchor="middle" class="blk" font-size="40" fill="#FFFFFF">1 MES</text>
+    <text y="60" text-anchor="middle" class="blk" font-size="130" fill="#1B232B">30</text>
+    <g id="chk5"><circle cx="120" cy="110" r="58" fill="#5FD0A0" stroke="#FFFFFF" stroke-width="6"/><path d="M92 110 l18 20 l34 -40" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</g>
+
+<!-- escena 6: CHULETA -->
+<g id="g6">
+  <rect width="1080" height="1920" fill="#0E1620"/>
+  <g id="chuleta">
+    <g transform="translate(540 236)">
+      <rect x="-190" y="-40" width="380" height="80" rx="40" fill="#E2483D"/>
+      <g transform="translate(-140 0) rotate(30)"><circle cx="0" cy="-10" r="14" fill="#FFFFFF"/><rect x="-4" y="0" width="8" height="26" rx="3" fill="#FFFFFF"/></g>
+      <text x="40" y="17" text-anchor="middle" class="blk" font-size="46" fill="#FFFFFF" letter-spacing="2">GUÁRDALO</text>
+    </g>
+    <rect x="60" y="300" width="960" height="860" rx="44" fill="#FFFDF8"/>
+    <rect x="60" y="300" width="960" height="150" rx="44" fill="#6C4AB6"/><rect x="60" y="400" width="960" height="50" fill="#6C4AB6"/>
+    <g transform="translate(160 375)"><circle r="50" fill="#FFFFFF"/><g transform="translate(0 40) scale(.36)"><use href="#wine"/></g><path d="M-34 34 L34 -34" stroke="#E2483D" stroke-width="9" stroke-linecap="round"/></g>
+    <text x="590" y="378" text-anchor="middle" class="blk" font-size="62" fill="#FFFFFF">UN MES SIN ALCOHOL</text>
+    <text class="mono" x="590" y="428" text-anchor="middle" font-size="26" fill="#E5DBFA" letter-spacing="2">LO QUE CAMBIÓ EN SU ANALÍTICA*</text>
+    <g id="rules"></g>
+    <text class="mono" x="540" y="1118" text-anchor="middle" font-size="21" fill="#6B7682">*Mehta et al., BMJ Open 2018 · 94 vs 47 bebedores moderados-altos</text>
+  </g>
+  <g id="sendStrip">
+    <rect x="60" y="1200" width="960" height="150" rx="30" fill="#3A86FF"/>
+    <g transform="translate(130 1275)"><path d="M-30 -24 L34 0 L-30 24 L-20 0Z" fill="#FFFFFF"/><path d="M-20 0 L34 0" stroke="#3A86FF" stroke-width="4"/></g>
+    <text x="590" y="1265" text-anchor="middle" class="blk" font-size="52" fill="#FFFFFF">MÁNDASELO AL DEL</text>
+    <text x="590" y="1328" text-anchor="middle" class="blk" font-size="52" fill="#FFC23D">«ENERO SECO»</text>
+  </g>
+  <g id="ctaC">
+    <rect x="290" y="1395" width="500" height="110" rx="55" fill="#FFC23D" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="540" y="1470" text-anchor="middle" class="blk" font-size="60" fill="#1B232B" letter-spacing="2">SÍGUEME</text>
+    <text class="mono" x="540" y="1580" text-anchor="middle" font-size="30" fill="#C9D2DB" letter-spacing="6">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+  </g>
+</g>
+
+<g id="tags"></g>
+
+<rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+
+<text class="mono" x="60" y="110" font-size="26" fill="#2D3A46" letter-spacing="2" id="brandTxt">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+<g id="topicPill" transform="translate(900 101)"><rect x="-122" y="-26" width="244" height="52" rx="26" fill="#F6EBDD" stroke="#B97A46" stroke-width="3"/><text class="mono" x="0" y="9" text-anchor="middle" font-size="24" fill="#8E5A2E" letter-spacing="4">ALCOHOL</text></g>
+<text id="srcTxt" class="mono" x="540" y="1840" text-anchor="middle" font-size="22" fill="#C9D2DB" opacity="0"></text>
+<!-- GANCHO / PORTADA -->
+<defs><linearGradient id="bandG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B16"/><stop offset=".85" stop-color="#16271F"/><stop offset="1" stop-color="#16271F" stop-opacity="0"/></linearGradient></defs>
+<g id="hook">
+  <g id="hookBand">
+    <rect x="0" y="0" width="1080" height="560" fill="url(#bandG)"/>
+    <rect x="0" y="470" width="1080" height="6" fill="#FFC23D" opacity=".9"/>
+    <text class="mono" x="60" y="110" font-size="26" fill="#FFFFFF" letter-spacing="2">CUCHARA DE <tspan fill="#E2483D">CIENCIA</tspan></text>
+    <use href="#topicPill"/>
+    <text id="hookL1" x="540" y="290" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+    <text id="hookL2" x="540" y="410" text-anchor="middle" font-family="Inter" font-weight="900" font-size="112" fill="#FFFFFF" letter-spacing="-1"></text>
+  </g>
+</g>
+<g id="cap"></g>
+</svg>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TIM = window.__TIM;
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const eb = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+function mk(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+let seed = 53; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const L = TIM.lines; const W = (s, k) => L[s].words[k][1];
+const show = (id, v) => $(id).setAttribute("display", v ? "inline" : "none");
+function popEl(e, t, t0, x, y, d = .4) { const p = eb((t - t0) / d); e.setAttribute("opacity", clamp((t - t0) / .15)); e.setAttribute("transform", `translate(${x} ${y}) scale(${Math.max(.01, p)})`); }
+
+// ---- etiquetas ----
+const TAGS = {};
+function tag(id, text, color, icon, dark) {
+  const g = mk("g", { opacity: 0 }, $("tags"));
+  const w = text.length * 20 + (icon ? 110 : 70);
+  mk("rect", { x: -w / 2, y: -38, width: w, height: 76, rx: 38, fill: dark ? "#1B2550" : "#FFFFFF", stroke: color, "stroke-width": 5, filter: "url(#drop)" }, g);
+  const tx = icon ? 22 : 0;
+  if (icon) { const ig = mk("g", { transform: `translate(${-w / 2 + 44} 0)` }, g);
+    if (icon === "ok") { mk("circle", { r: 20, fill: color }, ig); mk("path", { d: "M-9 0 l6 7 l12 -14", stroke: "#FFFFFF", "stroke-width": 5, fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round" }, ig); }
+    if (icon === "warn") { mk("path", { d: "M0 -20 L20 16 H-20Z", fill: color }, ig); mk("rect", { x: -2.5, y: -8, width: 5, height: 13, fill: "#FFFFFF" }, ig); mk("circle", { cy: 10, r: 3, fill: "#FFFFFF" }, ig); }
+    if (icon === "q") { mk("circle", { r: 20, fill: color }, ig); const q = mk("text", { y: 9, "text-anchor": "middle", class: "blk", "font-size": 28, fill: "#FFFFFF" }, ig); q.textContent = "?"; }
+  }
+  const te = mk("text", { class: "mono", x: tx, y: 11, "text-anchor": "middle", "font-size": 32, fill: dark ? "#FFFFFF" : color, "letter-spacing": 1 }, g); te.textContent = text;
+  TAGS[id] = g; return g;
+}
+tag("tEnero", "ENERO SIN ALCOHOL", "#2B6CB0", null);
+tag("tAnal", "¿Y TU ANALÍTICA?", "#E2483D", "q");
+tag("tBmj", "BMJ OPEN · 2018 · LONDRES", "#FFC23D", null, true);
+tag("tBeb", "BEBÍAN BASTANTE", "#FF8A7A", "warn", true);
+tag("tCtrl", "+ 47 QUE SIGUIERON BEBIENDO", "#C9D2DB", null, true);
+tag("tIns", "RIESGO DE DIABETES TIPO 2", "#FFC23D", "warn", true);
+tag("tLig", "LIGADOS AL CÁNCER", "#FF8A7A", "warn", true);
+
+// ---- estáticos ----
+const BG = []; for (let i = 0; i < 26; i++) BG.push({ x: rnd() * 1080, y: rnd() * 1920, v: 10 + rnd() * 30, el: mk("circle", { r: 2 + rnd() * 4, fill: "#FFC23D", opacity: .14 }, $("bgDots")) });
+const LIGHTS = []; for (let i = 0; i < 12; i++) { const x = 45 + i * 90; const y = x < 540 ? 470 + Math.sin(x / 540 * Math.PI) * 45 : 470 - Math.sin((x - 540) / 540 * Math.PI) * 45;
+  LIGHTS.push(mk("circle", { cx: x, cy: y + 14, r: 12, fill: ["#FFC23D", "#E2483D", "#5FD0A0", "#5B8DEF"][i % 4] }, $("lights"))); }
+// multitud de 94
+const CROWD = []; for (let i = 0; i < 94; i++) { const c = i % 12, r = Math.floor(i / 12);
+  const col = ["#5B8DEF", "#FFC23D", "#F08E86", "#C9D2DB", "#B39DDB"][Math.floor(rnd() * 5)];
+  CROWD.push({ x: 155 + c * 70, y: 480 + r * 62, ph: rnd() * 6, col, el: mk("use", { href: "#pp", fill: col, opacity: 0 }, $("crowd")) }); }
+// marcas del tensiómetro
+for (let i = 0; i <= 10; i++) { const a = Math.PI + i / 10 * Math.PI; const r1 = 96, r2 = 84;
+  mk("path", { d: `M${(Math.cos(a) * r1).toFixed(1)} ${(-40 + Math.sin(a) * r1).toFixed(1)} L${(Math.cos(a) * r2).toFixed(1)} ${(-40 + Math.sin(a) * r2).toFixed(1)}`, stroke: "#5B6773", "stroke-width": 4 }, $("bpTicks")); }
+// flechas que bajan (los que lo dejaron)
+const ARR = []; for (let i = 0; i < 3; i++) ARR.push(mk("use", { href: "#down", transform: `translate(${-110 + i * 110} 80)`, opacity: 0 }, $("arrs4")));
+// filas del matiz
+const M5 = [["ELIGIERON ELLOS SU GRUPO", "no fue un sorteo"], ["BEBEDORES MODERADOS-ALTOS", "unos 37 g de alcohol al día, de media*"], ["SOLO UN MES", "no se sabe si dura"]];
+const M5G = M5.map((m, i) => { const g = mk("g", { opacity: 0 }, $("m5rows"));
+  const ic = mk("g", { transform: "translate(200 0)" }, g); mk("circle", { r: 36, fill: "#FDE7C2" }, ic); const q = mk("text", { y: 14, "text-anchor": "middle", class: "blk", "font-size": 40, fill: "#D97706" }, ic); q.textContent = "!";
+  const a = mk("text", { x: 260, y: -4, class: "blk", "font-size": 42, fill: "#1B232B" }, g); a.textContent = m[0];
+  const b = mk("text", { x: 260, y: 36, class: "bld", "font-size": 28, fill: "#6B7682" }, g); b.textContent = m[1];
+  return g; });
+
+// chuleta
+const RULES = [
+  ["ins", "RESISTENCIA A LA INSULINA −26 %", "Media del grupo que lo dejó un mes*", "#2A9D8F"],
+  ["bp", "TENSIÓN −6,6 % · PESO −1,5 %", "En solo 30 días*", "#2B6CB0"],
+  ["lab", "2 MARCADORES DEL CÁNCER, A LA BAJA", "VEGF −42 % · EGF −74 %*", "#D97706"],
+  ["eq", "QUIEN SIGUIÓ BEBIENDO: IGUAL", "Observacional: se asocia, no lo prueba", "#6C4AB6"]];
+const RG = RULES.map((r, i) => {
+  const g = mk("g", { transform: `translate(0 ${540 + i * 148})`, opacity: 0 }, $("rules"));
+  if (i) mk("line", { x1: 100, y1: -74, x2: 980, y2: -74, stroke: "#E6DED0", "stroke-width": 3 }, g);
+  const ic = mk("g", { transform: "translate(160 0)" }, g);
+  mk("circle", { r: 52, fill: r[3] }, ic);
+  if (r[0] === "ins") { mk("path", { d: "M0 -30 Q22 -2 22 12 A22 22 0 0 1 -22 12 Q-22 -2 0 -30Z", fill: "#FFFFFF" }, ic); mk("use", { href: "#down", transform: "translate(26 18) scale(.45)", fill: "#FFC23D" }, ic); }
+  if (r[0] === "bp") { mk("path", { d: "M0 26 C-40 0 -34 -30 -14 -30 C-4 -30 0 -22 0 -18 C0 -22 4 -30 14 -30 C34 -30 40 0 0 26Z", fill: "#FFFFFF" }, ic); mk("path", { d: "M-24 -2 H-10 L-4 -12 L4 8 L10 -2 H24", stroke: r[3], "stroke-width": 4, fill: "none", "stroke-linejoin": "round" }, ic); }
+  if (r[0] === "lab") { mk("use", { href: "#tube", transform: "translate(0 -36) scale(.19)" }, ic); }
+  if (r[0] === "eq") { const tt = mk("text", { y: 22, "text-anchor": "middle", class: "blk", "font-size": 66, fill: "#FFFFFF" }, ic); tt.textContent = "="; }
+  const t1 = mk("text", { x: 245, y: -8, class: "blk", "font-size": 42, fill: "#1B232B" }, g); t1.textContent = r[1];
+  const t2 = mk("text", { x: 245, y: 40, class: "bld", "font-size": 32, fill: "#4A5560" }, g); t2.textContent = r[2];
+  return g; });
+function fitText() { document.querySelectorAll("#rules text, #sendStrip text, #m5rows text").forEach(e => { if (e.closest("g[transform^='translate(160'], g[transform^='translate(200']")) return; const lim = e.closest("#rules") ? 730 : (e.closest("#m5rows") ? 680 : 820); const w = e.getBBox().width; if (w > lim) { e.setAttribute("textLength", lim); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } }); }
+let fitted = false;
+
+// ---- subtítulos karaoke ----
+const KEEP = new Set(["Londres"]);
+const groups = []; L.forEach(l => { let cur = []; l.words.forEach(w => { cur.push(w); if (cur.length === 3 || /[.,?!:;]$/.test(w[0])) { groups.push(cur); cur = []; } }); if (cur.length) groups.push(cur); });
+function caption(t) {
+  const cap = $("cap"); cap.innerHTML = "";
+  let g = null; for (let i = 0; i < groups.length; i++) { const nx = i + 1 < groups.length ? groups[i + 1][0][1] : 1e9; if (groups[i][0][1] <= t && t < nx) { g = groups[i]; break; } }
+  if (!g) return;
+  const p = eb((t - g[0][1]) / 0.18);
+  const txt = mk("text", { x: 0, y: 0, "text-anchor": "middle", "font-family": "Inter", "font-weight": 900, "font-size": 70 }, cap);
+  let cur = 0; g.forEach((w, j) => { if (w[1] <= t) cur = j; });
+  g.forEach((w, j) => { const ts = mk("tspan", { fill: j === cur ? "#FFC23D" : (w[1] <= t ? "#FFFFFF" : "#9AA3AD") }, txt); const bare = w[0].replace(/[¿?.,:;!¡]/g, ""); ts.textContent = (j ? " " : "") + (KEEP.has(bare) ? w[0] : w[0].toLowerCase()); });
+  const bb = txt.getBBox(); const pad = 30;
+  cap.insertBefore(mk("rect", { x: bb.x - pad, y: bb.y - 14, width: bb.width + pad * 2, height: bb.height + 28, rx: 20, fill: "#11161C" }), txt);
+  cap.setAttribute("transform", `translate(540 ${1640 + (1 - p) * 24})`);
+}
+function sceneAt(t) { let s = 0; for (let i = 0; i < L.length; i++) if (t >= L[i].start) s = i; return s; }
+
+// GANCHO (portada)
+const HOOK = window.__HOOK || ["ENERO SIN ALCOHOL:", "TU *ANALÍTICA* CAMBIA"];
+const HOOK_END = Math.min(2.8, L[0].start + L[0].dur);
+function hook(t) {
+  const line = (id, txt) => { const e = $(id); e.innerHTML = ""; e.removeAttribute("textLength");
+    (txt || "").split(/(\*[^*]+\*)/).filter(Boolean).forEach(part => { const hi = part.startsWith("*");
+      const ts = mk("tspan", { fill: hi ? "#FFC23D" : "#FFFFFF" }, e); ts.textContent = hi ? part.slice(1, -1) : part; });
+    const w = e.getBBox().width; if (w > 980) { e.setAttribute("textLength", 980); e.setAttribute("lengthAdjust", "spacingAndGlyphs"); } };
+  line("hookL1", HOOK[0]); line("hookL2", HOOK[1]);
+  if (!HOOK[1]) { $("hookL1").setAttribute("y", 350); }
+  if (t >= HOOK_END + .35) { show("hook", false); return; }
+  show("hook", true);
+  const inn = eb(t / .35);
+  const out = eo((t - HOOK_END) / .35);
+  const sc = t < .02 ? 1 : (.92 + .08 * inn);
+  $("hookBand").setAttribute("transform", `translate(0 ${-560 * out}) translate(540 300) scale(${sc}) translate(-540 -300)`);
+}
+
+window.render = function (t) {
+  if (!fitted) { fitText(); fitted = true; }
+  hook(t);
+  const s = sceneAt(t), lt = t - L[s].start;
+  show("world", s === 0);
+  show("gDark", s >= 1 && s <= 5);
+  for (let i = 1; i <= 6; i++) show("g" + i, s === i);
+  Object.values(TAGS).forEach(g => g.setAttribute("opacity", 0));
+  show("cap", s !== 6);
+  const SRC = ["", "Fuente: Mehta et al., BMJ Open 2018 (Royal Free, Londres)", "Fuente: Mehta et al., BMJ Open 2018 · media del grupo", "Fuente: Mehta et al., BMJ Open 2018 · peso: ejemplo con 80 kg", "Fuente: Mehta et al., BMJ Open 2018 · VEGF y EGF", "Fuente: Mehta et al., BMJ Open 2018 · 258 g de alcohol/semana", ""];
+  $("srcTxt").textContent = SRC[s]; $("srcTxt").setAttribute("opacity", SRC[s] ? 1 : 0);
+  $("brandTxt").setAttribute("fill", s === 0 ? "#2D3A46" : "#FFFFFF");
+  let zoom = 1;
+
+  if (s >= 1 && s <= 5) {
+    BG.forEach(b => { b.el.setAttribute("cx", b.x.toFixed(0)); b.el.setAttribute("cy", ((b.y - t * b.v) % 1920 + 1920) % 1920); });
+    let bt = ["", "EL ESTUDIO", "QUÉ PASA EN 30 DÍAS", "TENSIÓN Y PESO", "LA ANALÍTICA", "OJO, MATIZ"][s];
+    if (s === 4 && t >= W(4, 6)) bt = "¿Y LOS QUE SIGUIERON?";
+    if (s === 5 && t >= W(5, 4)) bt = "PERO…";
+    $("badgeT").textContent = bt; $("badgeT").removeAttribute("textLength"); if ($("badgeT").getBBox().width > 700) { $("badgeT").setAttribute("textLength", 700); $("badgeT").setAttribute("lengthAdjust", "spacingAndGlyphs"); }
+    const pb = eb(lt / .4);
+    $("badge").setAttribute("transform", `translate(540 ${250 - (1 - pb) * 120}) scale(${(1 + .03 * Math.sin(t * 5)).toFixed(3)})`);
+  }
+
+  if (s === 0) {
+    zoom = 1 + .05 * clamp(t / 2.6);
+    LIGHTS.forEach((l, i) => l.setAttribute("opacity", (.55 + .45 * Math.sin(t * 6 + i * 1.7)).toFixed(2)));
+    // empuja la copa: la mano avanza y la copa se desliza
+    const push = .5 + .5 * Math.sin(t * 3.2 - 1);
+    const gx = 560 + push * 60, wob = Math.sin(t * 9) * 3 * push;
+    $("wine0").setAttribute("transform", `translate(${gx.toFixed(0)} 1172) rotate(${wob.toFixed(1)})`);
+    const hx = gx - 70, hy = 1040;
+    $("palm0").setAttribute("transform", `translate(${hx.toFixed(0)} ${hy}) rotate(8)`);
+    $("arm0").setAttribute("d", `M320 1100 Q${((320 + hx) / 2).toFixed(0)} 1080 ${(hx - 20).toFixed(0)} ${hy + 10}`);
+    $("head").setAttribute("transform", `rotate(${(-6 + 4 * Math.sin(t * 2.4)).toFixed(1)} 0 10)`);
+    // tubo de sangre: nivel que ondula
+    const lv = 100 + 10 * Math.sin(t * 2.2);
+    let d = `M-53 ${lv}`; for (let x = -53; x <= 53; x += 6) d += ` L${x} ${(lv + 5 * Math.sin(x / 12 + t * 6)).toFixed(1)}`;
+    d += " L53 300 Q53 355 0 355 Q-53 355 -53 300Z";
+    $("bloodLvl").setAttribute("d", d);
+    $("bigTube").setAttribute("transform", `translate(860 ${(700 + Math.sin(t * 2) * 8).toFixed(0)}) rotate(${(Math.sin(t * 1.5) * 2).toFixed(2)})`);
+    $("bubble0").setAttribute("transform", `translate(470 ${(700 + Math.sin(t * 3) * 6).toFixed(0)}) scale(${(1 + .03 * Math.sin(t * 5)).toFixed(3)})`);
+    TAGS.tEnero.setAttribute("opacity", 1); TAGS.tEnero.setAttribute("transform", `translate(290 ${1380 + Math.sin(t * 3 + 1) * 6})`);
+    TAGS.tAnal.setAttribute("opacity", 1); TAGS.tAnal.setAttribute("transform", `translate(780 ${1520 + Math.sin(t * 3) * 6}) scale(${(1 + .04 * Math.sin(t * 6)).toFixed(3)})`);
+  }
+  if (s === 1) {
+    popEl(TAGS.tBmj, t, W(1, 0), 540, 375);
+    const tc = W(1, 2) - .1, tq = W(1, 9);
+    CROWD.forEach((c, i) => { const k = clamp((t - tc - i * .012) / .2); const hop = Math.abs(Math.sin(t * 5 + c.ph)) * 6;
+      const q = clamp((t - tq - i * .006) / .2);
+      c.el.setAttribute("fill", q > .5 ? "#5FD0A0" : c.col);
+      c.el.setAttribute("opacity", k); c.el.setAttribute("transform", `translate(${c.x} ${(c.y - hop).toFixed(1)}) scale(${(eb(k) * (1 + .2 * Math.sin(q * Math.PI))).toFixed(2)})`); });
+    const kn = eio((t - tc) / 1.2);
+    $("cnt1").textContent = Math.round(94 * kn); $("cnt1g").setAttribute("opacity", clamp((t - tc) / .2));
+    $("cnt1L").setAttribute("opacity", clamp((t - tq) / .2));
+    const pg = eb((t - tq) / .4); $("noGlass").setAttribute("opacity", clamp((t - tq) / .15));
+    $("noGlass").setAttribute("transform", `translate(540 ${(1290 + Math.sin(t * 4) * 6).toFixed(0)}) scale(${Math.max(.01, pg).toFixed(3)}) rotate(${(Math.sin(t * 3) * 4).toFixed(1)})`);
+    if (t < tq) popEl(TAGS.tBeb, t, W(1, 7), 540, 1290);
+    if (t >= W(1, 11)) popEl(TAGS.tCtrl, t, W(1, 11), 540, 1440);
+  }
+  if (s === 2) {
+    const tD = W(2, 3) + .15;
+    const kd = eio((t - L[2].start) / (tD - L[2].start));
+    const day = Math.round(30 * kd);
+    $("dayN").textContent = day; $("dayN").setAttribute("fill", day >= 30 ? "#FFC23D" : "#FFFFFF");
+    $("ringP").setAttribute("stroke-dasharray", `${(754 * kd).toFixed(1)} 1000`);
+    $("ring2").setAttribute("transform", `translate(540 ${(560 + Math.sin(t * 3) * 5).toFixed(0)}) scale(${(1 + (day >= 30 ? .04 * Math.sin(t * 8) : 0)).toFixed(3)})`);
+    const ti = W(2, 5) - .1, pi = eo((t - ti) / .4);
+    $("ins2").setAttribute("opacity", clamp((t - ti) / .2)); $("ins2").setAttribute("transform", `translate(0 ${((1 - pi) * 80).toFixed(0)})`);
+    const tb = W(2, 9), kb = eio((t - tb) / .7);
+    const hB = lerp(400, 296, kb);
+    $("barA").setAttribute("height", 400 * eo((t - ti) / .5)); $("barA").setAttribute("y", 1300 - 400 * eo((t - ti) / .5));
+    const hB0 = hB * eo((t - ti) / .5);
+    $("barB").setAttribute("height", hB0.toFixed(0)); $("barB").setAttribute("y", (1300 - hB0).toFixed(0));
+    $("ghostB").setAttribute("opacity", kb > 0 ? .7 : 0);
+    const tp = W(2, 11), pp = eb((t - tp) / .4);
+    $("pill2").setAttribute("opacity", clamp((t - tp) / .15)); $("pill2").setAttribute("transform", `translate(710 ${(950 + Math.sin(t * 4) * 5).toFixed(0)}) scale(${Math.max(.01, pp).toFixed(3)})`);
+    if (t >= tp) popEl(TAGS.tIns, t, tp + .25, 540, 1480);
+  }
+  if (s === 3) {
+    const p1 = eo(lt / .4);
+    $("bp3").setAttribute("transform", `translate(${(290 - (1 - p1) * 200).toFixed(0)} 860)`); $("bp3").setAttribute("opacity", p1);
+    const t2 = W(3, 7) - .1, p2 = eo((t - t2) / .4);
+    $("sc3").setAttribute("transform", `translate(${(790 + (1 - p2) * 200).toFixed(0)} 860)`); $("sc3").setAttribute("opacity", t < t2 ? 0 : p2);
+    // aguja: 140 -> 131
+    const kN = eio((t - W(3, 2)) / 1.0);
+    const v = lerp(140, 130.8, kN) + Math.sin(t * 14) * .6 * (1 - kN);
+    const ang = -90 + (v - 120) * 3.2;
+    $("needle3").setAttribute("transform", `translate(0 -40) rotate(${ang.toFixed(1)})`);
+    $("bpVal").textContent = Math.round(v);
+    $("bulb3").setAttribute("transform", `translate(-130 205) scale(${(1 + .08 * Math.sin(t * 7)).toFixed(3)})`);
+    popEl($("pBp"), t, W(3, 4), 290, 1300);
+    const kK = eio((t - W(3, 9)) / 1.0);
+    $("kg3").textContent = lerp(80, 78.8, kK).toFixed(1);
+    $("scale3").setAttribute("transform", `translate(0 ${(Math.abs(Math.sin(t * 5)) * 4 * (1 - kK)).toFixed(1)})`);
+    popEl($("pKg"), t, W(3, 11), 790, 1300);
+  }
+  if (s === 4) {
+    const p0 = eo(lt / .4), tC = W(4, 6) - .1, pm = eio((t - tC) / .45);
+    $("sheet4").setAttribute("opacity", p0);
+    $("sheet4").setAttribute("transform", `translate(540 640) scale(${lerp(1, .78, pm).toFixed(3)}) translate(-540 ${(-640 + (1 - p0) * 80 - pm * 150).toFixed(0)})`);
+    const ka = eo((t - W(4, 1)) / .7), kb = eo((t - W(4, 1) - .35) / .7);
+    $("b4a").setAttribute("width", (220 * .42 * ka + 0).toFixed(0)); $("b4b").setAttribute("width", (220 * .74 * kb).toFixed(0));
+    $("v4a").setAttribute("opacity", clamp(ka * 2)); $("v4b").setAttribute("opacity", clamp(kb * 2));
+    const ts = W(4, 5), ps = clamp((t - ts) / .18);
+    $("stamp4").setAttribute("opacity", ps); $("stamp4").setAttribute("transform", `translate(700 902) rotate(-6) scale(${(2 - 1 * ps).toFixed(3)})`);
+    if (t < tC) popEl(TAGS.tLig, t, W(4, 2), 540, 1080);
+    const pc = eo((t - tC) / .45);
+    $("cmp4").setAttribute("opacity", clamp((t - tC) / .2)); $("cmp4").setAttribute("transform", `translate(0 ${((1 - pc) * 120).toFixed(0)})`);
+    ARR.forEach((a, i) => { const k = clamp((t - tC - .2 - i * .15) / .25); a.setAttribute("opacity", k); a.setAttribute("transform", `translate(${-110 + i * 110} ${(60 + Math.abs(Math.sin(t * 5 + i)) * 14).toFixed(0)}) scale(1.4)`); });
+    const te = W(4, 10), pe = eb((t - te) / .35);
+    $("eq4").setAttribute("opacity", clamp((t - te) / .12)); $("eq4").setAttribute("transform", `translate(60 40) scale(${Math.max(.01, pe).toFixed(3)}) translate(-60 -40)`);
+    $("beer4").setAttribute("transform", `translate(-80 130) scale(.75) rotate(${(Math.sin(t * 4) * 5).toFixed(1)})`);
+  }
+  if (s === 5) {
+    const p0 = eo(lt / .4), tP = W(5, 4) - .1, pm = eio((t - tP) / .45);
+    $("card5").setAttribute("opacity", p0);
+    $("card5").setAttribute("transform", `translate(540 690) scale(${lerp(1, .82, pm).toFixed(3)}) translate(-540 ${(-690 + (1 - p0) * 60 - pm * 80).toFixed(0)})`);
+    M5G.forEach((g, i) => { const t0 = L[5].start + .25 + i * .3, p = eo((t - t0) / .35); g.setAttribute("opacity", clamp((t - t0) / .2)); g.setAttribute("transform", `translate(${((1 - p) * 120).toFixed(0)} ${600 + i * 130})`); });
+    const pc = eb((t - tP) / .45);
+    $("cal5").setAttribute("opacity", clamp((t - tP) / .15)); $("cal5").setAttribute("transform", `translate(540 ${(1240 + Math.sin(t * 3) * 5).toFixed(0)}) scale(${(Math.max(.01, pc) * .95).toFixed(3)}) rotate(${(Math.sin(t * 2) * 2).toFixed(1)})`);
+    const tk = W(5, 8), pk = eb((t - tk) / .35);
+    $("chk5").setAttribute("opacity", clamp((t - tk) / .12)); $("chk5").setAttribute("transform", `translate(120 110) scale(${Math.max(.01, pk).toFixed(3)}) translate(-120 -110)`);
+  }
+  if (s === 6) {
+    const p0 = eo((t - L[6].start) / .45);
+    $("chuleta").setAttribute("transform", `translate(0 ${(1 - p0) * 80})`); $("chuleta").setAttribute("opacity", clamp((t - L[6].start) / .25));
+    RG.forEach((g, i) => { const t0 = L[6].start + .2 + i * .12, p = eo((t - t0) / .35); g.setAttribute("opacity", clamp((t - t0) / .2)); g.setAttribute("transform", `translate(${(1 - p) * 120} ${540 + i * 148})`); });
+    const ps = eo((t - W(6, 0)) / .4); $("sendStrip").setAttribute("opacity", clamp((t - W(6, 0)) / .2)); $("sendStrip").setAttribute("transform", `translate(0 ${(1 - ps) * 60})`);
+    const tc = W(6, 6), pc = eb((t - tc) / .4); $("ctaC").setAttribute("opacity", clamp((t - tc) / .15)); $("ctaC").setAttribute("transform", `translate(540 1450) scale(${Math.max(.01, pc)}) translate(-540 -1450)`);
+  }
+  $("world").setAttribute("transform", `translate(540 960) scale(${zoom}) translate(-540 -960)`);
+  const cutT = [L[1].start, L[2].start, L[3].start, L[4].start, L[5].start, L[6].start];
+  let fl = 0; cutT.forEach(c => { if (t >= c && t - c < .12) fl = .5 * (1 - (t - c) / .12); });
+  if (s === 4 && t >= W(4, 5) && t - W(4, 5) < .1) fl = Math.max(fl, .3);
+  $("flash").setAttribute("opacity", fl.toFixed(2));
+  caption(t);
+};
+</script>
+</body></html>
