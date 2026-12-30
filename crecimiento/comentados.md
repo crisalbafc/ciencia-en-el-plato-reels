@@ -115,3 +115,7 @@
 ## 2026-12-29
 - https://www.instagram.com/reel/DhhJJSfpECq/ (soyrafacarbajal, 60 masas madre en la nevera: sobrefermentación y gluten roto)
 - https://www.instagram.com/reel/Dhfj3dBOtLo/ (farmaceuticofernandez, inocentada: "el agua fría engorda")
+
+## 2026-12-30
+- https://www.instagram.com/reel/Dhjt8ZbJneH/ (soyrafacarbajal, quitar el moho a la papaya no la hace segura: alimentos blandos se tiran)
+- https://www.instagram.com/reel/DhjPMv_NCj0/ (boticariagarcia, terapia de control de la tos tras la gripe: agua, tragar, respirar)
