@@ -285,3 +285,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 57
 | metabolismo 40 (29/12 20:05, 1 h) | 91 | 24 % | 37 % | 0 | 0 |
 | café en ayunas (28/12) | 120 | 22 % | 53 % | 0 | 0 |
 | comer despacio (28/12) | 1.322 | 47 % | 29 % | 1 | 2 |
+
+## 30/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 59
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| café no desemborracha (30/12 17:22) | 150 | 41 % | 38 % | 0 | 0 |
+| ardor cena (30/12 21:02, 1 h) | 123 | 27 % | 46 % | 0 | 0 |
+| uvas peques (29/12) | 155 | 27 % | 56 % | 0 | 0 |
+| metabolismo 40 (29/12) | 121 | 24 % | 40 % | 0 | 0 |
