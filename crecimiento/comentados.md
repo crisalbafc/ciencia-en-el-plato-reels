@@ -119,3 +119,7 @@
 ## 2026-12-30
 - https://www.instagram.com/reel/Dhjt8ZbJneH/ (soyrafacarbajal, quitar el moho a la papaya no la hace segura: alimentos blandos se tiran)
 - https://www.instagram.com/reel/DhjPMv_NCj0/ (boticariagarcia, terapia de control de la tos tras la gripe: agua, tragar, respirar)
+
+## 2026-12-31
+- https://www.instagram.com/reel/DhlkeggAgri/ (juanmartin.nutricion, la manzana no es la fructosa aislada: importa la matriz del alimento)
+- https://www.instagram.com/reel/DhldiYbhCc1/ (marinajimeneznutri, qué come en un día: chía, ensalada de tofu revuelto y garbanzos, salmón con arroz de coliflor)
