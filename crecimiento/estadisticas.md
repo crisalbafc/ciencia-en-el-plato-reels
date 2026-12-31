@@ -294,3 +294,12 @@ Seguidores: 7 · Siguiendo: 22 · Publicaciones: 59
 | ardor cena (30/12 21:02, 1 h) | 123 | 27 % | 46 % | 0 | 0 |
 | uvas peques (29/12) | 155 | 27 % | 56 % | 0 | 0 |
 | metabolismo 40 (29/12) | 121 | 24 % | 40 % | 0 | 0 |
+
+## 31/12 (22:15)
+Seguidores: 7 · Siguiendo: 22 · Publicaciones: 61
+| Reel | Vistas | % visto | Salto | Compartidos | Guardados |
+|---|---|---|---|---|---|
+| hábito 21 días (31/12 14:04) | 44 | 24 % | 45 % | 0 | 0 |
+| queso moho (31/12 20:02, 1 h) | 129 | 31 % | 40 % | 0 | 0 |
+| café no desemborracha (30/12) | 298 | 43 % | 38 % | 0 | 0 |
+| ardor cena (30/12) | 150 | 30 % | 44 % | 0 | 0 |
