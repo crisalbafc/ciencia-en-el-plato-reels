@@ -123,3 +123,7 @@
 ## 2026-12-31
 - https://www.instagram.com/reel/DhlkeggAgri/ (juanmartin.nutricion, la manzana no es la fructosa aislada: importa la matriz del alimento)
 - https://www.instagram.com/reel/DhldiYbhCc1/ (marinajimeneznutri, qué come en un día: chía, ensalada de tofu revuelto y garbanzos, salmón con arroz de coliflor)
+
+## 2027-01-01
+- https://www.instagram.com/reel/DhoAZ2VT2kq/ (farmaceuticofernandez, atragantamiento con las uvas: Heimlich y autoHeimlich con una silla)
+- https://www.instagram.com/reel/DhnNbxVjHyT/ (boticariagarcia, resaca: ibuprofeno mejor que paracetamol, con comida y agua)
