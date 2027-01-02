@@ -61,3 +61,5 @@
 - 2026-12-29-1313-ardor-cena.txt · publicado 30/12 21:02 · https://www.instagram.com/reel/DhldjOnBdrq/
 - 2026-12-30-0913-habito-21-dias.txt · publicado 31/12 14:04 · https://www.instagram.com/reel/DhnSl6wM6CT/
 - 2026-12-29-0913-queso-moho.txt · publicado 31/12 20:02 · https://www.instagram.com/reel/Dhn7mopuB7I/
+- 2026-12-30-1313-enero-sin-alcohol.txt · programado en vidIQ 02/01 14:00 (postId 64d3a7fd-5cc9-4dba-afc6-417082864190)
+- 2026-12-31-1313-detox-enero.txt · programado en vidIQ 02/01 20:00 (postId 8a2c085e-d75e-475f-8b80-df0ea4f1443b)
