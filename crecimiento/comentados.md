@@ -127,3 +127,7 @@
 ## 2027-01-01
 - https://www.instagram.com/reel/DhoAZ2VT2kq/ (farmaceuticofernandez, atragantamiento con las uvas: Heimlich y autoHeimlich con una silla)
 - https://www.instagram.com/reel/DhnNbxVjHyT/ (boticariagarcia, resaca: ibuprofeno mejor que paracetamol, con comida y agua)
+
+## 2027-01-02
+- https://www.instagram.com/reel/Dhr_vQGIN1x/ (gominolasdepetroleo, piña fresca para ablandar carne: bromelina, 15-20 min, no vale la de lata)
+- https://www.instagram.com/reel/DhrcXtrpF1z/ (soyrafacarbajal, limpiar el cazo de cobre con limón, vinagre y sal; nada de alimentos ácidos dentro)
